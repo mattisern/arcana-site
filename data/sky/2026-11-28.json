@@ -1,0 +1,183 @@
+{
+  "version": 2,
+  "date": "2026-11-28",
+  "snapshotAt": "2026-11-28T12:00:00.000Z",
+  "generatedAt": "2026-11-27T00:06:06.805Z",
+  "model": "anthropic/claude-opus-5",
+  "facts": {
+    "date": "2026-11-28",
+    "snapshotAt": "2026-11-28T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waning Gibbous",
+      "angle": 234.1
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Sagittarius",
+        "degree": 6.3,
+        "longitude": 246.3,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Leo",
+        "degree": 0.4,
+        "longitude": 120.4,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Scorpio",
+        "degree": 18.5,
+        "longitude": 228.5,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Libra",
+        "degree": 26.7,
+        "longitude": 206.7,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 1,
+        "longitude": 151,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 26.7,
+        "longitude": 146.7,
+        "retrograde": false
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 8.1,
+        "longitude": 8.1,
+        "retrograde": true
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 3.6,
+        "longitude": 63.6,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.7,
+        "longitude": 1.7,
+        "retrograde": true
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 3.5,
+        "longitude": 303.5,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Venus",
+        "second": "Jupiter",
+        "kind": "sextile",
+        "orb": 0
+      },
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 0.1
+      },
+      {
+        "first": "Moon",
+        "second": "Neptune",
+        "kind": "trine",
+        "orb": 1.3
+      },
+      {
+        "first": "Sun",
+        "second": "Saturn",
+        "kind": "trine",
+        "orb": 1.8
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 1.8
+      },
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 1.9
+      },
+      {
+        "first": "Mars",
+        "second": "Uranus",
+        "kind": "square",
+        "orb": 2.6
+      },
+      {
+        "first": "Sun",
+        "second": "Uranus",
+        "kind": "opposition",
+        "orb": 2.7
+      },
+      {
+        "first": "Sun",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2.8
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Ask a kind favour today",
+      "moon": "Waning gibbous Moon in Leo.",
+      "situation": "Venus and Jupiter work easily together; the Sun is in good accord with Saturn.",
+      "meaning": "A good day to ask for something pleasant from someone who likes you, and to do the steady work you already know how to do. Go easy on trying to hurry an answer out of anyone, since the day rewards patience more than pressing.",
+      "practice": "Why: Venus in Libra works easily with Jupiter in Leo, which makes goodwill easy to come by, while the Sun in Sagittarius sits in steady accord with Saturn."
+    },
+    "es": {
+      "headline": "Pide hoy un favor amable",
+      "moon": "Luna gibosa menguante en Leo.",
+      "situation": "Venus y Júpiter se entienden bien; el Sol está en buen acuerdo con Saturno.",
+      "meaning": "Buen día para pedir algo agradable a alguien que te aprecia, y para hacer ese trabajo constante que ya sabes hacer. Ve con calma si quieres apurar una respuesta de alguien: hoy la paciencia rinde más que la insistencia.",
+      "practice": "Por qué: Venus en Libra se lleva bien con Júpiter en Leo, así la buena voluntad llega sin esfuerzo, mientras el Sol en Sagitario acuerda firmemente con Saturno."
+    },
+    "sv": {
+      "headline": "Be om en vänlig tjänst",
+      "moon": "Avtagande, nästan full måne i Lejonet.",
+      "situation": "Venus och Jupiter samarbetar lätt; solen står i god samklang med Saturnus.",
+      "meaning": "En bra dag att be om något trevligt av någon som tycker om dig, och att göra det stadiga arbete du redan kan. Ta det lugnt med att pressa fram ett svar ur någon, för dagen belönar tålamod mer än påtryckning.",
+      "practice": "Varför: Venus i Vågen samarbetar lätt med Jupiter i Lejonet, så välvilja kommer av sig själv, medan solen i Skytten står i stadig samklang med Saturnus."
+    },
+    "pt": {
+      "headline": "Peça hoje um favor gentil",
+      "moon": "Lua gibosa minguante em Leão.",
+      "situation": "Vênus e Júpiter se entendem bem; o Sol está em bom acordo com Saturno.",
+      "meaning": "Bom dia para pedir algo agradável a alguém que gosta de você, e para fazer aquele trabalho constante que você já sabe fazer. Pegue leve ao tentar apressar uma resposta de alguém, porque hoje a paciência rende mais que a pressão.",
+      "practice": "Por quê: Vênus em Libra se dá bem com Júpiter em Leão, então a boa vontade vem fácil, enquanto o Sol em Sagitário mantém acordo firme com Saturno."
+    }
+  }
+}

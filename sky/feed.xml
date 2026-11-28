@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>Arcana — the sky, day by day</title>
+  <link href="https://arcana.lightly.io/sky/"/>
+  <link rel="self" href="https://arcana.lightly.io/sky/feed.xml"/>
+  <id>https://arcana.lightly.io/sky/</id>
+  <updated>2026-11-28T00:00:00Z</updated>
+  <author><name>Arcana</name></author>
+  <entry>
+    <title>Ask a kind favour today</title>
+    <link href="https://arcana.lightly.io/sky/2026-11-28/"/>
+    <id>https://arcana.lightly.io/sky/2026-11-28/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Waning gibbous Moon in Leo. A good day to ask for something pleasant from someone who likes you, and to do the steady work you already know how to do. Go easy on trying to hurry an answer out of anyone, since the day rewards patience more than pressing.</summary>
+  </entry>
+</feed>

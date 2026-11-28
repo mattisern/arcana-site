@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
+  <title>Arcana — el cielo, día a día</title>
+  <link href="https://arcana.lightly.io/es/cielo/"/>
+  <link rel="self" href="https://arcana.lightly.io/es/cielo/feed.xml"/>
+  <id>https://arcana.lightly.io/es/cielo/</id>
+  <updated>2026-11-28T00:00:00Z</updated>
+  <author><name>Arcana</name></author>
+  <entry>
+    <title>Pide hoy un favor amable</title>
+    <link href="https://arcana.lightly.io/es/cielo/2026-11-28/"/>
+    <id>https://arcana.lightly.io/es/cielo/2026-11-28/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Luna gibosa menguante en Leo. Buen día para pedir algo agradable a alguien que te aprecia, y para hacer ese trabajo constante que ya sabes hacer. Ve con calma si quieres apurar una respuesta de alguien: hoy la paciencia rinde más que la insistencia.</summary>
+  </entry>
+</feed>
