@@ -1,0 +1,75 @@
+# THE DAILY SKY PAGES. Once a day this fetches the day's public sky
+# reading from Arcana's relay, rebuilds the pages under /sky, /es/cielo,
+# /sv/himlen and /pt/ceu (scripts/build-sky.mjs) and commits them.
+# Nobody has to do anything. It calls no language model and costs
+# nothing: the reading is the one the app already shows that day.
+#
+# 00:12 UTC: the relay's day turns at 00:00 UTC and the reading for the
+# new day is written the evening before, so it is there to fetch.
+name: Daily sky pages
+
+on:
+  schedule:
+    - cron: '12 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: sky-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch today's reading and rebuild the pages
+        run: |
+          for attempt in 1 2 3 4; do
+            if node scripts/build-sky.mjs; then exit 0; fi
+            echo "attempt $attempt failed; waiting"
+            sleep 120
+          done
+          exit 1
+      - name: Commit the new day
+        id: commit
+        run: |
+          git config user.name "Arcana sky pages"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/sky data/fresh-urls.txt sky es sv pt sitemap.xml robots.txt
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "nothing new"
+          else
+            git commit -m "Sky pages: $(date -u +%F)"
+            git push origin HEAD:main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      # A push made by a workflow does not always start the Pages build
+      # by itself, so ask for one. Asking twice is harmless.
+      - name: Ask GitHub Pages to publish
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
+      # IndexNow: tells Bing and the search engines that share its list
+      # that these addresses are new. The key file at the site root
+      # proves the request comes from the site. Only the page addresses
+      # are sent. A refusal never fails the job.
+      - name: Tell search engines about the new pages
+        if: steps.commit.outputs.changed == 'true'
+        run: |
+          sleep 90
+          urls=$(node -e "const u=require('fs').readFileSync('data/fresh-urls.txt','utf8').trim().split('\n');process.stdout.write(JSON.stringify(u))")
+          curl -sS -o /dev/null -w "indexnow answered %{http_code}\n" -X POST "https://api.indexnow.org/indexnow" \
+            -H "content-type: application/json; charset=utf-8" \
+            -d "{\"host\":\"arcana.lightly.io\",\"key\":\"91b735aba9f5f5db4c9139d1d737268a\",\"keyLocation\":\"https://arcana.lightly.io/91b735aba9f5f5db4c9139d1d737268a.txt\",\"urlList\":$urls}" || true

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sv">
+  <title>Arcana — himlen, dag för dag</title>
+  <link href="https://arcana.lightly.io/sv/himlen/"/>
+  <link rel="self" href="https://arcana.lightly.io/sv/himlen/feed.xml"/>
+  <id>https://arcana.lightly.io/sv/himlen/</id>
+  <updated>2026-11-28T00:00:00Z</updated>
+  <author><name>Arcana</name></author>
+  <entry>
+    <title>Be om en vänlig tjänst</title>
+    <link href="https://arcana.lightly.io/sv/himlen/2026-11-28/"/>
+    <id>https://arcana.lightly.io/sv/himlen/2026-11-28/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Avtagande, nästan full måne i Lejonet. En bra dag att be om något trevligt av någon som tycker om dig, och att göra det stadiga arbete du redan kan. Ta det lugnt med att pressa fram ett svar ur någon, för dagen belönar tålamod mer än påtryckning.</summary>
+  </entry>
+</feed>
