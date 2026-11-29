@@ -4,13 +4,30 @@
 # Nobody has to do anything. It calls no language model and costs
 # nothing: the reading is the one the app already shows that day.
 #
-# 00:12 UTC: the relay's day turns at 00:00 UTC and the reading for the
-# new day is written the evening before, so it is there to fetch.
+# From 00:07 UTC: the relay's day turns at 00:00 UTC and the reading
+# for the new day is written the evening before, so it is there to
+# fetch.
+#
+# SEVERAL TRIES A NIGHT, NOT ONE. GitHub starts timed jobs late when it
+# is busy: the first night (2026-11-29) the single 00:12 run began at
+# 07:21, and the front page showed the old day for seven hours. Each
+# line below is one more chance to start. The first run that gets
+# through publishes the day; every later one finds nothing new and ends
+# in seconds without committing. Off-the-hour minutes, because the
+# start of an hour is the busiest.
 name: Daily sky pages
 
 on:
   schedule:
-    - cron: '12 0 * * *'
+    - cron: '7 0 * * *'
+    - cron: '37 0 * * *'
+    - cron: '7 1 * * *'
+    - cron: '37 1 * * *'
+    - cron: '7 2 * * *'
+    - cron: '7 3 * * *'
+    - cron: '7 5 * * *'
+    - cron: '7 8 * * *'
+    - cron: '7 12 * * *'
   workflow_dispatch:
 
 permissions:
