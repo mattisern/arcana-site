@@ -1,0 +1,165 @@
+{
+  "version": 2,
+  "date": "2026-11-29",
+  "snapshotAt": "2026-11-29T12:00:00.000Z",
+  "generatedAt": "2026-11-28T00:06:09.908Z",
+  "model": "anthropic/claude-opus-5",
+  "facts": {
+    "date": "2026-11-29",
+    "snapshotAt": "2026-11-29T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waning Gibbous",
+      "angle": 247.5
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Sagittarius",
+        "degree": 7.3,
+        "longitude": 247.3,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Leo",
+        "degree": 14.8,
+        "longitude": 134.8,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Scorpio",
+        "degree": 19.9,
+        "longitude": 229.9,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Libra",
+        "degree": 27.2,
+        "longitude": 207.2,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 1.4,
+        "longitude": 151.4,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 26.7,
+        "longitude": 146.7,
+        "retrograde": false
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 8,
+        "longitude": 8,
+        "retrograde": true
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 3.5,
+        "longitude": 63.5,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.7,
+        "longitude": 1.7,
+        "retrograde": true
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 3.5,
+        "longitude": 303.5,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 0
+      },
+      {
+        "first": "Venus",
+        "second": "Jupiter",
+        "kind": "sextile",
+        "orb": 0.5
+      },
+      {
+        "first": "Sun",
+        "second": "Saturn",
+        "kind": "trine",
+        "orb": 0.7
+      },
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 1.8
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 1.8
+      },
+      {
+        "first": "Mars",
+        "second": "Uranus",
+        "kind": "square",
+        "orb": 2.1
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Finish steady work, skip the big ask",
+      "moon": "Waning gibbous Moon in Leo.",
+      "situation": "Sun works easily with Saturn; Venus and Jupiter are on good terms.",
+      "meaning": "Today holds up well for the steady, patient part of things — carrying on with what's already begun, keeping a promise, putting a bit aside. Go easy on pressing anyone for a big decision; if you're hoping someone will finally commit, let the asking wait a day.",
+      "practice": "Why: The Sun in Sagittarius works easily with Saturn in Aries, which favours patience and holding a line, while Venus and Jupiter keep company kindly enough for goodwill but not for pushing."
+    },
+    "es": {
+      "headline": "Avanza con calma, no presiones",
+      "moon": "Luna gibosa menguante en Leo.",
+      "situation": "El Sol se lleva bien con Saturno; Venus y Júpiter están en buenos términos.",
+      "meaning": "Hoy sostiene bien lo paciente y constante: seguir con lo ya empezado, cumplir una promesa, apartar algo de dinero. Ve con calma si piensas presionar a alguien por una decisión grande; si esperas que alguien por fin se comprometa, deja la pregunta para mañana.",
+      "practice": "Por qué: El Sol en Sagitario se lleva bien con Saturno en Aries, y eso favorece la paciencia y mantener una línea; Venus y Júpiter se acompañan con buena voluntad, pero no para empujar."
+    },
+    "sv": {
+      "headline": "Fortsätt lugnt, pressa ingen idag",
+      "moon": "Avtagande nästan full måne i Lejonet.",
+      "situation": "Solen samarbetar lätt med Saturnus; Venus och Jupiter står i gott förhållande.",
+      "meaning": "Dagen bär det tålmodiga och stadiga: att fortsätta med det du redan börjat, hålla ett löfte, lägga undan lite pengar. Ta det försiktigt med att pressa någon till ett stort beslut; väntar du på att någon äntligen ska bestämma sig, låt frågan vila ett dygn.",
+      "practice": "Varför: Solen i Skytten samarbetar lätt med Saturnus i Väduren, vilket gynnar tålamod och att hålla fast vid något, medan Venus och Jupiter ger god vilja men ingen skjuts."
+    },
+    "pt": {
+      "headline": "Siga com calma, não pressione",
+      "moon": "Lua minguante gibosa em Leão.",
+      "situation": "O Sol se dá bem com Saturno; Vênus e Júpiter estão em boa relação.",
+      "meaning": "Hoje sustenta bem o que é paciente e constante: continuar o que já começou, cumprir uma promessa, guardar um pouco de dinheiro. Vá com calma ao pressionar alguém por uma decisão grande; se você espera que alguém enfim se decida, deixe a pergunta para amanhã.",
+      "practice": "Por quê: O Sol em Sagitário se dá bem com Saturno em Áries, o que favorece paciência e firmeza, enquanto Vênus e Júpiter se acompanham com boa vontade, mas sem empurrão."
+    }
+  }
+}
