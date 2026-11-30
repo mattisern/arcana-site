@@ -1,4 +1,4 @@
-// SEND THE DAY'S PICTURES TO PINTEREST AND TIKTOK, ONCE EACH.
+// SEND THE DAY'S PICTURES TO PINTEREST, TIKTOK AND INSTAGRAM, ONCE EACH.
 //
 // For today's act (data/acts/<date>.json, see build-pins.mjs), each
 // language's picture in pins/ is handed to Buffer (the posting tool
@@ -6,7 +6,7 @@
 // once to that language's board. The words under the pin are the
 // act's Why: the piece of magic it teaches. A tap on the pin opens
 // the App Store. The English picture also goes to Arcana's TikTok as a
-// photo post.
+// photo post, and, in Instagram's own shape, to Arcana's Instagram.
 //
 // ONCE: data/pins-posted/<date>.json records what Buffer accepted, per
 // language. A language that is in the record is never sent again, so
@@ -27,7 +27,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { actCopy, PIN_LANGS, todaysAct } from './build-pins.mjs';
+import { actCopy, INSTAGRAM_LANG, PIN_LANGS, todaysAct } from './build-pins.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://arcana.lightly.io';
@@ -52,6 +52,17 @@ const TIKTOK = {
   channelId: '6b0d415f8541f09ecbf38e92',
   lang: 'en',
   tags: '#magic #witchtok #realmagic',
+};
+
+// Arcana's Instagram account in Buffer (@arcana.realmagic, a business
+// account, connected 2026-11-30 with Instagram alone, no Facebook
+// Page). It gets pins/<date>-instagram.png, the English act drawn
+// 1080 x 1350. A link in an Instagram caption cannot be pressed, so
+// the caption only says where the app is. The record's key is
+// "instagram".
+const INSTAGRAM = {
+  channelId: '6b0d65cd8541f09ecbf4fa92',
+  tags: '#magic #realmagic #witchesofinstagram',
 };
 
 // Whole parts only, in order, while they fit: the words under a pin
@@ -126,8 +137,9 @@ async function main() {
   const record = existsSync(recordPath) ? JSON.parse(readFileSync(recordPath, 'utf8')) : {};
 
   const clean = (parts) => parts.map((p) => p.replace(/\s+/g, ' ').trim());
-  // Everything to send today: a pin per language, then TikTok. `name`
-  // is the key in the day's record.
+  // Everything to send today: a pin per language, then TikTok, then
+  // Instagram. `name` is the key in the day's record; `picture` is
+  // the file's name in pins/ after the date.
   const sends = [];
   for (const lang of Object.keys(PIN_LANGS)) {
     const target = TARGETS[lang];
@@ -135,7 +147,7 @@ async function main() {
     if (!target || !c) continue;
     sends.push({
       name: lang,
-      lang,
+      picture: lang,
       channelId: CHANNEL_ID,
       text: fit(clean([c.act, c.why, target.tail]), TEXT_MAX),
       metadata: { pinterest: { boardServiceId: target.board, title: c.title ?? c.for, url: APP_URL } },
@@ -145,21 +157,32 @@ async function main() {
   if (tiktokCopy) {
     sends.push({
       name: 'tiktok',
-      lang: TIKTOK.lang,
+      picture: TIKTOK.lang,
       channelId: TIKTOK.channelId,
       text: fit(clean([tiktokCopy.act, tiktokCopy.why, TARGETS[TIKTOK.lang].tail, TIKTOK.tags]), TEXT_MAX),
       metadata: { tiktok: { title: tiktokCopy.title ?? tiktokCopy.for } },
     });
   }
 
+  const instagramCopy = actCopy(reading, INSTAGRAM_LANG);
+  if (instagramCopy) {
+    sends.push({
+      name: 'instagram',
+      picture: 'instagram',
+      channelId: INSTAGRAM.channelId,
+      text: fit(clean([instagramCopy.act, instagramCopy.why, TARGETS[INSTAGRAM_LANG].tail, INSTAGRAM.tags]), TEXT_MAX),
+      metadata: { instagram: { type: 'post', shouldShareToFeed: true } },
+    });
+  }
+
   let failed = 0;
   for (const send of sends) {
     if (record[send.name]) continue;
-    if (!existsSync(join(ROOT, 'pins', `${reading.date}-${send.lang}.png`))) {
+    if (!existsSync(join(ROOT, 'pins', `${reading.date}-${send.picture}.png`))) {
       console.log(`${send.name}: no picture, skipped`);
       continue;
     }
-    const imageUrl = `${SITE}/pins/${reading.date}-${send.lang}.png`;
+    const imageUrl = `${SITE}/pins/${reading.date}-${send.picture}.png`;
     if (!(await isPublic(imageUrl))) {
       console.log(`${send.name}: the picture is not public yet, left for the next run`);
       failed += 1;
