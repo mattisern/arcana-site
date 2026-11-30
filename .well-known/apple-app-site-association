@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["GCK9UW7QFN.io.lightly.arcana"],
+        "components": [
+          { "/": "/amplify", "comment": "A friend's amplify link opens in Arcana when the app is installed." },
+          { "/": "/amplify/*", "comment": "The same, with the trailing slash the app writes." }
+        ]
+      }
+    ]
+  }
+}

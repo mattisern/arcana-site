@@ -9,7 +9,6 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#0B0A09">
-<meta name="apple-itunes-app" content="app-id=6791719419">
 <meta property="og:title" content="Amplify a friend">
 <meta property="og:description" content="One colour, one word, one breath.">
 <meta property="og:site_name" content="Arcana">
@@ -82,13 +81,14 @@
 
   .after { margin-top: 36px; display: grid; justify-items: center; }
   .after p { margin: 0; max-width: 330px; font-size: 20px; line-height: 1.5; text-wrap: pretty; }
-  .about { margin-top: 40px; padding-top: 34px; border-top: 1px solid #211E1B; width: min(330px, 100%);
-           display: grid; justify-items: center; gap: 22px; }
-  .about p { margin: 0; font-size: 18px; line-height: 1.5; color: #A5A099; text-wrap: pretty; }
-  .get { font-family: Newsreader, Georgia, serif; font-size: 12px; font-weight: 500;
-         letter-spacing: 0.32em; text-indent: 0.32em; text-transform: uppercase; color: #D8B778;
-         border-bottom: 1px solid #57534E; padding-bottom: 5px; }
-  .get:hover { border-color: #D8B778; }
+  /* A SMALL LINK, AFTER, FOR WHOEVER WANTS IT (his word, 2026-11-30:
+     "a small link afterwards when they are done if THEY want to install
+     Arcana"). No sentence selling the app, no store banner on top. */
+  .about { margin-top: 44px; display: grid; justify-items: center; }
+  .get { font-family: Newsreader, Georgia, serif; font-size: 11px; font-weight: 500;
+         letter-spacing: 0.28em; text-indent: 0.28em; text-transform: uppercase; color: #A5A099;
+         border-bottom: 1px solid #3C3833; padding-bottom: 4px; }
+  .get:hover { color: #D8B778; border-color: #D8B778; }
 
   [hidden] { display: none !important; }
 </style>
@@ -128,7 +128,6 @@
   </div>
 
   <div class="about" id="about" hidden>
-    <p data-t="about"></p>
     <a class="get" href="https://apps.apple.com/app/id6791719419" rel="noopener noreferrer" data-t="get"></a>
   </div>
 
@@ -145,7 +144,6 @@
       note: 'Nobody has to say what it is for.',
       done: 'Done',
       after: 'Done. Your friend sees that someone amplified them. Not who.',
-      about: 'Arcana is an app for doing real magic: one small act a day, toward one thing you want.',
       get: 'Get Arcana',
       broken: 'This link is incomplete. Ask your friend to send it again.'
     },
@@ -157,7 +155,6 @@
       note: 'Ingen behöver säga vad det är till för.',
       done: 'Klart',
       after: 'Klart. Din vän ser att någon gjorde det. Inte vem.',
-      about: 'Arcana är en app för att göra verklig magi: en liten handling om dagen, mot en sak du vill.',
       get: 'Hämta Arcana',
       broken: 'Länken är inte hel. Be din vän skicka den igen.'
     },
@@ -169,7 +166,6 @@
       note: 'Nadie tiene que decir para qué es.',
       done: 'Hecho',
       after: 'Hecho. Esa persona ve que alguien amplificó su magia. No quién.',
-      about: 'Arcana es una app para hacer magia de verdad: un acto pequeño al día, hacia una cosa que quieres.',
       get: 'Descargar Arcana',
       broken: 'El enlace está incompleto. Pide que te lo envíen otra vez.'
     },
@@ -181,7 +177,6 @@
       note: 'Ninguém precisa dizer para que é.',
       done: 'Feito',
       after: 'Feito. Essa pessoa vê que alguém amplificou a magia dela. Não quem.',
-      about: 'Arcana é um app para fazer magia de verdade: um ato pequeno por dia, em direção a uma coisa que você quer.',
       get: 'Baixar o Arcana',
       broken: 'O link está incompleto. Peça para enviarem de novo.'
     }
