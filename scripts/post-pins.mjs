@@ -31,7 +31,16 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { actCopy, hooksFor, PIN_LANGS, qualityWord, SLIDE_LANG, todaysAct } from './build-pins.mjs';
+import {
+  actCopy,
+  hooksFor,
+  lorePictures,
+  PIN_LANGS,
+  qualityWord,
+  SLIDE_LANG,
+  todaysAct,
+  todaysLore,
+} from './build-pins.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://arcana.lightly.io';
@@ -106,6 +115,14 @@ const INSTAGRAM = {
   tags: '#witchesofinstagram #spells #witchcraft #magic #realmagic',
 };
 
+// The piece from the old books goes out at these UTC hours (one whose
+// hour has passed goes out at once), with tags of its own.
+const LORE_AT = { instagram: 15, tiktok: 20 };
+const LORE_TAGS = {
+  tiktok: '#witchtok #occult #grimoire #magic #realmagic',
+  instagram: '#witchesofinstagram #occult #grimoire #magic #realmagic',
+};
+
 // Whole parts only, in order, while they fit: the words under a post
 // are never cut in the middle of a sentence. The `endings` (where the
 // app is, the tags) are always kept; the parts before them give way
@@ -171,14 +188,13 @@ async function main() {
     console.log('no BUFFER_API_KEY: nothing is posted');
     return;
   }
+  // The act may be missing for a day (the Wizard gave none); the day's
+  // piece from the old books still goes out.
   const reading = todaysAct();
-  if (!reading) {
-    console.log('no act written for today: nothing is posted');
-    return;
-  }
+  const day = reading?.date ?? new Date().toISOString().slice(0, 10);
 
   mkdirSync(POSTED, { recursive: true });
-  const recordPath = join(POSTED, `${reading.date}.json`);
+  const recordPath = join(POSTED, `${day}.json`);
   const record = existsSync(recordPath) ? JSON.parse(readFileSync(recordPath, 'utf8')) : {};
 
   const clean = (parts) => parts.map((p) => p.replace(/\s+/g, ' ').trim());
@@ -186,8 +202,7 @@ async function main() {
   // slideshows, then Instagram's. `name` is the key in the day's
   // record; `pictures` are paths on the site, in the order shown.
   const sends = [];
-  const day = reading.date;
-  for (const lang of Object.keys(PIN_LANGS)) {
+  for (const lang of reading ? Object.keys(PIN_LANGS) : []) {
     const target = TARGETS[lang];
     const c = actCopy(reading, lang);
     if (!target || !c) continue;
@@ -208,8 +223,8 @@ async function main() {
   }
 
   // The slideshows: first picture, act, why, where the app is.
-  const slideCopy = actCopy(reading, SLIDE_LANG);
-  const hooks = hooksFor(reading);
+  const slideCopy = reading ? actCopy(reading, SLIDE_LANG) : undefined;
+  const hooks = reading ? hooksFor(reading) : {};
   const kinds = Object.keys(hooks).sort();
   const slides = (kind) => [
     `pins/${day}-s-hook-${kind}.png`,
@@ -248,6 +263,51 @@ async function main() {
       });
     }
   }
+  // FROM THE OLD BOOKS (build-pins.mjs, data/lore.json): one piece a
+  // day, as a pin on the English board and as a slideshow on TikTok
+  // and Instagram, at hours of its own so it does not sit on top of
+  // the day's act. The record's keys are "lore-pin", "lore-tiktok",
+  // "lore-instagram".
+  const lore = todaysLore();
+  if (lore) {
+    const pictures = lorePictures(lore);
+    const at = (hour) => {
+      const due = new Date(`${day}T${String(hour).padStart(2, '0')}:00:00.000Z`);
+      return due.getTime() - Date.now() > 10 * 60 * 1000 ? due.toISOString() : undefined;
+    };
+    const credit = lore.credit ? `${lore.credit}.` : '';
+    const words = clean([lore.hook, lore.text, credit, lore.say]);
+    sends.push({
+      name: 'lore-pin',
+      pictures: [pictures.pin],
+      channelId: CHANNEL_ID,
+      text: fit(words, TEXT_MAX, [TARGETS.en.tail]),
+      metadata: {
+        pinterest: {
+          boardServiceId: TARGETS.en.board,
+          title: (lore.title ?? lore.hook).slice(0, 100),
+          url: appUrl('pin-books'),
+        },
+      },
+    });
+    sends.push({
+      name: 'lore-tiktok',
+      pictures: pictures.slides,
+      channelId: TIKTOK.channelId,
+      dueAt: at(LORE_AT.tiktok),
+      text: fit(words, TEXT_MAX_LONG, [TARGETS.en.tail, LORE_TAGS.tiktok]),
+      metadata: { tiktok: { title: lore.hook.replace(/[“”"]/g, '').slice(0, 90) } },
+    });
+    sends.push({
+      name: 'lore-instagram',
+      pictures: pictures.slides,
+      channelId: INSTAGRAM.channelId,
+      dueAt: at(LORE_AT.instagram),
+      text: fit(words, TEXT_MAX_LONG, [TARGETS.en.tail, LORE_TAGS.instagram]),
+      metadata: { instagram: { type: 'post', shouldShareToFeed: true } },
+    });
+  }
+
   if (process.env.POST_PINS_DRY === '1') {
     // Say what would be sent, and send nothing.
     for (const send of sends) {
@@ -288,7 +348,7 @@ async function main() {
       console.log(`${send.name}: Buffer refused: ${error.message}`);
     }
   }
-  console.log(`${reading.date}: ${Object.keys(record).length} of ${sends.length} sent${failed ? `, ${failed} left for the next run` : ''}`);
+  console.log(`${day}: ${Object.keys(record).length} of ${sends.length} sent${failed ? `, ${failed} left for the next run` : ''}`);
 }
 
 main().catch((error) => {

@@ -82,6 +82,7 @@ jobs:
           if [ -d pins ]; then git add pins; fi
           if [ -d data/acts ]; then git add data/acts; fi
           if [ -d slides ]; then git add slides; fi
+          if [ -d lore ]; then git add lore; fi
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "nothing new"
