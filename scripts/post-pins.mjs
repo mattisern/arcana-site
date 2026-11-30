@@ -4,7 +4,8 @@
 // language's picture in pins/ is handed to Buffer (the posting tool
 // Arcana's Pinterest account is connected to), which publishes it at
 // once to that language's board. The words under the pin are the
-// act's Why: the piece of magic it teaches. A tap on the pin opens
+// act and its Why (the piece of magic it teaches), then what the Wizard
+// said of that day's sky. A tap on the pin opens
 // /get/, which sends an iPhone to the App Store and an Android phone
 // to Google Play. The English picture also goes to Arcana's TikTok as a
 // photo post, and, in Instagram's own shape, to Arcana's Instagram.
@@ -44,7 +45,10 @@ const TARGETS = {
   sv: { board: '278660364383121683', tail: 'Arcana: riktig magi, lite varje dag. För iPhone och Android.' },
   pt: { board: '278660364383121684', tail: 'Arcana: magia de verdade, um pouco a cada dia. Para iPhone e Android.' },
 };
-const TEXT_MAX = 480;
+// The longest text each place takes under a picture, with room to
+// spare (Pinterest 800, TikTok and Instagram 2,200).
+const TEXT_MAX = 760;
+const TEXT_MAX_LONG = 1800;
 
 // Arcana's TikTok account in Buffer. One account, so one language:
 // English. It gets the same picture as a photo post, with the act and
@@ -66,16 +70,20 @@ const INSTAGRAM = {
   tags: '#magic #realmagic #witchesofinstagram',
 };
 
-// Whole parts only, in order, while they fit: the words under a pin
-// are never cut in the middle of a sentence.
-function fit(parts, max) {
+// Whole parts only, in order, while they fit: the words under a post
+// are never cut in the middle of a sentence. The `endings` (where the
+// app is, the tags) are always kept; the parts before them give way
+// first, from the last one back.
+function fit(parts, max, endings = []) {
+  const end = endings.filter(Boolean).join(' ');
+  const room = max - (end ? [...end].length + 1 : 0);
   let out = '';
-  for (const part of parts) {
+  for (const part of parts.filter(Boolean)) {
     const next = out ? `${out} ${part}` : part;
-    if ([...next].length > max) break;
+    if ([...next].length > room) break;
     out = next;
   }
-  return out;
+  return [out, end].filter(Boolean).join(' ');
 }
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -150,7 +158,7 @@ async function main() {
       name: lang,
       picture: lang,
       channelId: CHANNEL_ID,
-      text: fit(clean([c.act, c.why, target.tail]), TEXT_MAX),
+      text: fit(clean([c.act, c.why, c.sky ?? '']), TEXT_MAX, [target.tail]),
       metadata: { pinterest: { boardServiceId: target.board, title: c.title ?? c.for, url: APP_URL } },
     });
   }
@@ -160,7 +168,7 @@ async function main() {
       name: 'tiktok',
       picture: TIKTOK.lang,
       channelId: TIKTOK.channelId,
-      text: fit(clean([tiktokCopy.act, tiktokCopy.why, TARGETS[TIKTOK.lang].tail, TIKTOK.tags]), TEXT_MAX),
+      text: fit(clean([tiktokCopy.act, tiktokCopy.why, tiktokCopy.sky ?? '']), TEXT_MAX_LONG, [TARGETS[TIKTOK.lang].tail, TIKTOK.tags]),
       metadata: { tiktok: { title: tiktokCopy.title ?? tiktokCopy.for } },
     });
   }
@@ -171,7 +179,7 @@ async function main() {
       name: 'instagram',
       picture: 'instagram',
       channelId: INSTAGRAM.channelId,
-      text: fit(clean([instagramCopy.act, instagramCopy.why, TARGETS[INSTAGRAM_LANG].tail, INSTAGRAM.tags]), TEXT_MAX),
+      text: fit(clean([instagramCopy.act, instagramCopy.why, instagramCopy.sky ?? '']), TEXT_MAX_LONG, [TARGETS[INSTAGRAM_LANG].tail, INSTAGRAM.tags]),
       metadata: { instagram: { type: 'post', shouldShareToFeed: true } },
     });
   }
