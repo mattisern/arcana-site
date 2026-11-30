@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-06",
+  "quality": "Freedom",
+  "copy": {
+    "en": {
+      "for": "For freedom",
+      "act": "Open a window all the way and say “unbound” once, out into the air. Then close it again.",
+      "why": "A window is a threshold between what is yours and what is not. A word said through it leaves the house. Sunday is the Sun’s day: daylight, and what stands in the open."
+    },
+    "es": {
+      "for": "Para la libertad",
+      "act": "Abre una ventana del todo y di «sin ataduras» una vez, hacia el aire de fuera. Después ciérrala.",
+      "why": "Una ventana es un umbral entre lo que es tuyo y lo que no. Una palabra dicha a través de ella sale de la casa. El domingo es el día del Sol: la luz del día y lo que está a la vista."
+    },
+    "sv": {
+      "for": "För frihet",
+      "act": "Öppna ett fönster helt och säg ”obunden” en gång, ut i luften. Stäng det sedan igen.",
+      "why": "Ett fönster är en tröskel mellan det som är ditt och det som inte är det. Ett ord som sägs genom det lämnar huset. Söndag är solens dag: dagsljus, och det som står öppet."
+    },
+    "pt": {
+      "for": "Para a liberdade",
+      "act": "Abra uma janela por inteiro e diga “livre” uma vez, para o ar de fora. Depois feche-a de novo.",
+      "why": "Uma janela é um limiar entre o que é seu e o que não é. Uma palavra dita através dela sai da casa. Domingo é o dia do Sol: a luz do dia e o que fica à vista."
+    }
+  }
+}
