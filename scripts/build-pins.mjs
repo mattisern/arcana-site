@@ -11,7 +11,7 @@
 // The acts live in data/acts/<date>.json, written ahead of time and
 // read by a person before they are published:
 //   { "date": "2026-12-01", "quality": "Courage",
-//     "copy": { "en": { "for": "For courage", "act": "…", "why": "…", "onYou": "…" } } }
+//     "copy": { "en": { "for": "For courage", "act": "…", "why": "…" } } }
 // A day with no file gets no picture and no post. A language missing
 // from the file is skipped.
 //
@@ -66,14 +66,16 @@ export function actCopy(act, lang) {
   return c;
 }
 
-// The act is one to three short sentences. A longer one gets a smaller
-// size so it never runs off the picture.
+// The act is one to three short sentences, with its Why under it,
+// smaller (his word, 2026-11-30: "maybe the why should be there,
+// under, smaller?"). A longer act gets a smaller size so the two
+// together never run off the picture.
 function actSize(text) {
   const n = [...text].length;
-  if (n > 190) return 56;
-  if (n > 150) return 62;
-  if (n > 110) return 70;
-  return 80;
+  if (n > 190) return 52;
+  if (n > 150) return 58;
+  if (n > 110) return 64;
+  return 72;
 }
 
 function html({ lang, c }) {
@@ -95,7 +97,8 @@ function html({ lang, c }) {
             letter-spacing: 0.32em; text-indent: 0.32em; text-transform: uppercase; color: #D8B778; }
   .middle { align-self: center; display: grid; justify-items: center; padding-bottom: 40px; }
   h1 { font-weight: 400; font-size: ${actSize(c.act)}px; line-height: 1.16; letter-spacing: 0.005em; text-wrap: balance; }
-  .onyou { margin-top: 56px; font-style: italic; font-size: 40px; color: #A5A099; text-wrap: balance; }
+  .why { margin-top: 64px; padding-top: 56px; border-top: 1px solid #211E1B; width: 100%;
+         font-size: 34px; line-height: 1.42; color: #A5A099; text-wrap: pretty; }
   .foot { display: grid; justify-items: center; gap: 30px; width: 100%; }
   .rule { width: 100%; height: 1px; background: #211E1B; }
   .wordmark { font-size: 40px; letter-spacing: 0.32em; text-indent: 0.32em; font-variant-caps: all-small-caps; color: #A5A099; }
@@ -114,7 +117,7 @@ function html({ lang, c }) {
   </div>
   <div class="middle">
     <h1>${esc(c.act)}</h1>
-    ${c.onYou ? `<div class="onyou">${esc(c.onYou)}</div>` : ''}
+    <div class="why">${esc(c.why)}</div>
   </div>
   <div class="foot">
     <div class="rule"></div>
