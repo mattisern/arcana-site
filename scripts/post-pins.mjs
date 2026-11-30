@@ -1,5 +1,7 @@
 // SEND THE DAY'S PICTURES TO PINTEREST, TIKTOK AND INSTAGRAM, ONCE EACH.
 //
+//   POST_PINS_DRY=1 node scripts/post-pins.mjs   says what would go, sends nothing
+//
 // For today's act (data/acts/<date>.json, see build-pins.mjs), each
 // language's picture in pins/ is handed to Buffer (the posting tool
 // Arcana's Pinterest account is connected to), which publishes it at
@@ -29,45 +31,79 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { actCopy, INSTAGRAM_LANG, PIN_LANGS, todaysAct } from './build-pins.mjs';
+import { actCopy, hooksFor, PIN_LANGS, qualityWord, SLIDE_LANG, todaysAct } from './build-pins.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://arcana.lightly.io';
-const APP_URL = `${SITE}/get/`;
+// One link for both stores; `s` names the place, so the stores can
+// count installs per place (see get/index.html).
+const appUrl = (source) => `${SITE}/get/?s=${source}`;
 const POSTED = join(ROOT, 'data', 'pins-posted');
 
 // Arcana's Pinterest account in Buffer, and its board per language.
 // Ids, not secrets: they do nothing without the key.
 const CHANNEL_ID = '6b0d338c8541f09ecbf30e98';
 const TARGETS = {
-  en: { board: '278660364383121623', tail: 'Arcana: real magic, a little each day. For iPhone and Android.' },
-  es: { board: '278660364383121681', tail: 'Arcana: magia de verdad, un poco cada día. Para iPhone y Android.' },
-  sv: { board: '278660364383121683', tail: 'Arcana: riktig magi, lite varje dag. För iPhone och Android.' },
-  pt: { board: '278660364383121684', tail: 'Arcana: magia de verdade, um pouco a cada dia. Para iPhone e Android.' },
+  en: {
+    board: '278660364383121623',
+    tail: 'Arcana: real magic, a little each day. For iPhone and Android.',
+    title: (word) => `Simple spell for ${word}: a two-minute ritual with things at home`,
+    lead: (word) => `A simple spell for ${word}: real magic you can do today.`,
+  },
+  es: {
+    board: '278660364383121681',
+    tail: 'Arcana: magia de verdad, un poco cada día. Para iPhone y Android.',
+    title: (word) => `Hechizo sencillo para ${word}: un ritual de dos minutos con cosas de casa`,
+    lead: (word) => `Un hechizo sencillo para ${word}: magia de verdad que puedes hacer hoy.`,
+  },
+  sv: {
+    board: '278660364383121683',
+    tail: 'Arcana: riktig magi, lite varje dag. För iPhone och Android.',
+    title: (word) => `Enkel ritual för ${word}: två minuter, med saker du har hemma`,
+    lead: (word) => `En enkel ritual för ${word}: riktig magi du kan göra i dag.`,
+  },
+  pt: {
+    board: '278660364383121684',
+    tail: 'Arcana: magia de verdade, um pouco a cada dia. Para iPhone e Android.',
+    title: (word) => `Feitiço simples para ${word}: um ritual de dois minutos com coisas de casa`,
+    lead: (word) => `Um feitiço simples para ${word}: magia de verdade que você pode fazer hoje.`,
+  },
 };
+// THE WORDS PEOPLE SEARCH. A pin is found by search, and nobody
+// searches "For courage". On Pinterest the pins that show for this
+// kind of thing are titled "spell for courage", "simple spell for
+// beginners", "ritual for courage" (looked at on Pinterest itself,
+// 2026-11-30). So the title and the first line under the pin use
+// those words; the picture keeps the app's own.
 // The longest text each place takes under a picture, with room to
 // spare (Pinterest 800, TikTok and Instagram 2,200).
 const TEXT_MAX = 760;
 const TEXT_MAX_LONG = 1800;
 
 // Arcana's TikTok account in Buffer. One account, so one language:
-// English. It gets the same picture as a photo post, with the act and
-// its why as the caption. The record's key for it is "tiktok".
+// English. It gets SLIDESHOWS (build-pins.mjs says why): up to three a
+// day, the same act behind three different first pictures, hours
+// apart, so the numbers can say which first picture stops people. The
+// record's keys are "tiktok-a", "tiktok-b", "tiktok-c". (An older
+// "tiktok" key is a single card sent before slideshows; a day that has
+// one skips "tiktok-a".) `at` is the UTC hour each goes out; one whose
+// hour has passed goes out at once.
 const TIKTOK = {
   channelId: '6b0d415f8541f09ecbf38e92',
-  lang: 'en',
-  tags: '#magic #witchtok #realmagic',
+  tags: '#witchtok #spellsforbeginners #magic #realmagic',
+  at: { a: undefined, b: 17, c: 23 },
 };
 
 // Arcana's Instagram account in Buffer (@arcana.realmagic, a business
 // account, connected 2026-11-30 with Instagram alone, no Facebook
-// Page). It gets pins/<date>-instagram.png, the English act drawn
-// 1080 x 1350. A link in an Instagram caption cannot be pressed, so
-// the caption only says where the app is. The record's key is
-// "instagram".
+// Page). It gets ONE slideshow a day: three near-identical posts a day
+// would fill the profile's grid with the same act. The first picture's
+// kind takes turns day by day. A link in an Instagram caption cannot
+// be pressed, so the caption and the last picture say where the app
+// is. The record's key is "instagram".
 const INSTAGRAM = {
   channelId: '6b0d65cd8541f09ecbf4fa92',
-  tags: '#magic #realmagic #witchesofinstagram',
+  tags: '#witchesofinstagram #spells #witchcraft #magic #realmagic',
 };
 
 // Whole parts only, in order, while they fit: the words under a post
@@ -102,7 +138,7 @@ async function isPublic(url, tries = 30) {
   return false;
 }
 
-async function createPost(key, { channelId, text, imageUrl, metadata }) {
+async function createPost(key, { channelId, text, imageUrls, metadata, dueAt }) {
   const query = `mutation($input: CreatePostInput!) {
     createPost(input: $input) {
       ... on PostActionSuccess { post { id status } }
@@ -113,8 +149,8 @@ async function createPost(key, { channelId, text, imageUrl, metadata }) {
     text,
     channelId,
     schedulingType: 'automatic',
-    mode: 'shareNow',
-    assets: [{ image: { url: imageUrl } }],
+    ...(dueAt ? { mode: 'customScheduled', dueAt } : { mode: 'shareNow' }),
+    assets: imageUrls.map((url) => ({ image: { url } })),
     metadata,
   };
   const response = await fetch('https://api.buffer.com', {
@@ -131,7 +167,7 @@ async function createPost(key, { channelId, text, imageUrl, metadata }) {
 
 async function main() {
   const key = process.env.BUFFER_API_KEY?.trim();
-  if (!key) {
+  if (!key && process.env.POST_PINS_DRY !== '1') {
     console.log('no BUFFER_API_KEY: nothing is posted');
     return;
   }
@@ -146,60 +182,104 @@ async function main() {
   const record = existsSync(recordPath) ? JSON.parse(readFileSync(recordPath, 'utf8')) : {};
 
   const clean = (parts) => parts.map((p) => p.replace(/\s+/g, ' ').trim());
-  // Everything to send today: a pin per language, then TikTok, then
-  // Instagram. `name` is the key in the day's record; `picture` is
-  // the file's name in pins/ after the date.
+  // Everything to send today: a pin per language, then TikTok's
+  // slideshows, then Instagram's. `name` is the key in the day's
+  // record; `pictures` are paths on the site, in the order shown.
   const sends = [];
+  const day = reading.date;
   for (const lang of Object.keys(PIN_LANGS)) {
     const target = TARGETS[lang];
     const c = actCopy(reading, lang);
     if (!target || !c) continue;
+    const word = qualityWord(c);
     sends.push({
       name: lang,
-      picture: lang,
+      pictures: [`pins/${day}-${lang}.png`],
       channelId: CHANNEL_ID,
-      text: fit(clean([c.act, c.why, c.sky ?? '']), TEXT_MAX, [target.tail]),
-      metadata: { pinterest: { boardServiceId: target.board, title: c.title ?? c.for, url: APP_URL } },
-    });
-  }
-  const tiktokCopy = actCopy(reading, TIKTOK.lang);
-  if (tiktokCopy) {
-    sends.push({
-      name: 'tiktok',
-      picture: TIKTOK.lang,
-      channelId: TIKTOK.channelId,
-      text: fit(clean([tiktokCopy.act, tiktokCopy.why, tiktokCopy.sky ?? '']), TEXT_MAX_LONG, [TARGETS[TIKTOK.lang].tail, TIKTOK.tags]),
-      metadata: { tiktok: { title: tiktokCopy.title ?? tiktokCopy.for } },
+      text: fit(clean([target.lead(word), c.act, c.why, c.sky ?? '']), TEXT_MAX, [target.tail]),
+      metadata: {
+        pinterest: {
+          boardServiceId: target.board,
+          title: (c.title ?? target.title(word)).slice(0, 100),
+          url: appUrl(`pin-${lang}`),
+        },
+      },
     });
   }
 
-  const instagramCopy = actCopy(reading, INSTAGRAM_LANG);
-  if (instagramCopy) {
-    sends.push({
-      name: 'instagram',
-      picture: 'instagram',
-      channelId: INSTAGRAM.channelId,
-      text: fit(clean([instagramCopy.act, instagramCopy.why, instagramCopy.sky ?? '']), TEXT_MAX_LONG, [TARGETS[INSTAGRAM_LANG].tail, INSTAGRAM.tags]),
-      metadata: { instagram: { type: 'post', shouldShareToFeed: true } },
-    });
+  // The slideshows: first picture, act, why, where the app is.
+  const slideCopy = actCopy(reading, SLIDE_LANG);
+  const hooks = hooksFor(reading);
+  const kinds = Object.keys(hooks).sort();
+  const slides = (kind) => [
+    `pins/${day}-s-hook-${kind}.png`,
+    `pins/${day}-s-act.png`,
+    `pins/${day}-s-why.png`,
+    'slides/app-en.png',
+  ];
+  const under = (c) => clean([c.act, c.why, c.sky ?? '']);
+  // The first picture's line opens the text too, as a sentence.
+  const opening = (kind) => (/[.!?…]$/.test(hooks[kind].big) ? hooks[kind].big : `${hooks[kind].big}.`);
+  if (slideCopy) {
+    const word = qualityWord(slideCopy);
+    for (const kind of kinds) {
+      if (kind === 'a' && record.tiktok) continue;
+      const hour = TIKTOK.at[kind];
+      const due = hour === undefined ? undefined : new Date(`${day}T${String(hour).padStart(2, '0')}:00:00.000Z`);
+      sends.push({
+        name: `tiktok-${kind}`,
+        pictures: slides(kind),
+        channelId: TIKTOK.channelId,
+        // A time less than ten minutes away, or gone, means now.
+        dueAt: due && due.getTime() - Date.now() > 10 * 60 * 1000 ? due.toISOString() : undefined,
+        text: fit([opening(kind), ...under(slideCopy)], TEXT_MAX_LONG, [TARGETS[SLIDE_LANG].tail, TIKTOK.tags]),
+        metadata: { tiktok: { title: `A spell for ${word}` } },
+      });
+    }
+    if (kinds.length) {
+      const turn = Math.floor(Date.parse(`${day}T12:00:00Z`) / 86_400_000) % kinds.length;
+      const kind = kinds[turn];
+      sends.push({
+        name: 'instagram',
+        pictures: slides(kind),
+        channelId: INSTAGRAM.channelId,
+        text: fit([opening(kind), ...under(slideCopy)], TEXT_MAX_LONG, [TARGETS[SLIDE_LANG].tail, INSTAGRAM.tags]),
+        metadata: { instagram: { type: 'post', shouldShareToFeed: true } },
+      });
+    }
+  }
+  if (process.env.POST_PINS_DRY === '1') {
+    // Say what would be sent, and send nothing.
+    for (const send of sends) {
+      console.log(`\n[${send.name}]${record[send.name] ? ' (already sent)' : ''} ${send.dueAt ?? 'now'}\n  ${send.pictures.join('\n  ')}\n  ${JSON.stringify(send.metadata)}\n  ${send.text}`);
+    }
+    return;
   }
 
   let failed = 0;
   for (const send of sends) {
     if (record[send.name]) continue;
-    if (!existsSync(join(ROOT, 'pins', `${reading.date}-${send.picture}.png`))) {
-      console.log(`${send.name}: no picture, skipped`);
+    if (!send.pictures.every((path) => existsSync(join(ROOT, path)))) {
+      console.log(`${send.name}: a picture is missing, skipped`);
       continue;
     }
-    const imageUrl = `${SITE}/pins/${reading.date}-${send.picture}.png`;
-    if (!(await isPublic(imageUrl))) {
-      console.log(`${send.name}: the picture is not public yet, left for the next run`);
+    const imageUrls = send.pictures.map((path) => `${SITE}/${path}`);
+    let allPublic = true;
+    for (const url of imageUrls) allPublic = allPublic && (await isPublic(url));
+    if (!allPublic) {
+      console.log(`${send.name}: a picture is not public yet, left for the next run`);
       failed += 1;
       continue;
     }
     try {
-      const post = await createPost(key, { channelId: send.channelId, text: send.text, imageUrl, metadata: send.metadata });
-      record[send.name] = { id: post.id, at: new Date().toISOString() };
+      const post = await createPost(key, {
+        channelId: send.channelId,
+        text: send.text,
+        imageUrls,
+        metadata: send.metadata,
+        dueAt: send.dueAt,
+      });
+      record[send.name] = { id: post.id, at: new Date().toISOString(), ...(send.dueAt ? { dueAt: send.dueAt } : {}) };
       // Written after every success, so a later failure never loses it.
       writeFileSync(recordPath, `${JSON.stringify(record, null, 2)}\n`);
       console.log(`${send.name}: sent (${post.status ?? 'accepted'})`);
