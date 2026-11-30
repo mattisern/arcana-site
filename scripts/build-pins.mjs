@@ -8,8 +8,10 @@
 // first day's pins carried the sky reading's headline, which was
 // astrology, and were replaced by this the same day.)
 //
-// The acts live in data/acts/<date>.json, written ahead of time and
-// read by a person before they are published:
+// The acts live in data/acts/<date>.json. Since 2026-11-30 the file is
+// the Wizard's own act for the day, fetched from the relay by
+// scripts/fetch-act.mjs just before this runs; a file committed by
+// hand for a date still wins. Its shape:
 //   { "date": "2026-12-01", "quality": "Courage",
 //     "copy": { "en": { "for": "For courage", "act": "…", "why": "…" } } }
 // A day with no file gets no picture and no post. A language missing
@@ -93,8 +95,20 @@ function actSize(text) {
   return 72;
 }
 
+// The Wizard's Why runs to about sixty words, twice a hand-written
+// one. A longer Why is set smaller, and the act above it a step
+// smaller too, so the two always fit the picture.
+function whyScale(text) {
+  const n = [...text].length;
+  if (n > 420) return 0.76;
+  if (n > 340) return 0.82;
+  if (n > 260) return 0.9;
+  return 1;
+}
+
 function html({ lang, c, shape = 'pin' }) {
   const d = SHAPES[shape];
+  const tight = whyScale(c.why);
   const font = (file) => pathToFileURL(join(FONTS, file)).href;
   return `<!doctype html>
 <html lang="${PIN_LANGS[lang].htmlLang}">
@@ -112,9 +126,9 @@ function html({ lang, c, shape = 'pin' }) {
   .kicker { margin-top: ${d.kicker}px; font-family: Newsreader, Georgia, serif; font-weight: 500; font-size: 24px;
             letter-spacing: 0.32em; text-indent: 0.32em; text-transform: uppercase; color: #D8B778; }
   .middle { align-self: center; display: grid; justify-items: center; padding-bottom: 40px; }
-  h1 { font-weight: 400; font-size: ${Math.round(actSize(c.act) * d.act)}px; line-height: 1.16; letter-spacing: 0.005em; text-wrap: balance; }
+  h1 { font-weight: 400; font-size: ${Math.round(actSize(c.act) * d.act * (tight < 1 ? 0.92 : 1))}px; line-height: 1.16; letter-spacing: 0.005em; text-wrap: balance; }
   .why { margin-top: ${d.gap}px; padding-top: ${d.gap - 8}px; border-top: 1px solid #211E1B; width: 100%;
-         font-size: ${d.why}px; line-height: 1.42; color: #A5A099; text-wrap: pretty; }
+         font-size: ${Math.round(d.why * tight)}px; line-height: 1.42; color: #A5A099; text-wrap: pretty; }
   .foot { display: grid; justify-items: center; gap: 30px; width: 100%; }
   .rule { width: 100%; height: 1px; background: #211E1B; }
   .wordmark { font-size: ${d.wordmark}px; letter-spacing: 0.32em; text-indent: 0.32em; font-variant-caps: all-small-caps; color: #A5A099; }

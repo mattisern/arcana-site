@@ -63,6 +63,11 @@ jobs:
             sleep 120
           done
           exit 1
+      # The Wizard's act for today, from the relay, saved as
+      # data/acts/<date>.json. A file already there wins. Never fails
+      # the job: a day with no act has no post.
+      - name: Fetch the day's act from the wizard
+        run: node scripts/fetch-act.mjs
       # Drawn with the Chrome already on the runner. A day whose
       # pictures exist is left alone. A failure here must not stop the
       # pages, so it only warns.
@@ -75,6 +80,7 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add data/sky data/fresh-urls.txt sky es sv pt sitemap.xml robots.txt
           if [ -d pins ]; then git add pins; fi
+          if [ -d data/acts ]; then git add data/acts; fi
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "nothing new"
