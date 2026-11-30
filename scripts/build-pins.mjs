@@ -23,6 +23,10 @@
 //
 //   node scripts/build-pins.mjs
 //
+// INSTAGRAM gets the English act once more in its own shape, 1080 x
+// 1350 (pins/<date>-instagram.png): Instagram refuses a picture as
+// tall as a pin. Same words, same dress, a little tighter.
+//
 // A picture that already exists is left alone. Run by
 // .github/workflows/sky.yml.
 
@@ -43,6 +47,15 @@ export const PIN_LANGS = {
   sv: { htmlLang: 'sv', foot: 'Riktig magi · i App Store' },
   pt: { htmlLang: 'pt-BR', foot: 'Magia de verdade · na App Store' },
 };
+
+// The two shapes a picture is drawn in. `act` scales the act's size;
+// the rest are pixels.
+export const SHAPES = {
+  pin: { w: 1000, h: 1500, pad: '150px 104px 120px', act: 1, why: 34, gap: 64, kicker: 72, mark: 84, wordmark: 40 },
+  instagram: { w: 1080, h: 1350, pad: '96px 104px 80px', act: 0.9, why: 32, gap: 44, kicker: 52, mark: 76, wordmark: 36 },
+};
+// Instagram is one account, so one language.
+export const INSTAGRAM_LANG = 'en';
 
 const esc = (s) =>
   String(s ?? '')
@@ -78,7 +91,8 @@ function actSize(text) {
   return 72;
 }
 
-function html({ lang, c }) {
+function html({ lang, c, shape = 'pin' }) {
+  const d = SHAPES[shape];
   const font = (file) => pathToFileURL(join(FONTS, file)).href;
   return `<!doctype html>
 <html lang="${PIN_LANGS[lang].htmlLang}">
@@ -89,26 +103,26 @@ function html({ lang, c }) {
   @font-face { font-family: 'EB Garamond'; font-weight: 400; font-style: italic; src: url('${font('EBGaramond_400Regular_Italic.ttf')}'); }
   @font-face { font-family: 'Newsreader'; font-weight: 500; font-style: normal; src: url('${font('Newsreader_500Medium.ttf')}'); }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  html, body { width: 1000px; height: 1500px; background: #0B0A09; overflow: hidden; }
+  html, body { width: ${d.w}px; height: ${d.h}px; background: #0B0A09; overflow: hidden; }
   body { color: #EDE9E3; font-family: 'EB Garamond', Georgia, serif; -webkit-font-smoothing: antialiased;
-         display: grid; grid-template-rows: auto 1fr auto; justify-items: center; padding: 150px 104px 120px; text-align: center; }
+         display: grid; grid-template-rows: auto 1fr auto; justify-items: center; padding: ${d.pad}; text-align: center; }
   .top { display: grid; justify-items: center; }
-  .kicker { margin-top: 72px; font-family: Newsreader, Georgia, serif; font-weight: 500; font-size: 24px;
+  .kicker { margin-top: ${d.kicker}px; font-family: Newsreader, Georgia, serif; font-weight: 500; font-size: 24px;
             letter-spacing: 0.32em; text-indent: 0.32em; text-transform: uppercase; color: #D8B778; }
   .middle { align-self: center; display: grid; justify-items: center; padding-bottom: 40px; }
-  h1 { font-weight: 400; font-size: ${actSize(c.act)}px; line-height: 1.16; letter-spacing: 0.005em; text-wrap: balance; }
-  .why { margin-top: 64px; padding-top: 56px; border-top: 1px solid #211E1B; width: 100%;
-         font-size: 34px; line-height: 1.42; color: #A5A099; text-wrap: pretty; }
+  h1 { font-weight: 400; font-size: ${Math.round(actSize(c.act) * d.act)}px; line-height: 1.16; letter-spacing: 0.005em; text-wrap: balance; }
+  .why { margin-top: ${d.gap}px; padding-top: ${d.gap - 8}px; border-top: 1px solid #211E1B; width: 100%;
+         font-size: ${d.why}px; line-height: 1.42; color: #A5A099; text-wrap: pretty; }
   .foot { display: grid; justify-items: center; gap: 30px; width: 100%; }
   .rule { width: 100%; height: 1px; background: #211E1B; }
-  .wordmark { font-size: 40px; letter-spacing: 0.32em; text-indent: 0.32em; font-variant-caps: all-small-caps; color: #A5A099; }
+  .wordmark { font-size: ${d.wordmark}px; letter-spacing: 0.32em; text-indent: 0.32em; font-variant-caps: all-small-caps; color: #A5A099; }
   .where { font-family: Newsreader, Georgia, serif; font-weight: 500; font-size: 18px; letter-spacing: 0.28em;
            text-indent: 0.28em; text-transform: uppercase; color: #57534E; }
 </style>
 </head>
 <body>
   <div class="top">
-    <svg viewBox="0 0 48 48" width="84" height="84" fill="none" stroke="#D8B778" stroke-width="1" aria-hidden="true">
+    <svg viewBox="0 0 48 48" width="${d.mark}" height="${d.mark}" fill="none" stroke="#D8B778" stroke-width="1" aria-hidden="true">
       <mask id="m"><rect x="-2" y="-2" width="52" height="52" fill="white"></rect><rect x="19.9" y="19.9" width="8.2" height="8.2" transform="rotate(45 24 24)" fill="black" stroke="none"></rect></mask>
       <g mask="url(#m)"><line x1="24" y1="0" x2="24" y2="48"></line><line x1="0" y1="24" x2="48" y2="24"></line><line x1="12.1" y1="12.1" x2="35.9" y2="35.9"></line><line x1="12.1" y1="35.9" x2="35.9" y2="12.1"></line></g>
       <rect x="20.8" y="20.8" width="6.4" height="6.4" transform="rotate(45 24 24)"></rect>
@@ -142,12 +156,12 @@ function findChrome() {
 }
 
 /** Draw one language's picture to `out`. Used by the job and by local previews. */
-export function drawPin({ lang, c, out, chrome = findChrome() }) {
+export function drawPin({ lang, c, out, shape = 'pin', chrome = findChrome() }) {
   if (!chrome) throw new Error('no Chrome found to draw with (set CHROME_BIN)');
   const work = mkdtempSync(join(tmpdir(), 'arcana-pins-'));
   try {
     const page = join(work, `${lang}.html`);
-    writeFileSync(page, html({ lang, c }));
+    writeFileSync(page, html({ lang, c, shape }));
     execFileSync(
       chrome,
       [
@@ -156,7 +170,7 @@ export function drawPin({ lang, c, out, chrome = findChrome() }) {
         '--disable-gpu',
         '--hide-scrollbars',
         '--force-device-scale-factor=1',
-        '--window-size=1000,1500',
+        `--window-size=${SHAPES[shape].w},${SHAPES[shape].h}`,
         '--allow-file-access-from-files',
         '--virtual-time-budget=3000',
         `--user-data-dir=${join(work, 'profile')}`,
@@ -185,6 +199,12 @@ function main() {
     const out = join(PINS, `${act.date}-${lang}.png`);
     if (existsSync(out)) continue;
     drawPin({ lang, c, out });
+    drawn += 1;
+  }
+  const forInstagram = actCopy(act, INSTAGRAM_LANG);
+  const instagramOut = join(PINS, `${act.date}-instagram.png`);
+  if (forInstagram && !existsSync(instagramOut)) {
+    drawPin({ lang: INSTAGRAM_LANG, c: forInstagram, out: instagramOut, shape: 'instagram' });
     drawn += 1;
   }
   console.log(`${act.date}: ${drawn} picture(s) drawn`);
