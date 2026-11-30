@@ -5,7 +5,8 @@
 // Arcana's Pinterest account is connected to), which publishes it at
 // once to that language's board. The words under the pin are the
 // act's Why: the piece of magic it teaches. A tap on the pin opens
-// the App Store. The English picture also goes to Arcana's TikTok as a
+// /get/, which sends an iPhone to the App Store and an Android phone
+// to Google Play. The English picture also goes to Arcana's TikTok as a
 // photo post, and, in Instagram's own shape, to Arcana's Instagram.
 //
 // ONCE: data/pins-posted/<date>.json records what Buffer accepted, per
@@ -31,17 +32,17 @@ import { actCopy, INSTAGRAM_LANG, PIN_LANGS, todaysAct } from './build-pins.mjs'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://arcana.lightly.io';
-const APP_URL = 'https://apps.apple.com/app/id6791719419';
+const APP_URL = `${SITE}/get/`;
 const POSTED = join(ROOT, 'data', 'pins-posted');
 
 // Arcana's Pinterest account in Buffer, and its board per language.
 // Ids, not secrets: they do nothing without the key.
 const CHANNEL_ID = '6b0d338c8541f09ecbf30e98';
 const TARGETS = {
-  en: { board: '278660364383121623', tail: 'Arcana: real magic, a little each day. On the App Store.' },
-  es: { board: '278660364383121681', tail: 'Arcana: magia de verdad, un poco cada día. En el App Store.' },
-  sv: { board: '278660364383121683', tail: 'Arcana: riktig magi, lite varje dag. I App Store.' },
-  pt: { board: '278660364383121684', tail: 'Arcana: magia de verdade, um pouco a cada dia. Na App Store.' },
+  en: { board: '278660364383121623', tail: 'Arcana: real magic, a little each day. For iPhone and Android.' },
+  es: { board: '278660364383121681', tail: 'Arcana: magia de verdad, un poco cada día. Para iPhone y Android.' },
+  sv: { board: '278660364383121683', tail: 'Arcana: riktig magi, lite varje dag. För iPhone och Android.' },
+  pt: { board: '278660364383121684', tail: 'Arcana: magia de verdade, um pouco a cada dia. Para iPhone e Android.' },
 };
 const TEXT_MAX = 480;
 

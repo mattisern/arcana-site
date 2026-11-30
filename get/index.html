@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get Arcana</title>
+<meta name="description" content="Arcana: an app for practicing real magic. For iPhone and Android.">
+<meta name="theme-color" content="#0B0A09">
+<meta name="apple-itunes-app" content="app-id=6791719419">
+<link rel="icon" href="/arcana-icon.png" type="image/png">
+<link rel="canonical" href="https://arcana.lightly.io/get/">
+<!--
+  ONE LINK FOR BOTH STORES. Everything Arcana posts outside the app
+  points here (scripts/post-pins.mjs). An iPhone or iPad is sent on to
+  the App Store, an Android phone to Google Play; any other screen sees
+  both buttons. The page stays readable with scripts off. The words
+  follow the browser's language: en, es, sv, pt.
+-->
+<script>
+  (function () {
+    var ua = navigator.userAgent || '';
+    var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    if (ios) location.replace('https://apps.apple.com/app/id6791719419');
+    else if (/Android/.test(ua)) location.replace('https://play.google.com/store/apps/details?id=io.lightly.arcana');
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;1,400&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #0B0A09; }
+  body { color: #EDE9E3; font-family: 'EB Garamond', Garamond, Georgia, serif; -webkit-font-smoothing: antialiased; }
+  .page { min-height: 100vh; display: grid; align-content: center; justify-items: center; padding: 72px 28px; text-align: center; }
+  .wordmark { margin-top: 40px; font-size: 21px; letter-spacing: 0.32em; text-indent: 0.32em;
+              font-variant-caps: all-small-caps; color: #A5A099; }
+  h1 { margin: 26px 0 0; font-weight: 400; font-size: clamp(34px, 7vw, 52px); line-height: 1.12; text-wrap: balance; }
+  .stores { margin-top: 56px; display: grid; gap: 16px; width: min(340px, 100%); }
+  .stores a { display: block; padding: 18px 20px; border: 1px solid #57534E; color: #EDE9E3; text-decoration: none;
+              font-family: Newsreader, Georgia, serif; font-weight: 500; font-size: 13px; letter-spacing: 0.26em;
+              text-indent: 0.26em; text-transform: uppercase; }
+  .stores a:hover { border-color: #D8B778; color: #D8B778; }
+</style>
+</head>
+<body>
+<main class="page">
+  <svg viewBox="0 0 48 48" width="72" height="72" fill="none" stroke="#D8B778" stroke-width="1" aria-hidden="true">
+    <mask id="m"><rect x="-2" y="-2" width="52" height="52" fill="white"></rect><rect x="19.9" y="19.9" width="8.2" height="8.2" transform="rotate(45 24 24)" fill="black" stroke="none"></rect></mask>
+    <g mask="url(#m)"><line x1="24" y1="0" x2="24" y2="48"></line><line x1="0" y1="24" x2="48" y2="24"></line><line x1="12.1" y1="12.1" x2="35.9" y2="35.9"></line><line x1="12.1" y1="35.9" x2="35.9" y2="12.1"></line></g>
+    <rect x="20.8" y="20.8" width="6.4" height="6.4" transform="rotate(45 24 24)"></rect>
+  </svg>
+  <div class="wordmark">Arcana</div>
+  <h1 id="line">An app for practicing real magic.</h1>
+  <div class="stores">
+    <a id="ios" href="https://apps.apple.com/app/id6791719419">Get it for iPhone</a>
+    <a id="android" href="https://play.google.com/store/apps/details?id=io.lightly.arcana">Get it for Android</a>
+  </div>
+</main>
+<script>
+  (function () {
+    var copy = {
+      es: ['Una app para practicar magia de verdad.', 'Para iPhone', 'Para Android'],
+      sv: ['En app för att utöva riktig magi.', 'Hämta för iPhone', 'Hämta för Android'],
+      pt: ['Um app para praticar magia de verdade.', 'Para iPhone', 'Para Android']
+    };
+    var lang = (navigator.language || 'en').slice(0, 2).toLowerCase();
+    var c = copy[lang];
+    if (!c) return;
+    document.documentElement.lang = lang;
+    document.getElementById('line').textContent = c[0];
+    document.getElementById('ios').textContent = c[1];
+    document.getElementById('android').textContent = c[2];
+  })();
+</script>
+</body>
+</html>
