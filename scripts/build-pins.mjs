@@ -217,7 +217,7 @@ function sizeFor(text, steps) {
   return steps[steps.length - 1][1];
 }
 
-function slideHtml({ kicker, big, bigSize, small, smallSize = 34, next }) {
+function slideHtml({ kicker, big, bigSize, small, smallSize = 34, next, w = SLIDE.w, h = SLIDE.h }) {
   const font = (file) => pathToFileURL(join(FONTS, file)).href;
   return `<!doctype html>
 <html lang="en">
@@ -228,9 +228,9 @@ function slideHtml({ kicker, big, bigSize, small, smallSize = 34, next }) {
   @font-face { font-family: 'EB Garamond'; font-weight: 400; font-style: italic; src: url('${font('EBGaramond_400Regular_Italic.ttf')}'); }
   @font-face { font-family: 'Newsreader'; font-weight: 500; font-style: normal; src: url('${font('Newsreader_500Medium.ttf')}'); }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  html, body { width: ${SLIDE.w}px; height: ${SLIDE.h}px; background: #0B0A09; overflow: hidden; }
+  html, body { width: ${w}px; height: ${h}px; background: #0B0A09; overflow: hidden; }
   body { color: #EDE9E3; font-family: 'EB Garamond', Georgia, serif; -webkit-font-smoothing: antialiased;
-         display: grid; grid-template-rows: auto 1fr auto; justify-items: center; padding: 110px 104px 84px; text-align: center; }
+         display: grid; grid-template-rows: auto 1fr auto; justify-items: center; padding: 110px ${w < 1080 ? 96 : 104}px 84px; text-align: center; }
   .top { display: grid; justify-items: center; min-height: 150px; }
   .kicker { margin-top: 52px; font-family: Newsreader, Georgia, serif; font-weight: 500; font-size: 24px;
             letter-spacing: 0.32em; text-indent: 0.32em; text-transform: uppercase; color: #D8B778; }
@@ -356,6 +356,119 @@ export function drawSlides({ act, dir = PINS, appDir = SLIDES, chrome = findChro
   return drawn;
 }
 
+// ---------------------------------------------------------------
+// FROM THE OLD BOOKS (data/lore.json): one a day, in turn, beside the
+// day's act. A highlight from a grimoire or a piece of knowledge about
+// magic, with its author and book named (Mattis, 2026-11-30: "it can
+// also show highlights from grimoires, and knowledge about magic in
+// general… quotes, spells, ideas, resonances"). The file's own first
+// lines hold the rule that matters: nothing in it is written from
+// memory.
+//
+// Four pictures to swipe on TikTok and Instagram (the line that makes
+// someone stop, the words from the book with their source, the same
+// in plain words, where the app is) and one tall picture for
+// Pinterest. They are drawn once per item, into lore/, not once per
+// day: the items come round again, and the pictures are reused.
+
+const LORE = join(ROOT, 'data', 'lore.json');
+const LORE_PICS = join(ROOT, 'lore');
+
+/** Today's item (UTC day), with its source line made, or undefined. */
+export function todaysLore(now = new Date()) {
+  if (!existsSync(LORE)) return undefined;
+  const lore = JSON.parse(readFileSync(LORE, 'utf8'));
+  const items = Array.isArray(lore.items) ? lore.items : [];
+  if (!items.length) return undefined;
+  const item = items[Math.floor(now.getTime() / 86_400_000) % items.length];
+  if (!item?.id || !item.hook || !item.text || !item.say) return undefined;
+  const book = item.source ? lore.sources?.[item.source] : undefined;
+  return { ...item, credit: [book, item.where].filter(Boolean).join(' · ') };
+}
+
+/** Where an item's pictures live on the site, in the order shown. */
+export function lorePictures(item) {
+  return {
+    slides: [
+      `lore/${item.id}-hook.png`,
+      `lore/${item.id}-text.png`,
+      `lore/${item.id}-say.png`,
+      'slides/app-library-en.png',
+    ],
+    pin: `lore/${item.id}-pin.png`,
+  };
+}
+
+/** Draw an item's pictures that are not there yet. Returns how many it drew. */
+export function drawLore({ item, dir = LORE_PICS, appDir = SLIDES, chrome = findChrome() }) {
+  mkdirSync(dir, { recursive: true });
+  mkdirSync(appDir, { recursive: true });
+  const pages = [
+    {
+      out: join(dir, `${item.id}-hook.png`),
+      page: slideHtml({
+        kicker: 'From the old books of magic',
+        big: item.hook,
+        bigSize: sizeFor(item.hook, [[60, 84], [40, 96], [0, 108]]),
+        next: 'The book is on the next picture',
+      }),
+    },
+    {
+      out: join(dir, `${item.id}-text.png`),
+      page: slideHtml({
+        kicker: 'From the book',
+        big: item.text,
+        bigSize: sizeFor(item.text, [[190, 50], [140, 56], [90, 64], [0, 76]]),
+        small: item.credit,
+        smallSize: 30,
+        next: 'In plain words, on the next picture',
+      }),
+    },
+    {
+      out: join(dir, `${item.id}-say.png`),
+      page: slideHtml({
+        kicker: 'In plain words',
+        big: item.say,
+        bigSize: sizeFor(item.say, [[200, 48], [150, 54], [100, 60], [0, 68]]),
+        next: 'Real magic · iPhone and Android',
+      }),
+    },
+    {
+      out: join(appDir, 'app-library-en.png'),
+      page: slideHtml({
+        kicker: 'Read, not guessed',
+        big: 'Arcana’s library of correspondences is read against the old books, line by line.',
+        bigSize: 68,
+        small: 'An app for practicing real magic. Search for “Arcana: Real Magic” on iPhone or Android.',
+        smallSize: 38,
+        next: 'Real magic · iPhone and Android',
+      }),
+    },
+    {
+      out: join(dir, `${item.id}-pin.png`),
+      w: 1000,
+      h: 1500,
+      page: slideHtml({
+        w: 1000,
+        h: 1500,
+        kicker: 'From the old books of magic',
+        big: item.hook,
+        bigSize: sizeFor(item.hook, [[60, 76], [40, 88], [0, 100]]),
+        small: [item.text, item.credit].filter(Boolean).join(' — '),
+        smallSize: sizeFor(item.text, [[190, 30], [120, 34], [0, 38]]),
+        next: 'Real magic · iPhone and Android',
+      }),
+    },
+  ];
+  let drawn = 0;
+  for (const { out, page, w = SLIDE.w, h = SLIDE.h } of pages) {
+    if (existsSync(out)) continue;
+    shoot({ page, out, w, h, chrome });
+    drawn += 1;
+  }
+  return drawn;
+}
+
 function findChrome() {
   const candidates = [
     process.env.CHROME_BIN,
@@ -399,9 +512,11 @@ export function drawPin({ lang, c, out, shape = 'pin', chrome = findChrome() }) 
 }
 
 function main() {
+  const lore = todaysLore();
+  if (lore) console.log(`from the old books (${lore.id}): ${drawLore({ item: lore })} picture(s) drawn`);
   const act = todaysAct();
   if (!act) {
-    console.log('no act written for today: no pictures');
+    console.log('no act written for today: no pictures of an act');
     return;
   }
   mkdirSync(PINS, { recursive: true });

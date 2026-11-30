@@ -1,0 +1,189 @@
+{
+  "about": "FROM THE OLD BOOKS: one a day, in turn, beside the day's act (Mattis, 2026-11-30: posts can also show highlights from grimoires and knowledge about magic in general, naming the authors). THE RULE: nothing here is written from memory. Every quote and every attribution was read in a fetched text, either by the app's own library audit (LIBRARY.md in the app's repository, which quotes its sources) or for this file, and `read` says where. A line that could not be read in a source is not added: Dion Fortune and Ficino are named by him and are NOT here yet, for that reason, and neither is Crowley's definition of magick. Quotes keep the old spelling. `say` is Arcana's own plain words about the quote and claims nothing the source does not. Nothing here promises a result or speaks of health or money.",
+  "sources": {
+    "agrippa": "Agrippa, Three Books of Occult Philosophy, 1533 (English of 1651)",
+    "orphic": "The Orphic Hymns, translated by Thomas Taylor, 1792",
+    "crowley": "Aleister Crowley, The Book of the Law, 1909"
+  },
+  "items": [
+    {
+      "id": "agrippa-what-magic-is",
+      "hook": "What is magic? An answer from 1533.",
+      "text": "“Magick is a faculty of wonderfull vertue, full of most high mysteries, containing the most profound Contemplation of most secret things…”",
+      "source": "agrippa",
+      "where": "Book I, chapter 2",
+      "say": "For Agrippa magic is a kind of knowledge: how the things of the world differ and agree, and what happens when the right ones are brought together.",
+      "title": "What is magic? Agrippa's definition from Three Books of Occult Philosophy",
+      "read": "esotericarchives.com/agrippa/agrippa1.htm, read 2026-11-30"
+    },
+    {
+      "id": "planet-numbers",
+      "hook": "Every planet has a number.",
+      "text": "Saturn 3. Jupiter 4. Mars 5. The Sun 6. Venus 7. Mercury 8. The Moon 9.",
+      "source": "agrippa",
+      "where": "Book II, chapter 22",
+      "say": "Each number is the side of the planet's square of numbers: three by three for Saturn, up to nine by nine for the Moon.",
+      "title": "Planetary numbers in magic: the number of each planet, from Agrippa",
+      "read": "LIBRARY.md, 'All seven numbers, verified exactly'"
+    },
+    {
+      "id": "planetary-week",
+      "hook": "Seven days, seven planets.",
+      "text": "Sunday the Sun. Monday the Moon. Tuesday Mars. Wednesday Mercury. Thursday Jupiter. Friday Venus. Saturday Saturn.",
+      "where": "The planetary week, which no old source disputes",
+      "say": "Three English days still say it plainly: Sunday, Monday, Saturday. A working for courage is at home on a Tuesday, one for warmth on a Friday.",
+      "title": "Planetary days of the week: which planet rules each day in magic",
+      "read": "LIBRARY.md, 'All seven days'"
+    },
+    {
+      "id": "venus-plants",
+      "hook": "Venus has three plants.",
+      "text": "The rose, the myrtle and vervain.",
+      "source": "agrippa",
+      "where": "Book I, the things under Venus: “Vervain… Rose, Myrtle tree”",
+      "say": "The same list gives her the emerald and coral, the swan and the dove. Friday is her day.",
+      "title": "Venus correspondences: the plants, stones and animals of Venus in old magic",
+      "read": "LIBRARY.md, 'And these rows are attested, quoted'"
+    },
+    {
+      "id": "sunflower-marigold",
+      "hook": "The sunflower is not an old plant of the Sun.",
+      "text": "It reached Europe in the sixteenth century. The old list of the Sun's plants opens with another flower: “Marigold…”",
+      "source": "agrippa",
+      "where": "Book I, the things under the Sun",
+      "say": "A plant cannot be older in a tradition than its arrival. The marigold is the old flower that follows the sun, and the bay-tree stands in the same list.",
+      "title": "Sun correspondences: why marigold, not sunflower, is the old solar plant",
+      "read": "LIBRARY.md, 'The sunflower could not be classical'"
+    },
+    {
+      "id": "rose-quartz-carnelian",
+      "hook": "Rose quartz is a new love stone.",
+      "text": "The stones of Venus in 1533: “the Berill, Chrysolite, Emrald, Saphir, green Jasper, Corneola, the stone Aetites, the Lazull stone, Corall.”",
+      "source": "agrippa",
+      "where": "Book I, the things under Venus",
+      "say": "Rose quartz is not among them; as a love stone it belongs to the twentieth century. Corneola is carnelian: warm, cheap and easy to hold.",
+      "title": "Venus stones in old magic: carnelian and emerald, not rose quartz",
+      "read": "LIBRARY.md, 'Rose quartz under Venus was twentieth-century'"
+    },
+    {
+      "id": "seven-metals",
+      "hook": "Seven planets, seven metals.",
+      "text": "Lead for Saturn. Tin for Jupiter. Iron for Mars. Gold for the Sun. Copper for Venus. Quicksilver for Mercury. Silver for the Moon.",
+      "source": "agrippa",
+      "where": "Book I and the alchemists' scheme",
+      "say": "Agrippa gives Saturn “Lead, and Gold, by reason of its weight”. Copper for Venus is the alchemists' word: cuprum, from Cyprus, her island.",
+      "title": "Planetary metals in magic: the seven metals and their planets",
+      "read": "LIBRARY.md, 'Six of seven metals' and 'Venus's metal'"
+    },
+    {
+      "id": "mars-things",
+      "hook": "What belongs to Mars.",
+      "text": "“Iron, and red Brass.” The nettle. The blood-stone. The wolf.",
+      "source": "agrippa",
+      "where": "Book I, the things under Mars",
+      "say": "Things that bite, sting and hold an edge. Tuesday is the day of Mars, and his number is five.",
+      "title": "Mars correspondences: the metal, plant, stone and animal of Mars",
+      "read": "LIBRARY.md, attested rows for Mars"
+    },
+    {
+      "id": "sun-things",
+      "hook": "What belongs to the Sun.",
+      "text": "Gold. The bay-tree. The topaz. The lion and the cock. Frankincense.",
+      "source": "agrippa",
+      "where": "Book I, the things under the Sun",
+      "say": "The lion and the cock stand in the same list as gold. Sunday is the Sun's day, and the number is six.",
+      "title": "Sun correspondences: gold, bay laurel, topaz, lion and frankincense",
+      "read": "LIBRARY.md, attested rows for the Sun"
+    },
+    {
+      "id": "moon-things",
+      "hook": "What belongs to the Moon.",
+      "text": "Silver. “Pearls.” “Crystall.” And “the stone Selenites”, the moon-stone.",
+      "source": "agrippa",
+      "where": "Book I, the things under the Moon",
+      "say": "White and clear things. Monday is the Moon's day, and her number is nine.",
+      "title": "Moon correspondences: silver, pearl, crystal and moonstone in old magic",
+      "read": "LIBRARY.md, attested rows for the Moon"
+    },
+    {
+      "id": "jupiter-things",
+      "hook": "What belongs to Jupiter.",
+      "text": "Tin. The oak. The sapphire. The eagle and the hart.",
+      "source": "agrippa",
+      "where": "Book I, the things under Jupiter",
+      "say": "Large, high and generous things. Thursday is Jupiter's day, and the number is four.",
+      "title": "Jupiter correspondences: tin, oak, sapphire, eagle and stag",
+      "read": "LIBRARY.md, attested rows for Jupiter"
+    },
+    {
+      "id": "saturn-things",
+      "hook": "What belongs to Saturn.",
+      "text": "Lead. “The Onix.” The cypress-tree. The crow.",
+      "source": "agrippa",
+      "where": "Book I, the things under Saturn",
+      "say": "Heavy, dark and slow things, and things that last. Saturday is Saturn's day, and the number is three.",
+      "title": "Saturn correspondences: lead, onyx, cypress and crow in old magic",
+      "read": "LIBRARY.md, attested rows for Saturn"
+    },
+    {
+      "id": "mercury-things",
+      "hook": "What belongs to Mercury.",
+      "text": "Quicksilver. The hazel. The agate, which the old book calls “Achates”.",
+      "source": "agrippa",
+      "where": "Book I, the things under Mercury",
+      "say": "A metal that will not hold still, for the planet of words and messages. Wednesday is Mercury's day, and the number is eight.",
+      "title": "Mercury correspondences: quicksilver, hazel and agate in old magic",
+      "read": "LIBRARY.md, attested rows for Mercury"
+    },
+    {
+      "id": "stones-moved",
+      "hook": "Amethyst once belonged to Mars.",
+      "text": "In 1533 the amethyst is listed under Mars, the ruby under the Sun, and lapis lazuli under Venus.",
+      "source": "agrippa",
+      "where": "Book I: “and the Amethist”, “Rubine”, “the Lazull stone”",
+      "say": "Some newer lists put all three elsewhere. Lists of correspondences disagree because they come from different books, which is a good reason to ask which book.",
+      "title": "Crystal correspondences in old magic: amethyst, ruby and lapis lazuli by planet",
+      "read": "LIBRARY.md, 'Attested, but under a different planet'"
+    },
+    {
+      "id": "pepper-sun",
+      "hook": "Pepper is a plant of the Sun.",
+      "text": "So are cedar and ivy, in the list of 1533.",
+      "source": "agrippa",
+      "where": "Book I, the things under the Sun: “Pepper”, “Cedar”, “Ivy”",
+      "say": "Some lists give pepper to Mars for its heat. The list of 1533 reads the same heat as the Sun's.",
+      "title": "Herb correspondences: pepper, cedar and ivy as plants of the Sun",
+      "read": "LIBRARY.md, 'Attested, but under a different planet'"
+    },
+    {
+      "id": "planet-gods",
+      "hook": "Each planet has a god.",
+      "text": "Hermes for Mercury. Aphrodite for Venus. Apollo for the Sun. Diana for the Moon. Ares for Mars. Zeus for Jupiter. Kronos for Saturn.",
+      "source": "agrippa",
+      "where": "Book II, chapter 59",
+      "say": "That chapter sends its reader on to the Orphic hymns, the old songs to these gods.",
+      "title": "Planetary gods in magic: the god of each planet, from Agrippa",
+      "read": "LIBRARY.md, 'Planetary gods'"
+    },
+    {
+      "id": "orphic-scents",
+      "hook": "A scent for each god.",
+      "text": "Storax for Saturn and for Jupiter. Frankincense for Mars and for Mercury. “Frankinsence and Manna” for the Sun. “Aromatics” for the Moon.",
+      "source": "orphic",
+      "where": "the fumigation printed above each hymn",
+      "say": "Each hymn was printed with what to burn while it is sung. The hymn to Venus has none printed, and the gap is left as a gap.",
+      "title": "Planetary incense in old magic: the Orphic hymn fumigations",
+      "read": "LIBRARY.md, 'The Orphic hymn incenses, fetched and quoted'"
+    },
+    {
+      "id": "crowley-star",
+      "hook": "“Every man and every woman is a star.”",
+      "text": "The third line of The Book of the Law.",
+      "source": "crowley",
+      "where": "chapter I, verse 3",
+      "say": "One plain reading: each person has a course of their own, as a star does.",
+      "title": "Aleister Crowley quote: every man and every woman is a star (The Book of the Law)",
+      "read": "en.wikisource.org/wiki/Liber_AL_vel_Legis, read 2026-11-30"
+    }
+  ]
+}
