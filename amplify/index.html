@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Amplify a friend | Arcana</title>
+<meta name="description" content="A friend asks you to amplify their magic: one colour, one word, one breath.">
+<!-- Opened only from a link a person sends. Not a page to find by search. -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0B0A09">
+<meta name="apple-itunes-app" content="app-id=6791719419">
+<meta property="og:title" content="Amplify a friend">
+<meta property="og:description" content="One colour, one word, one breath.">
+<meta property="og:site_name" content="Arcana">
+<meta property="og:image" content="https://arcana.lightly.io/icon-1024.png">
+<link rel="icon" href="/icon-1024.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,500;1,6..72,300&display=swap" rel="stylesheet">
+<!--
+  THE AMPLIFY PAGE (arcana [F233], 2026-11-30). A person using Arcana
+  sends this link to a friend. The friend does not need the app.
+
+  WHAT THE LINK CARRIES, all of it after the #, which a browser never
+  sends to a server: i a random ID made on the sender's phone for that
+  day, c the colour as six hex digits, n the colour's name, w the word,
+  l the language. This host never receives any of it.
+
+  WHAT THIS PAGE SENDS: one thing, and only when Done is tapped. It
+  posts the ID to Arcana's relay, which counts one for it, so the
+  sender's app can say "2 friends amplified you". Never the colour, the
+  word or anything about the person tapping. The browser remembers that
+  this link was done so a second tap does not count twice.
+
+  Everything from the link is written with textContent and the colour is
+  checked as six hex digits before it is used, so a hand-made link can
+  put nothing on this page but text and a colour.
+-->
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #0B0A09; min-height: 100%; }
+  body { color: #EDE9E3; font-family: 'EB Garamond', Garamond, Georgia, serif;
+         -webkit-font-smoothing: antialiased; }
+  a { color: #EDE9E3; text-decoration: none; }
+  a:hover { color: #D8B778; }
+
+  .page { min-height: 100svh; display: grid; justify-items: center; align-content: start;
+          padding: 26px 28px calc(40px + env(safe-area-inset-bottom)); text-align: center; }
+  .wordmark { font-size: 19px; letter-spacing: 0.32em; text-indent: 0.32em;
+              font-variant-caps: all-small-caps; font-feature-settings: 'c2sc' 1, 'smcp' 1; }
+  .wordmark a { color: #A5A099; }
+  .wordmark a:hover { color: #D8B778; }
+  .mark { margin-bottom: 18px; overflow: visible; }
+
+  .kicker { margin-top: 22px; font-family: Newsreader, Georgia, serif; font-size: 11px; font-weight: 500;
+            letter-spacing: 0.32em; text-indent: 0.32em; text-transform: uppercase; color: #D8B778; }
+  h1 { margin: 10px 0 0; font-weight: 400; font-size: clamp(26px, 7vw, 36px); line-height: 1.1;
+       text-wrap: balance; }
+
+  /* The colour: one soft light on the dark, nothing drawn over it. */
+  .light { --c: #D8B778; margin-top: 20px; width: min(150px, 42vw); aspect-ratio: 1; border-radius: 50%;
+           background: radial-gradient(circle at 50% 50%, var(--c) 0%, var(--c) 34%, transparent 70%);
+           opacity: 0.92; animation: breathe 7s ease-in-out infinite; }
+  @keyframes breathe { 0%, 100% { transform: scale(0.94); opacity: 0.78; } 50% { transform: scale(1); opacity: 0.96; } }
+  @media (prefers-reduced-motion: reduce) { .light { animation: none; } }
+
+  .colour { margin-top: 12px; font-family: Newsreader, Georgia, serif; font-size: 11px; font-weight: 500;
+            letter-spacing: 0.32em; text-indent: 0.32em; text-transform: uppercase; color: #A5A099; }
+  .word { margin-top: 8px; font-size: clamp(30px, 9vw, 44px); line-height: 1.12; font-style: italic;
+          overflow-wrap: anywhere; max-width: 100%; }
+
+  .how { margin: 18px 0 0; max-width: 330px; font-size: 20px; line-height: 1.5; text-wrap: pretty; }
+  .note { margin: 10px 0 0; max-width: 330px; font-size: 17px; line-height: 1.5; font-style: italic;
+          color: #A5A099; }
+
+  button.done { margin-top: 22px; appearance: none; background: transparent; cursor: pointer;
+                border: 1px solid #D8B778; color: #D8B778; border-radius: 2px;
+                padding: 17px 44px 16px; font-family: Newsreader, Georgia, serif; font-size: 12px;
+                font-weight: 500; letter-spacing: 0.32em; text-indent: 0.32em; text-transform: uppercase; }
+  button.done:active { background: #D8B778; color: #0B0A09; }
+
+  .after { margin-top: 36px; display: grid; justify-items: center; }
+  .after p { margin: 0; max-width: 330px; font-size: 20px; line-height: 1.5; text-wrap: pretty; }
+  .about { margin-top: 40px; padding-top: 34px; border-top: 1px solid #211E1B; width: min(330px, 100%);
+           display: grid; justify-items: center; gap: 22px; }
+  .about p { margin: 0; font-size: 18px; line-height: 1.5; color: #A5A099; text-wrap: pretty; }
+  .get { font-family: Newsreader, Georgia, serif; font-size: 12px; font-weight: 500;
+         letter-spacing: 0.32em; text-indent: 0.32em; text-transform: uppercase; color: #D8B778;
+         border-bottom: 1px solid #57534E; padding-bottom: 5px; }
+  .get:hover { border-color: #D8B778; }
+
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <svg class="mark" viewBox="0 0 48 48" width="30" height="30" fill="none" stroke="#D8B778" stroke-width="1" aria-hidden="true">
+    <mask id="arcana-mark"><rect x="-2" y="-2" width="52" height="52" fill="white"></rect><rect x="19.9" y="19.9" width="8.2" height="8.2" transform="rotate(45 24 24)" fill="black" stroke="none"></rect></mask>
+    <g mask="url(#arcana-mark)"><line x1="24" y1="0" x2="24" y2="48"></line><line x1="0" y1="24" x2="48" y2="24"></line><line x1="12.1" y1="12.1" x2="35.9" y2="35.9"></line><line x1="12.1" y1="35.9" x2="35.9" y2="12.1"></line></g>
+    <rect x="20.8" y="20.8" width="6.4" height="6.4" transform="rotate(45 24 24)"></rect>
+  </svg>
+  <div class="wordmark"><a href="https://arcana.lightly.io/">Arcana</a></div>
+
+  <!-- The ask: shown when the link is whole. -->
+  <div id="ask" hidden>
+    <div class="kicker" data-t="kicker"></div>
+    <h1 data-t="lead"></h1>
+    <div style="display:grid;justify-items:center">
+      <div class="light" id="light" role="img"></div>
+      <div class="colour" id="colour"></div>
+      <div class="word" id="word"></div>
+    </div>
+    <div id="before" style="display:grid;justify-items:center">
+      <p class="how" data-t="how"></p>
+      <p class="note" data-t="note"></p>
+      <button class="done" id="done" type="button" data-t="done"></button>
+    </div>
+    <div class="after" id="after" hidden>
+      <p data-t="after"></p>
+    </div>
+  </div>
+
+  <!-- A link with a part missing. -->
+  <div id="broken" hidden>
+    <p class="how" data-t="broken"></p>
+  </div>
+
+  <div class="about" id="about" hidden>
+    <p data-t="about"></p>
+    <a class="get" href="https://apps.apple.com/app/id6791719419" rel="noopener noreferrer" data-t="get"></a>
+  </div>
+
+</div>
+<script>
+(function () {
+  var RELAY = 'https://arcana-relay.lightly-arcana.workers.dev/circle/amplify';
+  var WORDS = {
+    en: {
+      title: 'Amplify a friend | Arcana',
+      kicker: 'A friend asks you',
+      lead: 'Amplify their magic.',
+      how: 'Look at the colour. Hold the words in mind. Take one slow breath, for them.',
+      note: 'Nobody has to say what it is for.',
+      done: 'Done',
+      after: 'Done. Your friend sees that someone amplified them. Not who.',
+      about: 'Arcana is an app for doing real magic: one small act a day, toward one thing you want.',
+      get: 'Get Arcana',
+      broken: 'This link is incomplete. Ask your friend to send it again.'
+    },
+    sv: {
+      title: 'Förstärk en vän | Arcana',
+      kicker: 'En vän ber dig',
+      lead: 'Förstärk din väns magi.',
+      how: 'Titta på färgen. Håll orden i tanken. Ta ett långsamt andetag, för din vän.',
+      note: 'Ingen behöver säga vad det är till för.',
+      done: 'Klart',
+      after: 'Klart. Din vän ser att någon gjorde det. Inte vem.',
+      about: 'Arcana är en app för att göra verklig magi: en liten handling om dagen, mot en sak du vill.',
+      get: 'Hämta Arcana',
+      broken: 'Länken är inte hel. Be din vän skicka den igen.'
+    },
+    es: {
+      title: 'Amplifica a alguien | Arcana',
+      kicker: 'Alguien te pide',
+      lead: 'Amplifica su magia.',
+      how: 'Mira el color. Mantén las palabras en mente. Respira una vez, despacio, por esa persona.',
+      note: 'Nadie tiene que decir para qué es.',
+      done: 'Hecho',
+      after: 'Hecho. Esa persona ve que alguien amplificó su magia. No quién.',
+      about: 'Arcana es una app para hacer magia de verdad: un acto pequeño al día, hacia una cosa que quieres.',
+      get: 'Descargar Arcana',
+      broken: 'El enlace está incompleto. Pide que te lo envíen otra vez.'
+    },
+    pt: {
+      title: 'Amplifique alguém | Arcana',
+      kicker: 'Alguém te pede',
+      lead: 'Amplifique a magia dessa pessoa.',
+      how: 'Olhe para a cor. Mantenha as palavras em mente. Respire uma vez, devagar, por essa pessoa.',
+      note: 'Ninguém precisa dizer para que é.',
+      done: 'Feito',
+      after: 'Feito. Essa pessoa vê que alguém amplificou a magia dela. Não quem.',
+      about: 'Arcana é um app para fazer magia de verdade: um ato pequeno por dia, em direção a uma coisa que você quer.',
+      get: 'Baixar o Arcana',
+      broken: 'O link está incompleto. Peça para enviarem de novo.'
+    }
+  };
+
+  function show(id, on) { document.getElementById(id).hidden = !on; }
+
+  function remembered(id) {
+    try { return localStorage.getItem('amplified:' + id) === '1'; } catch (e) { return false; }
+  }
+  function remember(id) {
+    try { localStorage.setItem('amplified:' + id, '1'); } catch (e) { /* a private window forgets */ }
+  }
+
+  function render() {
+    var p = new URLSearchParams(location.hash.replace(/^#/, ''));
+    var lang = (p.get('l') || navigator.language || 'en').slice(0, 2).toLowerCase();
+    var words = WORDS[lang] || WORDS.en;
+    document.documentElement.lang = WORDS[lang] ? lang : 'en';
+    document.title = words.title;
+    document.querySelectorAll('[data-t]').forEach(function (el) {
+      el.textContent = words[el.getAttribute('data-t')];
+    });
+
+    var id = /^[a-f0-9]{32}$/.test(p.get('i') || '') ? p.get('i') : null;
+    var hex = /^[0-9a-fA-F]{6}$/.test(p.get('c') || '') ? '#' + p.get('c') : null;
+    var name = (p.get('n') || '').trim().slice(0, 40);
+    var word = (p.get('w') || '').trim().slice(0, 40);
+    var whole = !!(hex && word);
+
+    show('ask', whole);
+    show('broken', !whole);
+    show('about', !whole);
+    if (!whole) return;
+
+    var light = document.getElementById('light');
+    light.style.setProperty('--c', hex);
+    light.setAttribute('aria-label', name);
+    document.getElementById('colour').textContent = name;
+    document.getElementById('word').textContent = word;
+
+    function finished() {
+      show('before', false);
+      show('after', true);
+      show('about', true);
+    }
+    if (id && remembered(id)) { finished(); return; }
+    show('before', true);
+    show('after', false);
+
+    document.getElementById('done').onclick = function () {
+      finished();
+      if (!id || remembered(id)) return;
+      remember(id);
+      // The one thing this page sends: the link's random ID. A miss is
+      // quiet; the breath was taken either way.
+      try {
+        fetch(RELAY, {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ id: id }),
+          keepalive: true,
+          referrerPolicy: 'no-referrer'
+        }).catch(function () {});
+      } catch (e) { /* an old browser: nothing is counted */ }
+    };
+  }
+
+  render();
+  window.addEventListener('hashchange', render);
+})();
+</script>
+</body>
+</html>
