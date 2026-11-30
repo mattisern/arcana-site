@@ -1,11 +1,12 @@
-// SEND THE DAY'S PICTURES TO PINTEREST, ONCE EACH.
+// SEND THE DAY'S PICTURES TO PINTEREST AND TIKTOK, ONCE EACH.
 //
 // For today's act (data/acts/<date>.json, see build-pins.mjs), each
 // language's picture in pins/ is handed to Buffer (the posting tool
 // Arcana's Pinterest account is connected to), which publishes it at
 // once to that language's board. The words under the pin are the
 // act's Why: the piece of magic it teaches. A tap on the pin opens
-// the App Store.
+// the App Store. The English picture also goes to Arcana's TikTok as a
+// photo post.
 //
 // ONCE: data/pins-posted/<date>.json records what Buffer accepted, per
 // language. A language that is in the record is never sent again, so
@@ -44,6 +45,15 @@ const TARGETS = {
 };
 const TEXT_MAX = 480;
 
+// Arcana's TikTok account in Buffer. One account, so one language:
+// English. It gets the same picture as a photo post, with the act and
+// its why as the caption. The record's key for it is "tiktok".
+const TIKTOK = {
+  channelId: '6b0d415f8541f09ecbf38e92',
+  lang: 'en',
+  tags: '#magic #witchtok #realmagic',
+};
+
 // Whole parts only, in order, while they fit: the words under a pin
 // are never cut in the middle of a sentence.
 function fit(parts, max) {
@@ -72,7 +82,7 @@ async function isPublic(url, tries = 30) {
   return false;
 }
 
-async function createPin(key, { text, title, link, board, imageUrl }) {
+async function createPost(key, { channelId, text, imageUrl, metadata }) {
   const query = `mutation($input: CreatePostInput!) {
     createPost(input: $input) {
       ... on PostActionSuccess { post { id status } }
@@ -81,11 +91,11 @@ async function createPin(key, { text, title, link, board, imageUrl }) {
   }`;
   const input = {
     text,
-    channelId: CHANNEL_ID,
+    channelId,
     schedulingType: 'automatic',
     mode: 'shareNow',
     assets: [{ image: { url: imageUrl } }],
-    metadata: { pinterest: { boardServiceId: board, title, url: link } },
+    metadata,
   };
   const response = await fetch('https://api.buffer.com', {
     method: 'POST',
@@ -115,40 +125,58 @@ async function main() {
   const recordPath = join(POSTED, `${reading.date}.json`);
   const record = existsSync(recordPath) ? JSON.parse(readFileSync(recordPath, 'utf8')) : {};
 
-  let failed = 0;
+  const clean = (parts) => parts.map((p) => p.replace(/\s+/g, ' ').trim());
+  // Everything to send today: a pin per language, then TikTok. `name`
+  // is the key in the day's record.
+  const sends = [];
   for (const lang of Object.keys(PIN_LANGS)) {
     const target = TARGETS[lang];
     const c = actCopy(reading, lang);
     if (!target || !c) continue;
-    if (record[lang]) continue;
-    if (!existsSync(join(ROOT, 'pins', `${reading.date}-${lang}.png`))) {
-      console.log(`${lang}: no picture, skipped`);
+    sends.push({
+      name: lang,
+      lang,
+      channelId: CHANNEL_ID,
+      text: fit(clean([c.act, c.why, target.tail]), TEXT_MAX),
+      metadata: { pinterest: { boardServiceId: target.board, title: c.title ?? c.for, url: APP_URL } },
+    });
+  }
+  const tiktokCopy = actCopy(reading, TIKTOK.lang);
+  if (tiktokCopy) {
+    sends.push({
+      name: 'tiktok',
+      lang: TIKTOK.lang,
+      channelId: TIKTOK.channelId,
+      text: fit(clean([tiktokCopy.act, tiktokCopy.why, TARGETS[TIKTOK.lang].tail, TIKTOK.tags]), TEXT_MAX),
+      metadata: { tiktok: { title: tiktokCopy.title ?? tiktokCopy.for } },
+    });
+  }
+
+  let failed = 0;
+  for (const send of sends) {
+    if (record[send.name]) continue;
+    if (!existsSync(join(ROOT, 'pins', `${reading.date}-${send.lang}.png`))) {
+      console.log(`${send.name}: no picture, skipped`);
       continue;
     }
-    const imageUrl = `${SITE}/pins/${reading.date}-${lang}.png`;
+    const imageUrl = `${SITE}/pins/${reading.date}-${send.lang}.png`;
     if (!(await isPublic(imageUrl))) {
-      console.log(`${lang}: the picture is not public yet, left for the next run`);
+      console.log(`${send.name}: the picture is not public yet, left for the next run`);
       failed += 1;
       continue;
     }
     try {
-      const post = await createPin(key, {
-        text: fit([c.act, c.why, target.tail].map((p) => p.replace(/\s+/g, ' ').trim()), TEXT_MAX),
-        title: c.title ?? c.for,
-        link: APP_URL,
-        board: target.board,
-        imageUrl,
-      });
-      record[lang] = { id: post.id, at: new Date().toISOString() };
+      const post = await createPost(key, { channelId: send.channelId, text: send.text, imageUrl, metadata: send.metadata });
+      record[send.name] = { id: post.id, at: new Date().toISOString() };
       // Written after every success, so a later failure never loses it.
       writeFileSync(recordPath, `${JSON.stringify(record, null, 2)}\n`);
-      console.log(`${lang}: sent (${post.status ?? 'accepted'})`);
+      console.log(`${send.name}: sent (${post.status ?? 'accepted'})`);
     } catch (error) {
       failed += 1;
-      console.log(`${lang}: Buffer refused: ${error.message}`);
+      console.log(`${send.name}: Buffer refused: ${error.message}`);
     }
   }
-  console.log(`${reading.date}: ${Object.keys(record).length} of ${Object.keys(TARGETS).length} sent${failed ? `, ${failed} left for the next run` : ''}`);
+  console.log(`${reading.date}: ${Object.keys(record).length} of ${sends.length} sent${failed ? `, ${failed} left for the next run` : ''}`);
 }
 
 main().catch((error) => {

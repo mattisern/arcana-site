@@ -106,7 +106,7 @@ jobs:
       # refused is tried again by the next run, and one already sent is
       # skipped by the record in data/pins-posted. The script waits for
       # each picture to answer at its public address first.
-      - name: Send the day's pictures to Pinterest
+      - name: Send the day's pictures to Pinterest and TikTok
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: node scripts/post-pins.mjs
