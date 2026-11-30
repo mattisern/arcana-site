@@ -4,6 +4,12 @@
 # Nobody has to do anything. It calls no language model and costs
 # nothing: the reading is the one the app already shows that day.
 #
+# THE SAME RUN POSTS THE DAY TO PINTEREST. It draws one picture per
+# language (scripts/build-pins.mjs), and once the pictures are public
+# it hands them to Buffer, which pins each to its board
+# (scripts/post-pins.mjs, with the repository secret BUFFER_API_KEY).
+# Each language is posted once per day, however often this runs.
+#
 # From 00:07 UTC: the relay's day turns at 00:00 UTC and the reading
 # for the new day is written the evening before, so it is there to
 # fetch.
@@ -41,7 +47,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
@@ -57,12 +63,18 @@ jobs:
             sleep 120
           done
           exit 1
+      # Drawn with the Chrome already on the runner. A day whose
+      # pictures exist is left alone. A failure here must not stop the
+      # pages, so it only warns.
+      - name: Draw the day's pictures
+        run: node scripts/build-pins.mjs || echo "::warning::the day's pictures were not drawn"
       - name: Commit the new day
         id: commit
         run: |
           git config user.name "Arcana sky pages"
           git config user.email "actions@users.noreply.github.com"
           git add data/sky data/fresh-urls.txt sky es sv pt sitemap.xml robots.txt
+          if [ -d pins ]; then git add pins; fi
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "nothing new"
@@ -90,3 +102,20 @@ jobs:
           curl -sS -o /dev/null -w "indexnow answered %{http_code}\n" -X POST "https://api.indexnow.org/indexnow" \
             -H "content-type: application/json; charset=utf-8" \
             -d "{\"host\":\"arcana.lightly.io\",\"key\":\"91b735aba9f5f5db4c9139d1d737268a\",\"keyLocation\":\"https://arcana.lightly.io/91b735aba9f5f5db4c9139d1d737268a.txt\",\"urlList\":$urls}" || true
+      # Every run, not only the one that committed: a language Buffer
+      # refused is tried again by the next run, and one already sent is
+      # skipped by the record in data/pins-posted. The script waits for
+      # each picture to answer at its public address first.
+      - name: Send the day's pictures to Pinterest
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: node scripts/post-pins.mjs
+      - name: Commit what was sent
+        run: |
+          if [ -d data/pins-posted ]; then git add data/pins-posted; fi
+          if git diff --cached --quiet; then
+            echo "nothing sent this run"
+          else
+            git commit -m "Pins sent: $(date -u +%F)"
+            git push origin HEAD:main
+          fi
