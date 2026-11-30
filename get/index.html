@@ -15,13 +15,30 @@
   the App Store, an Android phone to Google Play; any other screen sees
   both buttons. The page stays readable with scripts off. The words
   follow the browser's language: en, es, sv, pt.
+
+  WHERE AN INSTALL CAME FROM. Each place Arcana posts links here with
+  its own short name: /get/?s=pin-en, ?s=mail, ?s=tiktok. The name is
+  handed on to the store, which counts installs per name: Google Play
+  as the install referrer, the App Store as the campaign (ct). The App
+  Store only counts a campaign when the link also carries Arcana's
+  provider number (pt); until PT below is filled in, iPhone installs
+  are not split by place. Nothing about the visitor is kept here: the
+  page has no counter and sets no cookie.
 -->
 <script>
+  var PT = ''; // Arcana's App Store provider number, from App Store Connect.
+  var source = (function () {
+    var m = /[?&]s=([a-z0-9-]{1,30})(?:&|$)/.exec(location.search);
+    return m ? m[1] : 'site';
+  })();
+  var IOS_URL = 'https://apps.apple.com/app/id6791719419?mt=8&ct=' + source + (PT ? '&pt=' + PT : '');
+  var ANDROID_URL = 'https://play.google.com/store/apps/details?id=io.lightly.arcana&referrer=' +
+    encodeURIComponent('utm_source=' + source + '&utm_medium=social&utm_campaign=arcana');
   (function () {
     var ua = navigator.userAgent || '';
     var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
-    if (ios) location.replace('https://apps.apple.com/app/id6791719419');
-    else if (/Android/.test(ua)) location.replace('https://play.google.com/store/apps/details?id=io.lightly.arcana');
+    if (ios) location.replace(IOS_URL);
+    else if (/Android/.test(ua)) location.replace(ANDROID_URL);
   })();
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -63,6 +80,8 @@
       sv: ['En app för att utöva riktig magi.', 'Hämta för iPhone', 'Hämta för Android'],
       pt: ['Um app para praticar magia de verdade.', 'Para iPhone', 'Para Android']
     };
+    document.getElementById('ios').href = IOS_URL;
+    document.getElementById('android').href = ANDROID_URL;
     var lang = (navigator.language || 'en').slice(0, 2).toLowerCase();
     var c = copy[lang];
     if (!c) return;

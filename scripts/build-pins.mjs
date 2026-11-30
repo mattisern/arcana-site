@@ -25,9 +25,22 @@
 //
 //   node scripts/build-pins.mjs
 //
-// INSTAGRAM gets the English act once more in its own shape, 1080 x
-// 1350 (pins/<date>-instagram.png): Instagram refuses a picture as
-// tall as a pin. Same words, same dress, a little tighter.
+// TIKTOK AND INSTAGRAM get a SLIDESHOW, not one card (2026-11-30): one
+// still picture from an account nobody follows reaches almost nobody
+// there; several pictures to swipe are what those two show to
+// strangers. Four pictures, 1080 x 1350, English:
+//   1. a first picture that makes someone stop  (three kinds, below)
+//   2. the act                                   pins/<date>-s-act.png
+//   3. why this act                              pins/<date>-s-why.png
+//   4. where the app is                          slides/app-en.png
+// THE THREE FIRST PICTURES are three guesses at what stops a thumb,
+// posted apart so the numbers can say which is right:
+//   a. a moment a person knows ("For the thing you keep putting off.",
+//      from data/hooks.json)                     pins/<date>-s-hook-a.png
+//   b. what it is, plainly ("A spell for courage. Two minutes.
+//      Nothing to buy.")                         pins/<date>-s-hook-b.png
+//   c. the Wizard's own public line for the day ("Lake without wind";
+//      only when the act has one)                pins/<date>-s-hook-c.png
 //
 // A picture that already exists is left alone. Run by
 // .github/workflows/sky.yml.
@@ -159,6 +172,190 @@ function html({ lang, c, shape = 'pin' }) {
 `;
 }
 
+// ---------------------------------------------------------------
+// The slideshow's pictures.
+
+const SLIDE = { w: 1080, h: 1350 };
+export const SLIDE_LANG = 'en';
+const SLIDES = join(ROOT, 'slides');
+const HOOKS = join(ROOT, 'data', 'hooks.json');
+
+/** "For courage" -> "courage": the quality as a plain word. */
+export function qualityWord(c) {
+  return String(c.for ?? '').replace(/^\S+\s+/, '').trim().toLowerCase();
+}
+
+/** The week's line for a quality from data/hooks.json, or undefined. */
+function situation(act) {
+  if (!existsSync(HOOKS)) return undefined;
+  const lines = JSON.parse(readFileSync(HOOKS, 'utf8'))[act.quality];
+  if (!Array.isArray(lines) || !lines.length) return undefined;
+  const week = Math.floor(Date.parse(`${act.date}T12:00:00Z`) / (7 * 86_400_000));
+  return lines[week % lines.length];
+}
+
+/**
+ * The first pictures this act can have, by kind: { a, b, c }, each
+ * { big, small } or missing. post-pins.mjs asks this too, so the two
+ * scripts always agree on which slideshows exist.
+ */
+export function hooksFor(act) {
+  const c = actCopy(act, SLIDE_LANG);
+  if (!c) return {};
+  const word = qualityWord(c);
+  const hooks = {};
+  const moment = situation(act);
+  if (moment) hooks.a = { big: moment, small: `One act of real magic, ${c.for.toLowerCase()}` };
+  hooks.b = { big: `A spell for ${word}.`, small: 'Two minutes. Nothing to buy.' };
+  if (c.share) hooks.c = { big: c.share, small: `Today's magic, ${c.for.toLowerCase()}` };
+  return hooks;
+}
+
+function sizeFor(text, steps) {
+  const n = [...text].length;
+  for (const [over, size] of steps) if (n > over) return size;
+  return steps[steps.length - 1][1];
+}
+
+function slideHtml({ kicker, big, bigSize, small, smallSize = 34, next }) {
+  const font = (file) => pathToFileURL(join(FONTS, file)).href;
+  return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: 'EB Garamond'; font-weight: 400; font-style: normal; src: url('${font('EBGaramond_400Regular.ttf')}'); }
+  @font-face { font-family: 'EB Garamond'; font-weight: 400; font-style: italic; src: url('${font('EBGaramond_400Regular_Italic.ttf')}'); }
+  @font-face { font-family: 'Newsreader'; font-weight: 500; font-style: normal; src: url('${font('Newsreader_500Medium.ttf')}'); }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: ${SLIDE.w}px; height: ${SLIDE.h}px; background: #0B0A09; overflow: hidden; }
+  body { color: #EDE9E3; font-family: 'EB Garamond', Georgia, serif; -webkit-font-smoothing: antialiased;
+         display: grid; grid-template-rows: auto 1fr auto; justify-items: center; padding: 110px 104px 84px; text-align: center; }
+  .top { display: grid; justify-items: center; min-height: 150px; }
+  .kicker { margin-top: 52px; font-family: Newsreader, Georgia, serif; font-weight: 500; font-size: 24px;
+            letter-spacing: 0.32em; text-indent: 0.32em; text-transform: uppercase; color: #D8B778; }
+  .middle { align-self: center; display: grid; justify-items: center; padding-bottom: 30px; }
+  h1 { font-weight: 400; font-size: ${bigSize}px; line-height: 1.14; letter-spacing: 0.005em; text-wrap: balance; }
+  .small { margin-top: 52px; font-size: ${smallSize}px; line-height: 1.42; color: #A5A099; text-wrap: pretty; }
+  .foot { display: grid; justify-items: center; gap: 28px; width: 100%; }
+  .rule { width: 100%; height: 1px; background: #211E1B; }
+  .wordmark { font-size: 36px; letter-spacing: 0.32em; text-indent: 0.32em; font-variant-caps: all-small-caps; color: #A5A099; }
+  .next { font-family: Newsreader, Georgia, serif; font-weight: 500; font-size: 18px; letter-spacing: 0.28em;
+          text-indent: 0.28em; text-transform: uppercase; color: #57534E; }
+</style>
+</head>
+<body>
+  <div class="top">
+    <svg viewBox="0 0 48 48" width="76" height="76" fill="none" stroke="#D8B778" stroke-width="1" aria-hidden="true">
+      <mask id="m"><rect x="-2" y="-2" width="52" height="52" fill="white"></rect><rect x="19.9" y="19.9" width="8.2" height="8.2" transform="rotate(45 24 24)" fill="black" stroke="none"></rect></mask>
+      <g mask="url(#m)"><line x1="24" y1="0" x2="24" y2="48"></line><line x1="0" y1="24" x2="48" y2="24"></line><line x1="12.1" y1="12.1" x2="35.9" y2="35.9"></line><line x1="12.1" y1="35.9" x2="35.9" y2="12.1"></line></g>
+      <rect x="20.8" y="20.8" width="6.4" height="6.4" transform="rotate(45 24 24)"></rect>
+    </svg>
+    ${kicker ? `<div class="kicker">${esc(kicker)}</div>` : ''}
+  </div>
+  <div class="middle">
+    <h1>${esc(big)}</h1>
+    ${small ? `<div class="small">${esc(small)}</div>` : ''}
+  </div>
+  <div class="foot">
+    <div class="rule"></div>
+    <div class="wordmark">Arcana</div>
+    <div class="next">${esc(next)}</div>
+  </div>
+</body>
+</html>
+`;
+}
+
+function shoot({ page, out, w, h, chrome }) {
+  if (!chrome) throw new Error('no Chrome found to draw with (set CHROME_BIN)');
+  const work = mkdtempSync(join(tmpdir(), 'arcana-pins-'));
+  try {
+    const file = join(work, 'page.html');
+    writeFileSync(file, page);
+    execFileSync(
+      chrome,
+      [
+        '--headless=new',
+        '--no-sandbox',
+        '--disable-gpu',
+        '--hide-scrollbars',
+        '--force-device-scale-factor=1',
+        `--window-size=${w},${h}`,
+        '--allow-file-access-from-files',
+        '--virtual-time-budget=3000',
+        `--user-data-dir=${join(work, 'profile')}`,
+        `--screenshot=${out}`,
+        pathToFileURL(file).href,
+      ],
+      { stdio: 'ignore', timeout: 120_000 }
+    );
+    if (!existsSync(out)) throw new Error(`Chrome wrote no picture: ${out}`);
+  } finally {
+    rmSync(work, { recursive: true, force: true });
+  }
+}
+
+/**
+ * Draw the day's slideshow pictures that are not there yet. `dir` and
+ * `appDir` let a preview draw somewhere else. Returns how many it drew.
+ */
+export function drawSlides({ act, dir = PINS, appDir = SLIDES, chrome = findChrome() }) {
+  const c = actCopy(act, SLIDE_LANG);
+  if (!c) return 0;
+  const pages = [];
+  const hooks = hooksFor(act);
+  for (const [kind, hook] of Object.entries(hooks)) {
+    pages.push({
+      out: join(dir, `${act.date}-s-hook-${kind}.png`),
+      page: slideHtml({
+        big: hook.big,
+        bigSize: sizeFor(hook.big, [[60, 84], [40, 96], [0, 108]]),
+        small: hook.small,
+        smallSize: 38,
+        next: 'The act is on the next picture',
+      }),
+    });
+  }
+  pages.push({
+    out: join(dir, `${act.date}-s-act.png`),
+    page: slideHtml({
+      kicker: c.for,
+      big: c.act,
+      bigSize: sizeFor(c.act, [[190, 56], [150, 62], [110, 68], [0, 76]]),
+      next: 'Why this act, on the next picture',
+    }),
+  });
+  pages.push({
+    out: join(dir, `${act.date}-s-why.png`),
+    page: slideHtml({
+      kicker: 'Why this act',
+      big: c.why,
+      bigSize: sizeFor(c.why, [[420, 36], [340, 40], [260, 44], [180, 50], [0, 56]]),
+      next: 'Real magic · iPhone and Android',
+    }),
+  });
+  mkdirSync(appDir, { recursive: true });
+  pages.push({
+    out: join(appDir, 'app-en.png'),
+    page: slideHtml({
+      kicker: 'Every morning',
+      big: 'Arcana gives you one act like this each day, for what you want.',
+      bigSize: 76,
+      small: 'An app for practicing real magic. Search for “Arcana: Real Magic” on iPhone or Android.',
+      smallSize: 38,
+      next: 'Real magic · iPhone and Android',
+    }),
+  });
+  let drawn = 0;
+  for (const { out, page } of pages) {
+    if (existsSync(out)) continue;
+    shoot({ page, out, w: SLIDE.w, h: SLIDE.h, chrome });
+    drawn += 1;
+  }
+  return drawn;
+}
+
 function findChrome() {
   const candidates = [
     process.env.CHROME_BIN,
@@ -217,12 +414,7 @@ function main() {
     drawPin({ lang, c, out });
     drawn += 1;
   }
-  const forInstagram = actCopy(act, INSTAGRAM_LANG);
-  const instagramOut = join(PINS, `${act.date}-instagram.png`);
-  if (forInstagram && !existsSync(instagramOut)) {
-    drawPin({ lang: INSTAGRAM_LANG, c: forInstagram, out: instagramOut, shape: 'instagram' });
-    drawn += 1;
-  }
+  drawn += drawSlides({ act });
   console.log(`${act.date}: ${drawn} picture(s) drawn`);
 }
 
