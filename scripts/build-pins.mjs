@@ -41,11 +41,13 @@ const ACTS = join(ROOT, 'data', 'acts');
 const PINS = join(ROOT, 'pins');
 const FONTS = join(ROOT, 'fonts');
 
+// Arcana is on both stores (App Store and Google Play), so the foot
+// names both phones, not one store (his word, 2026-11-30).
 export const PIN_LANGS = {
-  en: { htmlLang: 'en', foot: 'Real magic · on the App Store' },
-  es: { htmlLang: 'es', foot: 'Magia de verdad · en el App Store' },
-  sv: { htmlLang: 'sv', foot: 'Riktig magi · i App Store' },
-  pt: { htmlLang: 'pt-BR', foot: 'Magia de verdade · na App Store' },
+  en: { htmlLang: 'en', foot: 'Real magic · iPhone and Android' },
+  es: { htmlLang: 'es', foot: 'Magia de verdad · iPhone y Android' },
+  sv: { htmlLang: 'sv', foot: 'Riktig magi · iPhone och Android' },
+  pt: { htmlLang: 'pt-BR', foot: 'Magia de verdade · iPhone e Android' },
 };
 
 // The two shapes a picture is drawn in. `act` scales the act's size;
