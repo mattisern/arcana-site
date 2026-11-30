@@ -1,5 +1,5 @@
 {
-  "about": "FROM THE OLD BOOKS: one a day, in turn, beside the day's act (Mattis, 2026-11-30: posts can also show highlights from grimoires and knowledge about magic in general, naming the authors). THE RULE: nothing here is written from memory. Every quote and every attribution was read in a fetched text, either by the app's own library audit (LIBRARY.md in the app's repository, which quotes its sources) or for this file, and `read` says where. A line that could not be read in a source is not added: Dion Fortune and Ficino are named by him and are NOT here yet, for that reason, and neither is Crowley's definition of magick. Quotes keep the old spelling. `say` is Arcana's own plain words about the quote and claims nothing the source does not. Nothing here promises a result or speaks of health or money.",
+  "about": "FROM THE OLD BOOKS: one a day beside the day's act (Mattis, 2026-11-30: posts can also show highlights from grimoires and knowledge about magic in general, naming the authors). THE RULE: nothing here is written from memory. Every quote and every attribution was read in a fetched text, either by the app's own library audit (LIBRARY.md in the app's repository, which quotes its sources) or for this file, and `read` says where. A line that could not be read in a source is not added: Dion Fortune and Ficino are named by him and are NOT here yet, for that reason, and neither is Crowley's definition of magick. Quotes keep the old spelling. `say` is Arcana's own plain words about the quote and claims nothing the source does not. Nothing here promises a result or speaks of health or money. PIECES MARKED by: relay were added by scripts/fetch-lore.mjs, one a day: the relay read a chapter on Wikisource, and its code checked the quote against that chapter letter for letter; `read` is the page where the quote stands.",
   "sources": {
     "agrippa": "Agrippa, Three Books of Occult Philosophy, 1533 (English of 1651)",
     "orphic": "The Orphic Hymns, translated by Thomas Taylor, 1792",
@@ -184,6 +184,17 @@
       "say": "One plain reading: each person has a course of their own, as a star does.",
       "title": "Aleister Crowley quote: every man and every woman is a star (The Book of the Law)",
       "read": "en.wikisource.org/wiki/Liber_AL_vel_Legis, read 2026-11-30"
+    },
+    {
+      "id": "agrippa-1-22-1",
+      "date": "2026-11-30",
+      "hook": "Heaven holds earthly things; earth holds heavenly ones.",
+      "text": "“so in the Heaven are things Terrestriall, but as in their cause, and in a Celestiall manner; and in the Earth are things Celestiall, but after a Terrestriall manner, as in an effect.”",
+      "credit": "Agrippa, Three Books of Occult Philosophy, 1533 (English of 1651) · Book I, chapter 22",
+      "say": "Lower things sit inside higher ones, and higher inside lower. What is earthly exists in the sky as its cause; what is heavenly exists on earth as its result.",
+      "title": "As above so below explained: cause in heaven, effect on earth, from Agrippa",
+      "read": "https://en.wikisource.org/wiki/Three_Books_of_Occult_Philosophy/Book_1/Chapter_22",
+      "by": "relay"
     }
   ]
 }

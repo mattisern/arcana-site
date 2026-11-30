@@ -380,10 +380,17 @@ export function todaysLore(now = new Date()) {
   const lore = JSON.parse(readFileSync(LORE, 'utf8'));
   const items = Array.isArray(lore.items) ? lore.items : [];
   if (!items.length) return undefined;
-  const item = items[Math.floor(now.getTime() / 86_400_000) % items.length];
+  // A piece made today (scripts/fetch-lore.mjs adds one a day, from the
+  // relay) is today's. With none, the earlier pieces take turns.
+  const today = now.toISOString().slice(0, 10);
+  const item =
+    items.find((candidate) => candidate.date === today) ??
+    items[Math.floor(now.getTime() / 86_400_000) % items.length];
   if (!item?.id || !item.hook || !item.text || !item.say) return undefined;
   const book = item.source ? lore.sources?.[item.source] : undefined;
-  return { ...item, credit: [book, item.where].filter(Boolean).join(' · ') };
+  // A hand-made piece names its book by key; a fetched one carries its
+  // source line whole.
+  return { ...item, credit: item.credit ?? [book, item.where].filter(Boolean).join(' · ') };
 }
 
 /** Where an item's pictures live on the site, in the order shown. */

@@ -68,6 +68,11 @@ jobs:
       # the job: a day with no act has no post.
       - name: Fetch the day's act from the wizard
         run: node scripts/fetch-act.mjs
+      # One new piece from the old books a day, from the relay, added to
+      # data/lore.json. Never fails the job: with none, an earlier piece
+      # is posted.
+      - name: Fetch the day's piece from the old books
+        run: node scripts/fetch-lore.mjs
       # Drawn with the Chrome already on the runner. A day whose
       # pictures exist is left alone. A failure here must not stop the
       # pages, so it only warns.
@@ -83,6 +88,7 @@ jobs:
           if [ -d data/acts ]; then git add data/acts; fi
           if [ -d slides ]; then git add slides; fi
           if [ -d lore ]; then git add lore; fi
+          if [ -f data/lore.json ]; then git add data/lore.json; fi
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "nothing new"
