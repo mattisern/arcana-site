@@ -1,0 +1,183 @@
+{
+  "version": 2,
+  "date": "2026-11-30",
+  "snapshotAt": "2026-11-30T12:00:00.000Z",
+  "generatedAt": "2026-11-29T00:06:15.466Z",
+  "model": "anthropic/claude-opus-5",
+  "facts": {
+    "date": "2026-11-30",
+    "snapshotAt": "2026-11-30T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waning Gibbous",
+      "angle": 260.4
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Sagittarius",
+        "degree": 8.3,
+        "longitude": 248.3,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Leo",
+        "degree": 28.7,
+        "longitude": 148.7,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Scorpio",
+        "degree": 21.3,
+        "longitude": 231.3,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Libra",
+        "degree": 27.7,
+        "longitude": 207.7,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 1.7,
+        "longitude": 151.7,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 26.8,
+        "longitude": 146.8,
+        "retrograde": false
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 8,
+        "longitude": 8,
+        "retrograde": true
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 3.5,
+        "longitude": 63.5,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.7,
+        "longitude": 1.7,
+        "retrograde": true
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 3.5,
+        "longitude": 303.5,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 0
+      },
+      {
+        "first": "Sun",
+        "second": "Saturn",
+        "kind": "trine",
+        "orb": 0.3
+      },
+      {
+        "first": "Venus",
+        "second": "Jupiter",
+        "kind": "sextile",
+        "orb": 0.9
+      },
+      {
+        "first": "Moon",
+        "second": "Venus",
+        "kind": "sextile",
+        "orb": 1
+      },
+      {
+        "first": "Mars",
+        "second": "Uranus",
+        "kind": "square",
+        "orb": 1.8
+      },
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 1.8
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 1.8
+      },
+      {
+        "first": "Moon",
+        "second": "Jupiter",
+        "kind": "conjunction",
+        "orb": 1.9
+      },
+      {
+        "first": "Moon",
+        "second": "Mars",
+        "kind": "conjunction",
+        "orb": 3
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Do it the slow, thorough way",
+      "moon": "Waning gibbous Moon in Leo.",
+      "situation": "Sun in Sagittarius sits easily with Saturn in Aries; Venus in her own sign Libra works kindly with Jupiter.",
+      "meaning": "Today rewards doing one thing properly and slowly — the half-finished job at home, the task you've been doing in a rush. Give it the extra hour. Go easy on wanting a quick result or a quick yes; pushing for speed is what spoils it.",
+      "practice": "Why: The Sun in Sagittarius works easily with steady Saturn, which favours patient effort, and Venus in her own sign Libra sits kindly with Jupiter, so goodwill comes without forcing."
+    },
+    "es": {
+      "headline": "Hazlo despacio y bien",
+      "moon": "Luna gibosa menguante en Leo.",
+      "situation": "El Sol en Sagitario se lleva bien con Saturno en Aries; Venus, en su propio signo Libra, colabora con Júpiter.",
+      "meaning": "Hoy se premia hacer una sola cosa bien y sin prisa: ese arreglo a medias en casa, esa tarea que vienes haciendo corriendo. Dale la hora de más. Ve con calma con las ganas de un resultado rápido o de un sí inmediato; apurar es lo que lo estropea.",
+      "practice": "Por qué: El Sol en Sagitario trabaja con facilidad junto a Saturno, que favorece el esfuerzo paciente, y Venus en su propio signo Libra se entiende bien con Júpiter, así que la buena voluntad llega sin forzarla."
+    },
+    "sv": {
+      "headline": "Gör det långsamt och ordentligt",
+      "moon": "Avtagande nästan full måne i Lejonet.",
+      "situation": "Solen i Skytten samspelar lätt med Saturnus i Väduren; Venus i sitt eget tecken Vågen samarbetar med Jupiter.",
+      "meaning": "I dag lönar det sig att göra en enda sak ordentligt och utan brådska — det halvfärdiga hemma, uppgiften du brukar hasta igenom. Unna den en extra timme. Ta det lugnt med att vilja ha ett snabbt resultat eller ett snabbt ja; det är jäktet som förstör det.",
+      "practice": "Varför: Solen i Skytten samspelar lätt med tålmodiga Saturnus, vilket gynnar uthålligt arbete, och Venus i sitt eget tecken Vågen står vänligt till Jupiter, så välvilja kommer utan press."
+    },
+    "pt": {
+      "headline": "Faça devagar e bem feito",
+      "moon": "Lua minguante gibosa em Leão.",
+      "situation": "O Sol em Sagitário combina bem com Saturno em Áries; Vênus, no seu próprio signo de Libra, se entende com Júpiter.",
+      "meaning": "Hoje compensa fazer uma coisa só, bem feita e sem pressa: aquele conserto pela metade em casa, a tarefa que você vem fazendo correndo. Dê a ela a hora a mais. Vá com calma com a vontade de resultado rápido ou de um sim imediato; a pressa é o que estraga.",
+      "practice": "Por quê: O Sol em Sagitário trabalha com facilidade ao lado de Saturno, que favorece o esforço paciente, e Vênus no seu próprio signo de Libra se dá bem com Júpiter, então a boa vontade vem sem forçar."
+    }
+  }
+}
