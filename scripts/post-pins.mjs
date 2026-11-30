@@ -1,17 +1,19 @@
 // SEND THE DAY'S PICTURES TO PINTEREST, ONCE EACH.
 //
-// For the newest day in data/sky, each language's picture in pins/ is
-// handed to Buffer (the posting tool Arcana's Pinterest account is
-// connected to), which publishes it at once to that language's board.
-// A tap on the pin opens that day's page on the site.
+// For today's act (data/acts/<date>.json, see build-pins.mjs), each
+// language's picture in pins/ is handed to Buffer (the posting tool
+// Arcana's Pinterest account is connected to), which publishes it at
+// once to that language's board. The words under the pin are the
+// act's Why: the piece of magic it teaches. A tap on the pin opens
+// the App Store.
 //
 // ONCE: data/pins-posted/<date>.json records what Buffer accepted, per
 // language. A language that is in the record is never sent again, so
 // the job can run many times a day. A language that failed is not in
 // the record and is tried again by the next run.
 //
-// ONLY TODAY: a day that is not today's (UTC) is never posted, so a
-// late or repeated run cannot publish yesterday's line.
+// ONLY TODAY: only the act written for today's date (UTC) is posted.
+// A day with no act posts nothing.
 //
 // The key is the repository secret BUFFER_API_KEY. Without it the
 // script says so and ends quietly: nothing here can post by accident
@@ -24,22 +26,35 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { newestReading, PIN_LANGS } from './build-pins.mjs';
+import { actCopy, PIN_LANGS, todaysAct } from './build-pins.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://arcana.lightly.io';
+const APP_URL = 'https://apps.apple.com/app/id6791719419';
 const POSTED = join(ROOT, 'data', 'pins-posted');
 
 // Arcana's Pinterest account in Buffer, and its board per language.
 // Ids, not secrets: they do nothing without the key.
 const CHANNEL_ID = '6b0d338c8541f09ecbf30e98';
 const TARGETS = {
-  en: { board: '278660364383121623', path: 'sky', tail: 'Arcana: real magic, a little each day. On the App Store.' },
-  es: { board: '278660364383121681', path: 'es/cielo', tail: 'Arcana: magia de verdad, un poco cada día. En el App Store.' },
-  sv: { board: '278660364383121683', path: 'sv/himlen', tail: 'Arcana: riktig magi, lite varje dag. I App Store.' },
-  pt: { board: '278660364383121684', path: 'pt/ceu', tail: 'Arcana: magia de verdade, um pouco a cada dia. Na App Store.' },
+  en: { board: '278660364383121623', tail: 'Arcana: real magic, a little each day. On the App Store.' },
+  es: { board: '278660364383121681', tail: 'Arcana: magia de verdad, un poco cada día. En el App Store.' },
+  sv: { board: '278660364383121683', tail: 'Arcana: riktig magi, lite varje dag. I App Store.' },
+  pt: { board: '278660364383121684', tail: 'Arcana: magia de verdade, um pouco a cada dia. Na App Store.' },
 };
 const TEXT_MAX = 480;
+
+// Whole parts only, in order, while they fit: the words under a pin
+// are never cut in the middle of a sentence.
+function fit(parts, max) {
+  let out = '';
+  for (const part of parts) {
+    const next = out ? `${out} ${part}` : part;
+    if ([...next].length > max) break;
+    out = next;
+  }
+  return out;
+}
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -90,11 +105,9 @@ async function main() {
     console.log('no BUFFER_API_KEY: nothing is posted');
     return;
   }
-  const reading = newestReading();
-  if (!reading) throw new Error('no readings in data/sky');
-  const today = new Date().toISOString().slice(0, 10);
-  if (reading.date !== today) {
-    console.log(`newest day is ${reading.date}, today is ${today}: nothing is posted`);
+  const reading = todaysAct();
+  if (!reading) {
+    console.log('no act written for today: nothing is posted');
     return;
   }
 
@@ -105,8 +118,8 @@ async function main() {
   let failed = 0;
   for (const lang of Object.keys(PIN_LANGS)) {
     const target = TARGETS[lang];
-    const c = reading.copy?.[lang];
-    if (!target || !c?.headline || !c?.moon || !c?.meaning) continue;
+    const c = actCopy(reading, lang);
+    if (!target || !c) continue;
     if (record[lang]) continue;
     if (!existsSync(join(ROOT, 'pins', `${reading.date}-${lang}.png`))) {
       console.log(`${lang}: no picture, skipped`);
@@ -120,9 +133,9 @@ async function main() {
     }
     try {
       const post = await createPin(key, {
-        text: `${c.moon} ${c.meaning} ${target.tail}`.replace(/\s+/g, ' ').slice(0, TEXT_MAX),
-        title: c.headline,
-        link: `${SITE}/${target.path}/${reading.date}/`,
+        text: fit([c.act, c.why, target.tail].map((p) => p.replace(/\s+/g, ' ').trim()), TEXT_MAX),
+        title: c.title ?? c.for,
+        link: APP_URL,
         board: target.board,
         imageUrl,
       });
