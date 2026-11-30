@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-03",
+  "quality": "Overflow",
+  "copy": {
+    "en": {
+      "for": "For overflow",
+      "act": "Set one coin on a windowsill and say “plenty” once, aloud. Leave it there until morning.",
+      "why": "A coin is plenty in its smallest form. Giving it a place and a word turns it from money into a sign. Thursday is Jupiter’s day, the planet of largeness and of giving."
+    },
+    "es": {
+      "for": "Para la abundancia",
+      "act": "Pon una moneda en el alféizar de una ventana y di «abundancia» una vez, en voz alta. Déjala ahí hasta la mañana.",
+      "why": "Una moneda es la abundancia en su forma más pequeña. Darle un lugar y una palabra la convierte de dinero en señal. El jueves es el día de Júpiter, el planeta de lo grande y de lo que se da."
+    },
+    "sv": {
+      "for": "För överflöd",
+      "act": "Lägg ett mynt på en fönsterbräda och säg ”överflöd” en gång, högt. Låt det ligga där till morgonen.",
+      "why": "Ett mynt är överflöd i sin minsta form. När det får en plats och ett ord blir det ett tecken i stället för pengar. Torsdag är Jupiters dag, planeten för det stora och för att ge."
+    },
+    "pt": {
+      "for": "Para a abundância",
+      "act": "Ponha uma moeda no parapeito de uma janela e diga “fartura” uma vez, em voz alta. Deixe-a ali até de manhã.",
+      "why": "Uma moeda é a fartura em sua menor forma. Dar a ela um lugar e uma palavra faz dela um sinal, não mais dinheiro. Quinta-feira é o dia de Júpiter, o planeta da grandeza e da dádiva."
+    }
+  }
+}

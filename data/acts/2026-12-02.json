@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-02",
+  "quality": "Clarity",
+  "copy": {
+    "en": {
+      "for": "For clarity",
+      "act": "Write the question that is tangled in you as one sentence, then cross out every word it does not need. Read aloud what is left.",
+      "why": "Mercury rules words and what passes between people. To name a thing exactly is to get hold of it, so the work is removing, not adding. Wednesday is Mercury’s day."
+    },
+    "es": {
+      "for": "Para la claridad",
+      "act": "Escribe en una sola frase la pregunta que llevas enredada y tacha cada palabra que no necesite. Lee en voz alta lo que queda.",
+      "why": "Mercurio rige las palabras y lo que pasa entre las personas. Nombrar algo con exactitud es poder asirlo, así que el trabajo es quitar, no añadir. El miércoles es el día de Mercurio."
+    },
+    "sv": {
+      "for": "För klarhet",
+      "act": "Skriv frågan som har trasslat sig i dig som en enda mening och stryk sedan varje ord den inte behöver. Läs högt det som står kvar.",
+      "why": "Merkurius råder över orden och det som går mellan människor. Att nämna något exakt är att få tag i det, så arbetet är att ta bort, inte lägga till. Onsdag är Merkurius dag."
+    },
+    "pt": {
+      "for": "Para a clareza",
+      "act": "Escreva em uma só frase a pergunta que está embolada em você e risque cada palavra de que ela não precisa. Leia em voz alta o que sobrar.",
+      "why": "Mercúrio rege as palavras e o que passa entre as pessoas. Nomear algo com exatidão é conseguir segurá-lo, então o trabalho é tirar, não acrescentar. Quarta-feira é o dia de Mercúrio."
+    }
+  }
+}

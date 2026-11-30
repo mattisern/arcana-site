@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-01",
+  "quality": "Courage",
+  "copy": {
+    "en": {
+      "for": "For courage",
+      "act": "Put something red in your pocket. Before the thing you have been putting off, close your hand around it once, then begin.",
+      "why": "Red is the colour of Mars, of blood and embers, of what moves first. Carrying it puts that on your body, where your hand can find it. Tuesday is the day of Mars."
+    },
+    "es": {
+      "for": "Para la valentía",
+      "act": "Lleva algo rojo en el bolsillo. Antes de eso que vienes aplazando, cierra la mano a su alrededor una vez y empieza.",
+      "why": "El rojo es el color de Marte, de la sangre y las brasas, de lo que se mueve primero. Llevarlo lo pone en tu cuerpo, donde tu mano puede encontrarlo. El martes es el día de Marte."
+    },
+    "sv": {
+      "for": "För mod",
+      "act": "Lägg något rött i fickan. Innan det du har skjutit upp, slut handen om det en gång och börja sedan.",
+      "why": "Rött är Mars färg, blodets och glödens, det som rör sig först. När du bär det finns det på kroppen, där handen hittar det. Tisdag är Mars dag."
+    },
+    "pt": {
+      "for": "Para a coragem",
+      "act": "Coloque algo vermelho no bolso. Antes daquilo que você vem adiando, feche a mão em volta dele uma vez e comece.",
+      "why": "O vermelho é a cor de Marte, do sangue e das brasas, do que se move primeiro. Levar isso com você o põe no corpo, onde a mão pode encontrá-lo. Terça-feira é o dia de Marte."
+    }
+  }
+}
