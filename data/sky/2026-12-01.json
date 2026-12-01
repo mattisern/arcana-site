@@ -1,0 +1,171 @@
+{
+  "version": 2,
+  "date": "2026-12-01",
+  "snapshotAt": "2026-12-01T12:00:00.000Z",
+  "generatedAt": "2026-11-30T00:06:09.756Z",
+  "model": "anthropic/claude-opus-5",
+  "facts": {
+    "date": "2026-12-01",
+    "snapshotAt": "2026-12-01T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Last Quarter",
+      "angle": 270
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Sagittarius",
+        "degree": 9.3,
+        "longitude": 249.3,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Virgo",
+        "degree": 12.3,
+        "longitude": 162.3,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Scorpio",
+        "degree": 22.8,
+        "longitude": 232.8,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Libra",
+        "degree": 28.3,
+        "longitude": 208.3,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 2.1,
+        "longitude": 152.1,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 26.8,
+        "longitude": 146.8,
+        "retrograde": false
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 8,
+        "longitude": 8,
+        "retrograde": true
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 3.4,
+        "longitude": 63.4,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.7,
+        "longitude": 1.7,
+        "retrograde": true
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 3.6,
+        "longitude": 303.6,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 0.2
+      },
+      {
+        "first": "Sun",
+        "second": "Saturn",
+        "kind": "trine",
+        "orb": 1.3
+      },
+      {
+        "first": "Mars",
+        "second": "Uranus",
+        "kind": "square",
+        "orb": 1.3
+      },
+      {
+        "first": "Venus",
+        "second": "Jupiter",
+        "kind": "sextile",
+        "orb": 1.5
+      },
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 1.7
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 1.9
+      },
+      {
+        "first": "Sun",
+        "second": "Moon",
+        "kind": "square",
+        "orb": 3
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Finish the small practical thing",
+      "moon": "Last Quarter Moon in Virgo.",
+      "situation": "Sun works easily with Saturn; Venus works kindly with Jupiter.",
+      "meaning": "Today holds steady for finishing something small and practical you've let sit — a repair, a tidy corner, the bill you keep moving down the list. Go easy on expecting it to move fast; take it at the pace it wants and it will hold.",
+      "practice": "Why: The Sun works easily with Saturn, which favours patient, finished work, while Venus sits kindly with Jupiter, so goodwill comes cheaply today."
+    },
+    "es": {
+      "headline": "Termina lo pequeño y práctico",
+      "moon": "Luna en cuarto menguante en Virgo.",
+      "situation": "El Sol se lleva bien con Saturno; Venus se lleva bien con Júpiter.",
+      "meaning": "Hoy se sostiene bien para terminar algo pequeño y práctico que has dejado pendiente: un arreglo, un rincón por ordenar, ese pago que sigues posponiendo. No esperes que avance rápido; llévalo al ritmo que pide y quedará firme.",
+      "practice": "Por qué: El Sol se entiende con facilidad con Saturno, lo que favorece el trabajo paciente y bien acabado, y Venus acompaña a Júpiter, así que hoy la buena voluntad sale barata."
+    },
+    "sv": {
+      "headline": "Avsluta det lilla praktiska",
+      "moon": "Nedan i Jungfrun, sista kvarteret.",
+      "situation": "Solen samarbetar lätt med Saturnus; Venus går väl ihop med Jupiter.",
+      "meaning": "Dagen bär bra för att avsluta något litet och praktiskt du låtit ligga — en lagning, ett stökigt hörn, räkningen du skjuter framför dig. Räkna inte med att det går fort; ta det i den takt det vill, så håller det.",
+      "practice": "Varför: Solen samarbetar lätt med Saturnus, vilket gynnar tålmodigt och färdigt arbete, och Venus går väl ihop med Jupiter, så välvilja kommer billigt idag."
+    },
+    "pt": {
+      "headline": "Termine a pequena coisa prática",
+      "moon": "Lua em quarto minguante em Virgem.",
+      "situation": "O Sol se entende bem com Saturno; Vênus combina bem com Júpiter.",
+      "meaning": "Hoje o dia sustenta bem terminar algo pequeno e prático que você deixou parado — um conserto, um canto para arrumar, aquela conta que você vai empurrando. Não espere pressa; faça no ritmo que a coisa pede e ela fica firme.",
+      "practice": "Por quê: O Sol se entende com facilidade com Saturno, o que favorece trabalho paciente e acabado, e Vênus combina bem com Júpiter, então a boa vontade vem fácil hoje."
+    }
+  }
+}
