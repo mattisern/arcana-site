@@ -47,7 +47,8 @@ async function main() {
   }
 
   const response = await fetch(`${RELAY}/lore`, { signal: AbortSignal.timeout(150_000) });
-  if (!response.ok) {
+  // 204 is the relay's "no new piece today" (503 until 2026-12-01).
+  if (!response.ok || response.status === 204) {
     console.log(`${date}: the relay gave no new piece (${response.status}); an earlier one is posted`);
     return;
   }
