@@ -60,11 +60,14 @@ async function main() {
     text: text(piece?.text),
     credit: text(piece?.credit),
     say: text(piece?.say),
+    // Arcana's own act that follows from the passage; without it the
+    // piece is not posted (docs/posts.md in the app's repository, rule 2).
+    act: text(piece?.act),
     title: text(piece?.title),
     read: text(piece?.read),
     by: 'relay',
   };
-  if (piece?.date !== date || !/^[a-z0-9-]{3,60}$/.test(item.id) || !item.hook || !item.text || !item.credit || !item.say) {
+  if (piece?.date !== date || !/^[a-z0-9-]{3,60}$/.test(item.id) || !item.hook || !item.text || !item.credit || !item.say || !item.act) {
     console.log(`${date}: the relay's piece is not for today or not whole; left alone`);
     return;
   }
