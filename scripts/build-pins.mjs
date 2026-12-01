@@ -569,13 +569,13 @@ export function drawLore({ item, dir = LORE_PICS, appDir = SLIDES, chrome = find
         bigSize: sizeFor(item.text, [[190, 50], [140, 56], [90, 64], [0, 76]]),
         small: item.credit,
         smallSize: 30,
-        next: 'In plain words, on the next picture',
+        next: 'What it means, on the next picture',
       }),
     },
     {
       out: join(dir, `${item.id}-say.png`),
       page: slideHtml({
-        kicker: 'In plain words',
+        kicker: 'What it means',
         big: item.say,
         bigSize: sizeFor(item.say, [[200, 48], [150, 54], [100, 60], [0, 68]]),
         next: 'Real magic · iPhone and Android',
