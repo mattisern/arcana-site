@@ -9,8 +9,8 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#0B0A09">
-<meta property="og:title" content="You are invited into a circle">
-<meta property="og:description" content="A friend invites you into their circle in Arcana.">
+<meta property="og:title" content="A friend invites you">
+<meta property="og:description" content="Join their magic circle in Arcana.">
 <meta property="og:site_name" content="Arcana">
 <meta property="og:image" content="https://arcana.lightly.io/icon-1024.png">
 <link rel="icon" href="/icon-1024.png" type="image/png">
@@ -61,6 +61,7 @@
   .how { margin: 18px 0 0; max-width: 330px; font-size: 20px; line-height: 1.5; text-wrap: pretty; }
 
   .doors { margin-top: 30px; display: grid; justify-items: center; gap: 14px; }
+  .doors.after-note { margin-top: 18px; }
   a.door { display: inline-block; min-width: 250px; border: 1px solid #D8B778; color: #D8B778;
            border-radius: 2px; padding: 17px 30px 16px; font-family: Newsreader, Georgia, serif;
            font-size: 12px; font-weight: 500; letter-spacing: 0.32em; text-indent: 0.32em;
@@ -88,11 +89,16 @@
   <div id="invite" hidden>
     <div class="kicker" data-t="kicker"></div>
     <h1 data-t="lead"></h1>
+    <!-- The order is his (2026-12-01): the app's own door, the line
+         for a phone without Arcana, then the door to get it UNDER
+         that line. -->
     <div class="doors">
       <a class="door" id="open" href="#" data-t="open"></a>
-      <a class="door quiet" href="https://apps.apple.com/app/id6791719419" rel="noopener noreferrer" data-t="get"></a>
     </div>
     <p class="note" data-t="note"></p>
+    <div class="doors after-note">
+      <a class="door quiet" href="https://apps.apple.com/app/id6791719419" rel="noopener noreferrer" data-t="get"></a>
+    </div>
   </div>
 
   <!-- A link with a part missing. -->
@@ -109,8 +115,10 @@
   var WORDS = {
     en: {
       title: 'You are invited | Arcana',
+      // HIS WORDS (2026-12-01): "A FRIEND INVITES YOU. Join their magic
+      // circle in Arcana." The other three languages follow it.
       kicker: 'A friend invites you',
-      lead: 'You are invited into a circle.',
+      lead: 'Join their magic circle in Arcana.',
       open: 'Open in Arcana',
       get: 'Get Arcana',
       note: 'No Arcana yet? Get it, set it up, then open this link again.',
@@ -119,7 +127,7 @@
     sv: {
       title: 'Du är inbjuden | Arcana',
       kicker: 'En vän bjuder in dig',
-      lead: 'Du är inbjuden till en cirkel.',
+      lead: 'Gå med i din väns magiska cirkel i Arcana.',
       open: 'Öppna i Arcana',
       get: 'Hämta Arcana',
       note: 'Har du inte Arcana? Hämta appen, kom igång, och öppna sedan länken igen.',
@@ -128,7 +136,7 @@
     es: {
       title: 'Tienes una invitación | Arcana',
       kicker: 'Alguien te invita',
-      lead: 'Te invitan a un círculo.',
+      lead: 'Únete a su círculo mágico en Arcana.',
       open: 'Abrir en Arcana',
       get: 'Descargar Arcana',
       note: '¿Aún no tienes Arcana? Descárgala, configúrala y vuelve a abrir este enlace.',
@@ -137,7 +145,7 @@
     pt: {
       title: 'Você recebeu um convite | Arcana',
       kicker: 'Alguém te convida',
-      lead: 'Você foi convidado para um círculo.',
+      lead: 'Entre no círculo mágico dessa pessoa no Arcana.',
       open: 'Abrir no Arcana',
       get: 'Baixar o Arcana',
       note: 'Ainda não tem o Arcana? Baixe, configure e abra este link de novo.',
