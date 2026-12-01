@@ -64,14 +64,10 @@
   @keyframes breathe { 0%, 100% { transform: scale(0.94); opacity: 0.78; } 50% { transform: scale(1); opacity: 0.96; } }
   @media (prefers-reduced-motion: reduce) { .light { animation: none; } }
 
-  .colour { margin-top: 12px; font-family: Newsreader, Georgia, serif; font-size: 11px; font-weight: 500;
-            letter-spacing: 0.32em; text-indent: 0.32em; text-transform: uppercase; color: #A5A099; }
   .word { margin-top: 8px; font-size: clamp(30px, 9vw, 44px); line-height: 1.12; font-style: italic;
           overflow-wrap: anywhere; max-width: 100%; }
 
   .how { margin: 18px 0 0; max-width: 330px; font-size: 20px; line-height: 1.5; text-wrap: pretty; }
-  .note { margin: 10px 0 0; max-width: 330px; font-size: 17px; line-height: 1.5; font-style: italic;
-          color: #A5A099; }
 
   button.done { margin-top: 22px; appearance: none; background: transparent; cursor: pointer;
                 border: 1px solid #D8B778; color: #D8B778; border-radius: 2px;
@@ -109,12 +105,14 @@
     <h1 data-t="lead"></h1>
     <div style="display:grid;justify-items:center">
       <div class="light" id="light" role="img"></div>
-      <div class="colour" id="colour"></div>
+      <!-- No name under the colour and no line under the instruction
+           (his word, 2026-12-01: remove "nobody has to say what it is
+           for" and the description of the colour). The name is still
+           read out for someone who cannot see the colour. -->
       <div class="word" id="word"></div>
     </div>
     <div id="before" style="display:grid;justify-items:center">
       <p class="how" data-t="how"></p>
-      <p class="note" data-t="note"></p>
       <button class="done" id="done" type="button" data-t="done"></button>
     </div>
     <div class="after" id="after" hidden>
@@ -141,7 +139,6 @@
       kicker: 'A friend asks you',
       lead: 'Amplify their magic.',
       how: 'Look at the colour. Hold the words in mind. Take one slow breath, for them.',
-      note: 'Nobody has to say what it is for.',
       done: 'Done',
       after: 'Done. Your friend sees that someone amplified them. Not who.',
       get: 'Get Arcana',
@@ -152,7 +149,6 @@
       kicker: 'En vän ber dig',
       lead: 'Förstärk din väns magi.',
       how: 'Titta på färgen. Håll orden i tanken. Ta ett långsamt andetag, för din vän.',
-      note: 'Ingen behöver säga vad det är till för.',
       done: 'Klart',
       after: 'Klart. Din vän ser att någon gjorde det. Inte vem.',
       get: 'Hämta Arcana',
@@ -163,7 +159,6 @@
       kicker: 'Alguien te pide',
       lead: 'Amplifica su magia.',
       how: 'Mira el color. Mantén las palabras en mente. Respira una vez, despacio, por esa persona.',
-      note: 'Nadie tiene que decir para qué es.',
       done: 'Hecho',
       after: 'Hecho. Esa persona ve que alguien amplificó su magia. No quién.',
       get: 'Descargar Arcana',
@@ -174,7 +169,6 @@
       kicker: 'Alguém te pede',
       lead: 'Amplifique a magia dessa pessoa.',
       how: 'Olhe para a cor. Mantenha as palavras em mente. Respire uma vez, devagar, por essa pessoa.',
-      note: 'Ninguém precisa dizer para que é.',
       done: 'Feito',
       after: 'Feito. Essa pessoa vê que alguém amplificou a magia dela. Não quem.',
       get: 'Baixar o Arcana',
@@ -215,7 +209,6 @@
     var light = document.getElementById('light');
     light.style.setProperty('--c', hex);
     light.setAttribute('aria-label', name);
-    document.getElementById('colour').textContent = name;
     document.getElementById('word').textContent = word;
 
     function finished() {
