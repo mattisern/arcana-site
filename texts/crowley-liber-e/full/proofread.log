@@ -1,0 +1,79 @@
+PROOFREAD LOG — Liber E vel Exercitiorum sub figura IX
+Transcription checked: ws-Liber_E_vel_Exercitiorum.json (English Wikisource work page, saved copy)
+Pictures: Commons "File:Liber E vel Exercitiorum Sub Figura IX.pdf", pages 1-7, rendered 1280 x 1813 px
+  saved as ../liber-e-pages/big-1.jpg ... big-7.jpg (plus three close-up bands per page, crop-N-a/b/c.jpg)
+  The API answer only offered a 500 px rendering whatever width was asked (page-N.jpg, too small for
+  letter work), so the same picture was fetched at the standard 1280 px size from the same address.
+  All fetches answered HTTP 200; no block met.
+Date: 2026-12-01
+
+Every page was opened as a picture and read twice: once whole, once in three enlarged bands.
+
+PAGE 1 (printed page 368) — picture read: YES — corrections: 0 — [?]: none
+  Holds: the title block and all of part I.
+PAGE 2 (printed page 369) — picture read: YES — corrections: 0 — [?]: none
+  Holds: part II, 1 to the start of 9.
+PAGE 3 (printed page 370) — picture read: YES — corrections: 0 — [?]: none
+  Holds: end of II.9, all of part III, heading and start of IV.1.
+PAGE 4 (printed page 371) — picture read: YES — corrections: 0 — [?]: none
+  Holds: rest of part IV, part V 1 to the start of 4.
+PAGE 5 (printed page 372) — picture read: YES — corrections: 1 — [?]: none
+  Holds: rest of part V, part VI 1 to 3.
+  Correction: part VI, paragraph 2: transcription "2. To this end" -> printed "2 To this end"
+  (the printing has no full stop after this one number; kept as printed).
+PAGE 6 (printed page 373) — picture read: YES — corrections: 0 — [?]: none
+  Holds: part VI 4 to 9, part VII 1, 2 and the first twelve books of the list.
+PAGE 7 (printed page 374) — picture read: YES — corrections: 0 — [?]: none
+  Holds: the last twelve books of the list, part VII 3 to 9, the closing note in brackets.
+
+TOTAL: 7 of 7 pages read against their pictures. 1 correction. 0 [?] marks. 0 [symbol] marks.
+
+MACHINE CHECK: after the files were written, they were compared word by word with the saved
+transcription (curly quotes straightened, spacing collapsed): 2056 words each, exactly one
+difference, the "2." -> "2" above.
+
+FORMAT CHANGES (asked for; not counted as corrections)
+- Curly quotes in the transcription are straight ' and " here.
+- Running page numbers ("— 368 —" to "— 374 —") left out. The pages print no running header.
+- Words broken at a line end are joined: condition, adjuvants, experiments, distinguished,
+  emotions, inharmonious, admitted, phenomena, senses, practices.
+- Wikisource's header, note ("First published in The Equinox in 1909 ...") and licence box left out.
+
+THINGS SEEN IN THE PRINTING AND HOW THEY WERE HANDLED (no change to the transcription)
+- "A∴ A∴" (I.4 and the closing note): the page sets it as "A.·. A.·.", three dots in a triangle
+  after each A, built from full stops and a raised dot. Written here with the three-dot sign ∴
+  (U+2234), as the transcription has it. If the sign cannot be shown where it is quoted, do not
+  swap in "A.A." silently; that is not what is printed.
+- Spaces round punctuation that the typesetter put in or left out are not kept:
+    III.3 "position : (The God)" and III.4 "position : (The Dragon)" print a space before the
+      colon; III.5 and III.6 print none. All four are written "position:".
+    V.1 "they are : a black oval" and V.2 "objects ; e.g." print a space before the mark.
+      Written "they are:" and "objects;".
+    VII list: the page prints "777 vel Prolegomena,etc." with no space after the comma.
+      Written "Prolegomena, etc.".
+- Part headings are kept as printed, and they are not uniform: "I." "V." "VI." "VII." have a full
+  stop, "II" "III" "IV" have none.
+- Subheadings as printed: II "Physical clairvoyance." (small c), III "Asana — Posture.",
+  IV "Pranayama — Regularisation of the Breathing" (no full stop, unlike the others),
+  V "Dharana — Control of Thought.", VI "Physical limitations." (small l),
+  VII "A Course of Reading.". Part I has no subheading.
+- Author's own spellings left alone: "practice" as a verb (IV.4, IV.5) beside "practising" (III.7);
+  "some one" in two words (II.2); "fingertips" in one word; "John St John" with no full stop;
+  "tatwas"; "disk"; "divergencies"; "Sanhita"; "Hathayoga"; "Kabbala"; "Tannhäuser" with ä.
+- Two book lines close the bracket after the full stop — "(S.B.E. Series, Oxford University
+  Press.)" and "(S.B.E. Series.)" — while the later ones close before it — "(S.B.E. Series)." —
+  kept as printed.
+
+LAYOUT OF THE CLEAN FILES
+- Each part file: line 1 "LIBER E, PART N", a blank line, then the part's printed roman numeral,
+  its printed subheading if it has one, and its paragraphs, one per line, a blank line between.
+- Paragraphs the printing does not number (for example "Let then the record ..." at the end of
+  part I, "There was once a man ..." under II.3, the closing note in brackets) stand as their own
+  lines, in their printed place.
+- The 24 books under VII.2 are one per line, as printed, with no blank lines between them.
+
+TITLE PAGE
+- The first page prints only: LIBER E / vel / EXERCITIORUM / SUB FIGURA IX.
+- It prints no author's name, no publisher or press, and no year. "Aleister Crowley", "1930" and
+  "Lecram Press" come from Wikisource's own header and file description, not from these seven
+  pages. The printed page numbers 368-374 show the pages come from inside a larger book.

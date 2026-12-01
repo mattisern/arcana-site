@@ -1,0 +1,64 @@
+TITLE PAGE OF bookfour00crow — read from the page pictures (leaves 0-13 looked at)
+
+THE TITLE PAGE IS LEAF 4 (picture n4). Inside an ornamental border it prints exactly these five lines, all capitals, and nothing else:
+
+BOOK FOUR
+BY FRATER
+PERDURABO
+AND SOROR
+VIRAKAM
+
+What the title page does NOT print: the name "Aleister Crowley", the part, the place, the publisher, the year. The authors appear only under their mottoes, "Frater Perdurabo" and "Soror Virakam".
+
+WHERE THE OTHER FACTS ARE PRINTED (each read from its picture)
+
+Part — leaf 12 (half-title, recto, signature mark B), two lines:
+PART II—MAGICK
+PRELIMINARY REMARKS
+The errata slip (leaf 11) says of this: Half-title, after "MAGICK" insert "(THEORY)."
+Also leaf 6 (page v, "A NOTE"): Part II, "Magick," is more advanced in style than Part I;
+
+Place and publisher — leaf 3 (the page before the title page), in a small ruled box:
+PRICE
+FOUR TANNERS
+OR
+TWO SHILLINGS
+NET
+LONDON: WIELAND
+33 AVENUE STUDIOS
+(76 FULHAM ROAD)
+Tel: 2632 Ken.
+and leaf 8 (page vii):
+WIELAND AND CO.,
+33, Avenue Studios
+(76, Fulham Road),
+South Kensington,
+London, S.W.
+
+Authors, further — leaf 7 (page vi), the signature under "A NOTE":
+Soror Virakam (Mary d'Este Sturges).
+Front cover (leaf 0, torn): BOOK / 4 / ...FRATER: PERDURABO: / ...SOROR ... KAM (partly lost; the cover has library labels over it).
+
+Leaf 5 (back of the title page) and again leaf 13:
+Issued by order of
+the GREAT WHITE
+BROTHERHOOD
+known as the A∴ A∴
+Witness our Seal,
+N∴
+Praemonstrator-General.
+(with the seal, lettered SIGILLUM SANCTUM FRATERNITATIS A∴ A∴)
+
+Year — NOT PRINTED on the title page, nor on any of leaves 0-13. A search of the OCR text of the whole book for "191", "MCM" and "Anno" finds no printed year either. "1913" comes from the Internet Archive catalogue record (meta.json: "date":"1913", publisher given in a cataloguer's bracket "[London : Wieland and Co."), not from a page I read. I did not look at the pictures of the last leaves (adverts, about leaves 206-227) for a date.
+
+Other leaves at the front: leaf 1 inside cover (library stamps), leaf 2 library date-due slip, leaf 9 blank, leaf 10 blank (the errata slip seen from behind), leaf 11 ERRATA slip.
+
+ERRATA SLIP, leaf 11, in full as printed:
+ERRATA
+Half-title, after "MAGICK" insert "(THEORY)."
+Page 15, line 11, for "a moral lesson" read "several moral lessons."
+Page 42, note, line 2, omit "leading."
+Page 96, line 15, for "Death" read "Daäth."
+Page 127, line 13, for "us" read "a man."
+Page 166, line 12, after "and" insert "whose third ingredient is."
+Order Form, for "["RITUAL"]" read "MAGICK (PRACTICE)."

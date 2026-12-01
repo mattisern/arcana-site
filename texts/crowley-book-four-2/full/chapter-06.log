@@ -1,0 +1,77 @@
+CHAPTER VI (THE WAND) - proofreading log
+Source OCR: bookfour.txt lines 822-1575. Internet Archive item bookfour00crow.
+
+LEAVES READ
+Printed pages 39-62 = leaves n64-n87 (24 leaves), every one read against its picture.
+Each leaf was read twice: once at _w1000 and once at _w1400 (2355 px wide), plus close crops of doubtful spots.
+Also looked at, not part of the text: n62 (blank back of plate), n63 (plate "THE WAND, CUP, SWORD, AND DISK OR PANTACLE", caption left out), n88 (half-title "THE CUP", belongs to chapter VII).
+No page was unreadable. No page was accepted from the OCR without its picture.
+
+[?] MARKS
+None.
+
+CORRECTIONS TO THE OCR: 27 (OCR -> printed, with printed page)
+ 1. p40  a priori -> à priori (grave accent is printed)
+ 2. p40  anything^ -> anything,
+ 3. p40  co- / ordinate -> coördinate (see JOIN DECISIONS)
+ 4. p40  caprices. -> caprices,
+ 5. p41  theliuddhists -> the Buddhists
+ 6. p41  fortraining -> for training
+ 7. p41  A. -.A.-, -> A∴A∴ (see SYMBOLS)
+ 8. p41  footnote: iprn n!:n. -> [symbol], (Hebrew; and the mark after it is a comma, not a full stop)
+ 9. p45  negative- / nature -> negative nature (no hyphen in print)
+10. p46  hkely -> likely
+11. p47  difificult -> difficult
+12. p48  discipHne -> discipline
+13. p50  che sara sara -> che sarà sarà (grave accents are printed)
+14. p52  Uable -> liable
+15. p52  in- / finiteyearning -> infinite yearning
+16. p52  byso -> by so
+17. p57  pride : -> pride; (semicolon, checked in a close crop)
+18. p58  Skandhasput -> Skandhas put
+19. p59  struggles : -> struggles; (semicolon, checked in a close crop)
+20. p60  "We have all of us -> We have all of us (no quotation mark in print)
+21. p60  They he in ambush -> They lie in ambush
+22. p60  av^akened -> awakened
+23. p60  w^ave -> wave
+24. p60  assum.e -> assume
+25. p61  verse: a pace or two. -> a pace or two,
+26. p61  verse: all round. -> all round,
+27. p62  "I am I '' -> "I am I"
+
+NOT COUNTED AS CORRECTIONS (housekeeping the brief asked for)
+- Page numbers, the stray signature mark "E" (OCR "£") on p49, the plate caption and the half-titles removed.
+- Five footnote marks taken out of the main text (OCR: rod.^  Highest.^  one-pointedness,^  beginner,'  threatened,^).
+- OCR spacing around dashes, quotation marks, ; : ! closed up; curly quotes made straight.
+- Words broken at line ends joined.
+
+FOOTNOTES (moved to NOTES, numbered in order of occurrence)
+1. p41, mark after "into a rod." The note runs over onto the foot of p42 ("adding to 463. ...").
+2. p42, mark after "assumed into the Highest."
+3. p43, mark after "one-pointedness,"
+4. p55, mark after "for the beginner,"
+5. p56, mark after "threatened,"
+
+SYMBOLS
+- p41 footnote: two Hebrew words, written [symbol].
+- p41 main text: the Order's name is printed as A, three dots in a triangle, A, three dots in a triangle (set as "A.·.A.·."). Written here with the Unicode therefore-sign: A∴A∴. No separate full stop follows it in print. If the quoting program needs plain ASCII, this one sentence should be treated as doubtful.
+
+JOIN DECISIONS (line-end hyphens)
+- p40 "co-" / "ördinate": the second half is printed with a diaeresis on the o, so the word is given as "coördinate". The diaeresis is certain (close crop); whether the printer would have set a hyphen mid-line cannot be known from this page.
+- p52 "one-" / "pointedness": kept as "one-pointedness", because p43 prints the word mid-line with the hyphen.
+- All other line-end breaks are ordinary word breaks and were joined without a hyphen (highest, surrender, dependent, Probationer, service, instantly, necessary, difficult, complete, practices, unnatural, particular, finished, valuable, happiness, cannot, infinite, provided, inaccessible, intercourse, subserves, consciousness, correspondingly, unconscious, Probationer, remember, yourself).
+
+PRINTED AS IS, NOT "FIXED"
+- Footnote 1: "the path leading leading from Yesod" - the doubled word is in the print.
+- p43: "Elijah said on one occasion" - as printed.
+- p46: "Levi" twice, no accent in print.
+- p49 "criticised" beside "civilized", "harmonized", "generalized", "familiarize", "organization(s)" - all as printed.
+- p39: "THE Magical Will" - drop capital T followed by small capitals HE; given as THE.
+- p57: "the Ego . . ." - three spaced dots as printed.
+
+LAYOUT NOTES
+- p61: the six lines of verse (Browning) are set as verse in the book; here each verse line is on its own line, the block set off by blank lines. Indents not kept.
+- Bold and italic type ignored, as asked.
+
+CHECK
+After writing, the clean text was compared word by word by program against the OCR lines; every difference found is one of the items listed above.

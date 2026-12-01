@@ -1,0 +1,33 @@
+CHAPTER X — THE LAMP
+OCR lines 3388-3502 of bookfour.txt
+
+Leaves read against their pictures (w1000; n160, n161 and n162 also at the larger size for the spots listed below):
+  n160 = printed page 133
+  n161 = printed page 134
+  n162 = printed page 135
+  n163 = printed page 136 (end of chapter)
+Also looked at, no chapter text: n158 (half-title "THE LAMP"), n159 (blank).
+
+Corrections to the OCR: 8
+  p.133  "the A. • .A. ' ."                 -> "the A∴A∴"            (see the note on this sign below)
+  p.134  "the Sword is no more : for"       -> "the Sword is no more; for"   (semicolon, checked at the larger size)
+  p.134  "nor there^ no then"               -> "nor there, no then"
+  p.134  "nor now, all parts"               -> "nor now; all parts"          (semicolon, checked at the larger size)
+  p.134  "save the noun : and"              -> "save the noun; and"          (semicolon, checked at the larger size)
+  p.135  "Whatever yoi/ have"               -> "Whatever you have"
+  p.135  "whate^^er you are"                -> "whatever you are"
+  p.135  "of the A.-. A.-. ."               -> "of the A∴ A∴."
+Not counted: footnote mark removed after the first "NEMO" on page 136; line-end hyphens joined ("un-conditioned", "bril-liance", "how-ever", "know-ledge"); spaces before : ; ! and inside quote marks dropped.
+
+THE THREE-DOT SIGN (please read before quoting the two sentences that hold it):
+  The print sets the Order's name with the three-dot triangle sign after each A.
+  Page 133 prints it loosely from separate dots, with no gap before the second A and no full stop after (the sentence runs on): I wrote "A∴A∴".
+  Page 135 prints it in the heavy type with a gap between the two halves and then the sentence's full stop: I wrote "A∴ A∴."
+  The character used is ∴ (U+2234). If the quoting program should not carry this character, swap it for [symbol] in those two sentences; nothing else in the chapter depends on it.
+
+Footnotes: 1, moved to NOTES. Its mark stood after the first "NEMO" ("for NEMO in tending his garden").
+
+[?] marks: 0
+
+As printed, kept: "I A O" and "A U M" letter-spaced; small "subject" beside capital "Object" (p.134); "They" with a capital in "far fewer They" (p.135); "are are" in "whatever you are are veils" (the first "are" is italic in print); "Aethyr" with separate A and e; "for ever" as two words.
+Paragraph joins across pages: page 135 ends "carefully avoided." and page 136 begins flush left with "Each practice", so these are one paragraph.

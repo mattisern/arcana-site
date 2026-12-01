@@ -1,0 +1,103 @@
+chapter-07.log — Book Four part II, CHAPTER VII "THE CUP" (printed pp. 65-78) and "AN INTERLUDE" (printed pp. 81-92)
+OCR source lines 1576-2391 of bookfour.txt (the given range 1576-2395 ends in the half-title of chapter VIII, left out).
+
+SCOPE NOTE
+The given line range holds two printed sections: Chapter VII (pp. 65-78) and the separate section "AN INTERLUDE"
+(half-title p. 79, text pp. 81-92). Both are in chapter-07.txt. The Interlude starts at the line "AN INTERLUDE".
+Footnotes of both are numbered together 1-13 under NOTES (1-11 belong to Chapter VII, 12-13 to the Interlude).
+
+PAGE MAP
+leaf = printed page + 25 (leaf 80 = p. 55, leaf 90 = p. 65, leaf 117 = p. 92).
+
+LEAVES READ (every one opened as a picture and compared with the OCR)
+88 (half-title "THE CUP"), 89 (blank), 90 (p.65), 91 (p.66), 92 (p.67), 93 (p.68), 94 (p.69), 95 (p.70), 96 (p.71),
+97 (p.72), 98 (p.73), 99 (p.74), 100 (p.75), 101 (p.76), 102 (p.77), 103 (p.78), 104 (half-title "AN INTERLUDE"),
+105 (blank), 106 (p.81), 107 (p.82), 108 (p.83), 109 (p.84), 110 (p.85), 111 (p.86), 112 (p.87), 113 (p.88),
+114 (p.89), 115 (p.90), 116 (p.91), 117 (p.92), 118 (half-title "THE SWORD", to confirm the end).
+No plate or illustration leaf falls inside this range. No page was unreadable.
+Read again at the larger size (_w1400, cropped): leaf 92 (footnotes, "four square"), 94 ("coördination"),
+100 (footnote), 101 ("of"/"ot", "is"), 102 (Greek word, footnote), 110 ("blessèd", the Tom verse), 115 (verses).
+
+CORRECTIONS TO THE OCR: 51 (OCR → printed)
+ 1. p.65  LADV → LADY
+ 2. p.67  scjuarc → square ("four square", two words; the next line has "foursquare", one word)
+ 3. p.67  '*So therefore → "So therefore
+ 4. p.67 note  happens to lie in course → happens to be in course
+ 5. p.67 note  mar%'ellous → marvellous
+ 6. p.67 note  jx)int → point
+ 7. p.67 note  prmciples → principles
+ 8. p.67 note  Ciimel → Gimel
+ 9. p.67 note  Kesh → Resh
+10. p.67 note  tlower → flower
+11. p.68  Hke → like
+12. p.68  symboHzes → symbolizes
+13. p.68  symbohsm → symbolism
+14. p.68  immortahty → immortality
+15. p.69  coordination → coördination (diaeresis printed)
+16. p.69  [)articularly → particularly
+17. p.69  coordinates → coördinates (diaeresis printed)
+18. p.70  w^hich → which
+19. p.70 note  {cf. → (cf.
+20. p.70 note  Raja- Yoga → Raja-Yoga
+21. p.72 note  follo\A'ing → following
+22. p.72 note  Mind"'; → Mind";
+23. p.72 note  DCCCCXIII."' → DCCCCXIII."
+24. p.72  paragraph break restored: "The idea of organization is the first step" starts a new paragraph in print
+25. p.73  great city. He had placed → great city, He had placed
+26. p.74  deaHng → dealing
+27. p.74  oi → of
+28. p.74  wipressio7is → impressions
+29. p.74 note  space -marks → space-marks
+30. p.75  fi.xation → fixation
+31. p.75 note  self-sacritice → self-sacrifice
+32. p.76  Hmitation → limitation
+33. p.76  sweat."' → sweat."
+34. p.76 note  Equinox VIT. → Equinox VII.
+35. p.77  ro^or → [symbol] (a Greek word, not typed)
+36. p.77 note  A.-. A... → A[symbol] A[symbol]. (each A is followed by a triangle of three dots, then a full stop ends the note)
+37. p.82  {vide → (vide
+38. p.83  Dragi:ring → Dragging
+39. p.85  lacchus → Iacchus
+40. p.85  blessed → blessèd (grave accent printed)
+41. p.85  And Tom was beat. → And Tom was beat,
+42. p.86  Hickor}', → Hickory,
+43. p.86  dickorj', → dickory,
+44. p.87  "Mus,'' → "Mus,"
+45. p.87  Ilumpty → Humpty
+46. p.88  symboHsm → symbolism
+47. p.89  glory I Come → glory! Come
+48. p.90  Bye^ → Bye,
+49. p.91  CathoUcs → Catholics
+50. p.91  l)rilliant → brilliant
+51. p.70  false paragraph break removed: "according to the / Hindu system of Physiology" is one paragraph in print
+
+Not counted as corrections (routine cleaning): running heads, page numbers and the signature marks "F" and "G" removed;
+line-end word breaks joined; footnote marks taken out of the text and the notes moved under NOTES; curly quotes made
+straight; the printer's thin spaces inside quotation marks and before ; : ! ? and around dashes closed up.
+
+DOUBT MARKS [?]: 1
+- p.76 (leaf 101), bold sentence "a single drop of[?] it cast into the water of the Cup": the second letter is printed
+  as a damaged letter that looks like "t" ("ot"). The sense is "of" (a broken f, or a misprint). Looked at the larger
+  size; cannot say for certain which letter the printer set, so marked.
+
+OTHER [ ] MARKS: 3 ([symbol])
+- p.77 (leaf 102): one Greek word after "(Greek".
+- p.77 note (leaf 102), two marks: the three-dot triangles after each "A" in the name of the order.
+
+JUDGEMENT CALLS, so nothing is hidden
+- p.76: in "This dew is called Love" the i of "is" is printed without its dot (worn type). Read as "is", not marked.
+- p.90 verse: "Daddy 's" and "He 's" are printed with a space before the apostrophe (this printer spaces a contraction
+  of "is/has" but not a possessive: "baker's", "Taffy's" are closed up). Kept as printed, with the space.
+- p.90: printed “ who lay low and said nuffin ’ ”? is given as "who lay low and said nuffin'"?
+- p.74 note: the ellipses are kept as printed, spaced dots (". . ." and ". . . .").
+- p.92 note (13): the opening bracket before "Crowley" has no closing bracket in print. Left as printed.
+- p.91: "(Note by SOROR VIRAKAM.)" is in small capitals in print; written "Soror Virakam".
+- Drop capitals: "AS the Magick Wand" and "EVERY nursery rime" keep the capitals as printed.
+- Verse is given one printed line per line, with no blank line inside a rime.
+- Italics are ignored as instructed (simple impressions, emotions, perceptions, tendencies, consciousness, mrita, cf.,
+  Mem, vide, id est, Mus, Sum, Bye).
+- Bold (heavy) type in print is not marked.
+
+CHECK
+After typing, the clean text was compared with the OCR word by word by script (tools/worddiff07.mjs). Every
+difference it printed is one of the corrections or routine cleanings listed above; there were no others.

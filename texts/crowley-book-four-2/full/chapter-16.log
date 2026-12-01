@@ -1,0 +1,73 @@
+CHAPTER XVI, THE MAGICK FIRE — proofreading log
+
+LEAVES READ (every one opened as a picture and compared with the OCR word by word)
+leaf 194  blank (back of the plate; the caption shows through in reverse)
+leaf 195  plate: "THE CENSER (CROWLEY'S PATENT PATTERN)." (caption only, left out)
+leaf 196  page 165 (chapter heading)
+leaf 197  page 166
+leaf 198  page 167
+leaf 199  page 168
+leaf 200  page 169
+leaf 201  page 170
+leaf 202  page 171 (chapter ends)
+leaf 203  blank (back of page 171)
+leaf 204  half-title "GLOSSARY"
+leaf 205  blank
+Mapping: leaf = printed page + 31.
+Larger pictures (_w1400) also read for leaves 196 (p.165), 198 (p.167), 200 (p.169) and 202 (p.171), because the print is faint at the left edge of those pages. No page was unreadable. No page was skipped.
+Also read: leaf 11, the ERRATA slip (it touches page 166, see below).
+
+WHERE THE CHAPTER ENDS
+The chapter's own prose ends on printed page 171 (leaf 202), five lines down, with "This is the legend of the sorcerer strangled by the Devil!" The rest of that page is empty. After it: leaf 203 blank, leaf 204 a half-title page that prints only "GLOSSARY", leaf 205 blank, then the Glossary itself (printed pages 175 onward), notes and the publisher's adverts and order form. None of that is in the file.
+
+CORRECTIONS TO THE OCR: 27 (wrong letters or marks; not counting removed page numbers, joined line-end words, footnote marks taken out, or spaces closed up around quote marks and before ; ! ?)
+p.165  title: THK MAGICK -> THE MAGICK
+p.165  title: KIRE -> FIRE
+p.165  title: Willi -> WITH
+p.165  title: OF THK THURIBLE -> OF THE THURIBLE
+p.165  'I'hc Thurible -> The Thurible
+p.165  "My'altar -> "My altar
+p.165  ^'cnus -> Venus
+p.165  " open brass work ' -> "open brass work"
+p.165  fire." -> fire.   (the " was footnote mark 1)
+p.165  note: ' Because .Shin -> Because Shin
+p.166  apphcation -> application
+p.166  w^hich -> which
+p.166  wnth nitre -> with nitre
+p.167  tlie Universe -> the Universe
+p.167  Wc gasp -> We gasp
+p.167  niyster)- -> mystery
+p.167  arrow,' -> arrow,   (the ' was footnote mark 1)
+p.167  stray marks "I", "(", ".", "j" in the margin (the binding edge read as letters) -> removed
+p.167  note: finest pari -> finest part
+p.167  note: CD.WIII -> CDXVIII
+p.169  niucli -> much
+p.169  l)ecause -> because
+p.169  rook more -> cook more
+p.170  reHgious -> religious
+p.170  w'as doomed -> was doomed
+p.170  w^orld -> world
+p.171  tind -> find
+
+[?] MARKS: 1
+p.165  brass-work[?]   The page prints "brass-" at the end of one line and "work;" at the start of the next, inside the quotation "My altar is of open brass-work; burn thereon in silver or gold." The letters are clear; what cannot be told from the page is whether the hyphen belongs to the word (brass-work) or only marks the line break (brasswork). Four lines lower the same phrase is printed in the middle of a line as two words: "open brass work". The OCR joined it as "brasswork".
+
+ONE SQUARE-BRACKET NOTE I ADDED (so this sentence is not quoted blindly)
+p.166, line 12. The page prints: "...all the most explosive bodies known; and oxygen, the food of fire." The book's own ERRATA slip (leaf 11, read from its picture) prints: Page 166, line 12, after "and" insert "whose third ingredient is." I kept the page as printed and put the slip's wording straight after "and" in square brackets. Decide which reading to publish, then delete the bracket. With the correction the sentence reads: "...bodies known; and whose third ingredient is oxygen, the food of fire."
+
+THINGS KEPT EXACTLY AS PRINTED THAT MAY LOOK LIKE MISTAKES
+p.165  "symbolizes", "symbolize", "particularized" (z spellings).
+p.168  "gray gloom" (gray with an a), "Laestrygons".
+p.169  the joke names: "Professor Schweinhund", "Professor Naschtikoff", "Sir Ruffon Wratts", "Mr. Hereward Carrington", "Guterbock Q. Hosenscheisser, Fourth Avenue, Grand Rapids" — each checked at the larger size.
+p.169-170  "Metchnikoff" (twice).
+p.170  "Any one" and "every one's" (two words each).
+
+CHOICES ABOUT LAYOUT
+- Heading: the title is printed in small capitals over two lines ("THE MAGICK FIRE; WITH CONSIDERATIONS OF THE THURIBLE, THE" / "CHARCOAL, AND THE INCENSE"). It is one title, so it is written on one line under "CHAPTER XVI".
+- First word "INTO": the I is a large drop capital, NTO capitals; written "INTO".
+- Bold type and italics are not marked (the footnote signature "Crowley" is italic in the book).
+- Footnotes: 3, numbered 1-3 in order under NOTES. In the book each is numbered 1 on its own page: p.165 (after: symbolical of fire.), p.167 (after: Sagittarius, the arrow,), p.170 (after: believed in Christianity,).
+- Spaces printed inside quote marks (" plane ", " spirits ", " Astral Plane ") are closed up.
+
+CHECK MADE AFTER TYPING
+The finished file was compared with the OCR by a word-by-word diff. The only differences are the corrections and layout changes listed here; no stray typing slips were found.

@@ -1,0 +1,77 @@
+CHAPTER IX, THE PANTACLE — proofreading log
+
+LEAVES READ (every one opened as a picture and compared with the OCR word by word)
+leaf 143  plate facing the chapter: "THE SIGILLUM DEI ÆMETH, A PANTACLE MADE BY DR. JOHN DEE." (caption only, left out)
+leaf 144  page 117 (chapter heading)
+leaf 145  page 118
+leaf 146  page 119
+leaf 147  page 120
+leaf 148  page 121
+leaf 149  page 122
+leaf 150  page 123
+leaf 151  page 124
+leaf 152  page 125
+leaf 153  page 126
+leaf 154  page 127
+leaf 155  page 128
+leaf 156  page 129 (chapter ends; signature mark K left out)
+leaf 157  blank (back of page 129)
+Mapping: leaf = printed page + 27.
+Larger pictures (_w1400) also read for leaves 149 (p.122) and 150 (p.123). No page was unreadable. No page was skipped.
+Also read: leaf 11, the ERRATA slip (it touches page 127, see below).
+
+CORRECTIONS TO THE OCR: 24 (wrong letters or marks; not counting removed page numbers, joined line-end words, footnote marks taken out, or spaces closed up around quote marks and before ; ! ?)
+p.117  07n?ie -> omne
+p.117  paruo -> parvo
+p.119  the'early -> the early
+p.121  '' primate." -> "primate."
+p.122  tabula fasa -> tabula rasa
+p.122  others.' -> others.   (the ' was footnote mark 2)
+p.122  note: A.-. A.'., -> A∴ A∴,
+p.122  note: Himself.'' -> Himself."
+p.123  "solve," -> "solvé,"   (acute accent is printed; checked at _w1400)
+p.123  I)hamniai)ada -> Dhammapada
+p.123  All that wc are -> All that we are
+p.123  /edge?: -> ledger.
+p.123  and lie does not know -> and he does not know
+p.123  wc find -> we find
+p.123  /d'^^ claudo -> pede claudo
+p.124  A. '.A.', called -> A∴A∴ called   (no comma printed)
+p.125  Prater P. -> Frater P.
+p.126  x\nteros -> Anteros
+p.126  Sorrowfiil -> Sorrowful
+p.127  Httle -> little
+p.127  meafiing -> meaning
+p.127  tliat change -> that change
+p.127  io fashion -> to fashion
+p.128  Hie labor -> Hic labor
+
+[?] MARKS: none. Every word in this chapter was read with certainty.
+
+ONE SQUARE-BRACKET NOTE I ADDED (so this sentence is not quoted blindly)
+p.127, line 13. The page prints: "the Karma of our earth that whirls us will he nill he around her axis". The book's own ERRATA slip (leaf 11, read from its picture) prints: Page 127, line 13, for "us" read "a man." I kept the page's word "us" and put the slip's wording straight after it in square brackets. Decide which reading to publish, then delete the bracket. With the correction the sentence reads: "...that whirls a man will he nill he around her axis..."
+
+SQUARE BRACKETS PRINTED IN THE BOOK ITSELF
+p.124: "[The Buddhist regards the destruction of life as the most shocking crime.]" — these brackets are the author's, printed on the page. They are kept, so that paragraph carries a bracket.
+
+THINGS KEPT EXACTLY AS PRINTED THAT MAY LOOK LIKE MISTAKES
+p.118  "pantacle" with a small p in "included in this pantacle" (capital everywhere else).
+p.119  "Woe were it were one stone misplaced!"
+p.122  "well regulated" (two words, no hyphen), "non-ego", "newly-hatched", "new-born".
+p.125  "some one" (two words), "for ever" (two words), "thousand-and-first" (the word is broken after "thousand-" at a line end; the hyphen is kept because "and-first" on the next line has one).
+p.127  "will he nill he" (no commas, no hyphens).
+p.128  "one man 's pretty well" — a space is printed before 's (the printer's way of setting "man is"). Kept with the space.
+p.128  "Hoc opus, Hic labor est." (capital H on Hic).
+
+CHOICES ABOUT LAYOUT
+- Heading: two lines, "CHAPTER IX" and "THE PANTACLE".
+- First words "AS the Magick Cup": the A is a large drop capital and the S a capital; written "AS".
+- Bold type (the book sets key sentences in a heavier face) and italics are not marked.
+- The therefore-sign in A∴A∴ is typed as the character ∴ (U+2234). On p.122 (note) a space is printed between the two (A∴ A∴,); on p.124 none (A∴A∴). Kept as each is printed.
+- Verse: the two three-line stanzas from the Dhammapada (p.123) and the four lines "Birth is sorrow;" (p.126) are set as verse in small type. Each verse line is on its own line, one stanza = one block, so those blocks are not "one paragraph per line".
+- p.123 "Samadhi,and" is printed with almost no space after the comma (a tight line); written "Samadhi, and". Spaces printed inside quote marks (" ledger ", "coagula ") are closed up.
+- Footnotes: 4, numbered 1-4 in order under NOTES. In the book they are numbered per page: p.118 note 1 (after: be strong."), p.122 note 1 (after: V.V.V.V.V.,) and note 2 (after: as readily as others.), p.124 note 1 (after: surrendering).
+- The chapter's last line is "namely the Lamp." on p.129. The next leaves are 157 (blank) and then the plate and heading of Chapter X.
+
+CHECK MADE AFTER TYPING
+The finished file was compared with the OCR by a word-by-word diff. The only differences are the corrections and layout changes listed here; no stray typing slips were found.
