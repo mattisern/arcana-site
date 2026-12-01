@@ -77,20 +77,32 @@ const ACTS = join(ROOT, 'data', 'acts');
 const PINS = join(ROOT, 'pins');
 const FONTS = join(ROOT, 'fonts');
 
-// Arcana is on both stores (App Store and Google Play), so the foot
-// names both phones, not one store (his word, 2026-11-30).
+// LITTLE TEXT AT THE TOP AND THE BOTTOM (Mattis, 2026-12-01: "i think
+// there is a little bit too much text in the header and footer";
+// docs/posts.md rule 15 in the app's repository). Around what a
+// picture says there is the mark at the top and ONE line at the
+// bottom, the name. No "on the next picture" lines, and no heading
+// that repeats what the picture before already said. Kept: "For
+// courage" on a picture that stands alone, a painting's credit, and
+// the headings of the old-books pictures, which say whose words are
+// whose.
+//
+// A picture that stands alone (a pin) has nothing after it to say
+// what Arcana is, so its one line is the name with "real magic". The
+// phones and the stores are named in the words under the post and on
+// a slideshow's last picture, both of them, never one alone.
 export const PIN_LANGS = {
-  en: { htmlLang: 'en', foot: 'Real magic · iPhone and Android' },
-  es: { htmlLang: 'es', foot: 'Magia de verdad · iPhone y Android' },
-  sv: { htmlLang: 'sv', foot: 'Riktig magi · iPhone och Android' },
-  pt: { htmlLang: 'pt-BR', foot: 'Magia de verdade · iPhone e Android' },
+  en: { htmlLang: 'en', name: 'Arcana · Real magic' },
+  es: { htmlLang: 'es', name: 'Arcana · Magia de verdad' },
+  sv: { htmlLang: 'sv', name: 'Arcana · Riktig magi' },
+  pt: { htmlLang: 'pt-BR', name: 'Arcana · Magia de verdade' },
 };
 
 // The two shapes a picture is drawn in. `act` scales the act's size;
 // the rest are pixels.
 export const SHAPES = {
-  pin: { w: 1000, h: 1500, pad: '150px 104px 120px', act: 1, why: 34, gap: 64, kicker: 72, mark: 84, wordmark: 40 },
-  instagram: { w: 1080, h: 1350, pad: '96px 104px 80px', act: 0.9, why: 32, gap: 44, kicker: 52, mark: 76, wordmark: 36 },
+  pin: { w: 1000, h: 1500, pad: '150px 104px 120px', act: 1, why: 34, gap: 64, kicker: 72, mark: 84, wordmark: 32 },
+  instagram: { w: 1080, h: 1350, pad: '96px 104px 80px', act: 0.9, why: 32, gap: 44, kicker: 52, mark: 76, wordmark: 30 },
 };
 // Instagram is one account, so one language.
 export const INSTAGRAM_LANG = 'en';
@@ -177,9 +189,8 @@ function paintingPinHtml({ lang, c, painting }) {
   h1 { font-weight: 400; font-size: ${Math.round(actSize(c.act) * 0.9 * (tight < 1 ? 0.94 : 1))}px; line-height: 1.16; letter-spacing: 0.005em; text-wrap: balance; }
   .why { margin-top: 36px; padding-top: 30px; border-top: 1px solid #211E1B; width: 100%;
          font-size: ${Math.round(33 * tight)}px; line-height: 1.42; color: #A5A099; text-wrap: pretty; }
-  .foot { display: grid; justify-items: center; gap: 12px; width: 100%; }
-  .wordmark { font-size: 34px; letter-spacing: 0.32em; text-indent: 0.32em; font-variant-caps: all-small-caps; color: #A5A099; }
-  .where { font-size: 16px; letter-spacing: 0.28em; text-indent: 0.28em; color: #57534E; }
+  .foot { display: grid; justify-items: center; gap: 16px; width: 100%; }
+  .wordmark { font-size: 30px; letter-spacing: 0.32em; text-indent: 0.32em; font-variant-caps: all-small-caps; color: #A5A099; }
   .credit { font-size: 12px; letter-spacing: 0.16em; text-indent: 0.16em; line-height: 1.5; color: #57534E; text-wrap: balance; }
 </style>
 </head>
@@ -192,8 +203,7 @@ function paintingPinHtml({ lang, c, painting }) {
       <div class="why">${esc(c.why)}</div>
     </div>
     <div class="foot">
-      <div class="wordmark">Arcana</div>
-      <div class="where caps">${esc(PIN_LANGS[lang].foot)}</div>
+      <div class="wordmark">${esc(PIN_LANGS[lang].name)}</div>
       <div class="credit caps">${esc(painting.credit)}</div>
     </div>
   </div>
@@ -287,8 +297,6 @@ function html({ lang, c, shape = 'pin' }) {
   .foot { display: grid; justify-items: center; gap: 30px; width: 100%; }
   .rule { width: 100%; height: 1px; background: #211E1B; }
   .wordmark { font-size: ${d.wordmark}px; letter-spacing: 0.32em; text-indent: 0.32em; font-variant-caps: all-small-caps; color: #A5A099; }
-  .where { font-family: Newsreader, Georgia, serif; font-weight: 500; font-size: 18px; letter-spacing: 0.28em;
-           text-indent: 0.28em; text-transform: uppercase; color: #57534E; }
 </style>
 </head>
 <body>
@@ -306,8 +314,7 @@ function html({ lang, c, shape = 'pin' }) {
   </div>
   <div class="foot">
     <div class="rule"></div>
-    <div class="wordmark">Arcana</div>
-    <div class="where">${esc(PIN_LANGS[lang].foot)}</div>
+    <div class="wordmark">${esc(PIN_LANGS[lang].name)}</div>
   </div>
 </body>
 </html>
@@ -362,7 +369,7 @@ function sizeFor(text, steps) {
   return steps[steps.length - 1][1];
 }
 
-function slideHtml({ kicker, big, bigSize, small, smallSize = 34, extraKicker, extra, next, w = SLIDE.w, h = SLIDE.h }) {
+function slideHtml({ kicker, big, bigSize, small, smallSize = 34, extraKicker, extra, name = 'Arcana', w = SLIDE.w, h = SLIDE.h }) {
   const font = (file) => pathToFileURL(join(FONTS, file)).href;
   return `<!doctype html>
 <html lang="en">
@@ -387,9 +394,7 @@ function slideHtml({ kicker, big, bigSize, small, smallSize = 34, extraKicker, e
   .extra .line { font-size: 34px; line-height: 1.36; color: #EDE9E3; text-wrap: balance; }
   .foot { display: grid; justify-items: center; gap: 28px; width: 100%; }
   .rule { width: 100%; height: 1px; background: #211E1B; }
-  .wordmark { font-size: 36px; letter-spacing: 0.32em; text-indent: 0.32em; font-variant-caps: all-small-caps; color: #A5A099; }
-  .next { font-family: Newsreader, Georgia, serif; font-weight: 500; font-size: 18px; letter-spacing: 0.28em;
-          text-indent: 0.28em; text-transform: uppercase; color: #57534E; }
+  .wordmark { font-size: ${name.length > 8 ? 32 : 36}px; letter-spacing: 0.32em; text-indent: 0.32em; font-variant-caps: all-small-caps; color: #A5A099; }
 </style>
 </head>
 <body>
@@ -408,8 +413,7 @@ function slideHtml({ kicker, big, bigSize, small, smallSize = 34, extraKicker, e
   </div>
   <div class="foot">
     <div class="rule"></div>
-    <div class="wordmark">Arcana</div>
-    <div class="next">${esc(next)}</div>
+    <div class="wordmark">${esc(name)}</div>
   </div>
 </body>
 </html>
@@ -470,38 +474,31 @@ export function drawSlides({ act, dir = PINS, appDir = SLIDES, chrome = findChro
         bigSize: sizeFor(hook.big, [[60, 84], [40, 96], [0, 108]]),
         small: hook.small,
         smallSize: 38,
-        next: 'The act is on the next picture',
       }),
     });
   }
   pages.push({
     out: join(dir, `${act.date}-s-act.png`),
     page: slideHtml({
-      kicker: c.for,
       big: c.act,
       bigSize: sizeFor(c.act, [[190, 56], [150, 62], [110, 68], [0, 76]]),
-      next: 'Why this act, on the next picture',
     }),
   });
   pages.push({
     out: join(dir, `${act.date}-s-why.png`),
     page: slideHtml({
-      kicker: 'Why this act',
       big: c.why,
       bigSize: sizeFor(c.why, [[420, 36], [340, 40], [260, 44], [180, 50], [0, 56]]),
-      next: 'Real magic · iPhone and Android',
     }),
   });
   mkdirSync(appDir, { recursive: true });
   pages.push({
     out: join(appDir, 'app-en.png'),
     page: slideHtml({
-      kicker: 'What Arcana is',
       big: WHAT_ARCANA_IS,
       bigSize: 60,
       small: 'Each morning it gives you one act like this, for what you want.',
       smallSize: 38,
-      next: 'Real magic · iPhone and Android',
     }),
   });
   let drawn = 0;
@@ -584,7 +581,6 @@ export function drawLore({ item, dir = LORE_PICS, appDir = SLIDES, chrome = find
         kicker: 'From the old books of magic',
         big: item.hook,
         bigSize: sizeFor(item.hook, [[60, 84], [40, 96], [0, 108]]),
-        next: 'The book is on the next picture',
       }),
     },
     {
@@ -595,7 +591,6 @@ export function drawLore({ item, dir = LORE_PICS, appDir = SLIDES, chrome = find
         bigSize: sizeFor(item.text, [[190, 50], [140, 56], [90, 64], [0, 76]]),
         small: item.credit,
         smallSize: 30,
-        next: 'What it means, on the next picture',
       }),
     },
     {
@@ -604,7 +599,6 @@ export function drawLore({ item, dir = LORE_PICS, appDir = SLIDES, chrome = find
         kicker: 'What it means',
         big: item.say,
         bigSize: sizeFor(item.say, [[200, 48], [150, 54], [100, 60], [0, 68]]),
-        next: 'An act from this, on the next picture',
       }),
     },
     {
@@ -615,18 +609,15 @@ export function drawLore({ item, dir = LORE_PICS, appDir = SLIDES, chrome = find
         bigSize: sizeFor(item.act, [[190, 50], [150, 56], [110, 62], [0, 70]]),
         small: 'The act is Arcana’s own, not the book’s.',
         smallSize: 30,
-        next: 'What Arcana is, on the next picture',
       }),
     },
     {
       out: join(appDir, 'app-library-en.png'),
       page: slideHtml({
-        kicker: 'What Arcana is',
         big: WHAT_ARCANA_IS,
         bigSize: 60,
         small: 'Its library of correspondences is read against the old books, line by line.',
         smallSize: 38,
-        next: 'Real magic · iPhone and Android',
       }),
     },
     {
@@ -643,7 +634,7 @@ export function drawLore({ item, dir = LORE_PICS, appDir = SLIDES, chrome = find
         smallSize: sizeFor(item.text, [[190, 28], [120, 31], [0, 34]]),
         extraKicker: 'An act from this, Arcana’s own',
         extra: item.act,
-        next: 'Real magic · iPhone and Android',
+        name: PIN_LANGS.en.name,
       }),
     },
   ];
