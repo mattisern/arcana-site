@@ -289,12 +289,16 @@ async function main() {
       return due.getTime() - Date.now() > 10 * 60 * 1000 ? due.toISOString() : undefined;
     };
     const credit = lore.credit ? `${lore.credit}.` : '';
-    const words = clean([lore.hook, lore.text, credit, lore.say]);
+    // The act is Arcana's own and says so, so it is never read as the book's.
+    const actLine = `An act from this, Arcana's own: ${lore.act}`;
+    const words = clean([lore.hook, lore.text, credit, lore.say, actLine]);
+    // A pin has room for less: the act stays and the plain-words line gives way first.
+    const pinWords = clean([lore.hook, lore.text, credit, actLine, lore.say]);
     sends.push({
       name: 'lore-pin',
       pictures: [pictures.pin],
       channelId: CHANNEL_ID,
-      text: fit(words, TEXT_MAX, [TARGETS.en.tail]),
+      text: fit(pinWords, TEXT_MAX, [TARGETS.en.tail]),
       metadata: {
         pinterest: {
           boardServiceId: TARGETS.en.board,

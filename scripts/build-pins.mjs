@@ -362,7 +362,7 @@ function sizeFor(text, steps) {
   return steps[steps.length - 1][1];
 }
 
-function slideHtml({ kicker, big, bigSize, small, smallSize = 34, next, w = SLIDE.w, h = SLIDE.h }) {
+function slideHtml({ kicker, big, bigSize, small, smallSize = 34, extraKicker, extra, next, w = SLIDE.w, h = SLIDE.h }) {
   const font = (file) => pathToFileURL(join(FONTS, file)).href;
   return `<!doctype html>
 <html lang="en">
@@ -382,6 +382,9 @@ function slideHtml({ kicker, big, bigSize, small, smallSize = 34, next, w = SLID
   .middle { align-self: center; display: grid; justify-items: center; padding-bottom: 30px; }
   h1 { font-weight: 400; font-size: ${bigSize}px; line-height: 1.14; letter-spacing: 0.005em; text-wrap: balance; }
   .small { margin-top: 52px; font-size: ${smallSize}px; line-height: 1.42; color: #A5A099; text-wrap: pretty; }
+  .extra { margin-top: 46px; padding-top: 38px; border-top: 1px solid #211E1B; width: 100%; display: grid; justify-items: center; gap: 18px; }
+  .extra .kicker { margin-top: 0; font-size: 20px; }
+  .extra .line { font-size: 34px; line-height: 1.36; color: #EDE9E3; text-wrap: balance; }
   .foot { display: grid; justify-items: center; gap: 28px; width: 100%; }
   .rule { width: 100%; height: 1px; background: #211E1B; }
   .wordmark { font-size: 36px; letter-spacing: 0.32em; text-indent: 0.32em; font-variant-caps: all-small-caps; color: #A5A099; }
@@ -401,6 +404,7 @@ function slideHtml({ kicker, big, bigSize, small, smallSize = 34, next, w = SLID
   <div class="middle">
     <h1>${esc(big)}</h1>
     ${small ? `<div class="small">${esc(small)}</div>` : ''}
+    ${extra ? `<div class="extra"><div class="kicker">${esc(extraKicker)}</div><div class="line">${esc(extra)}</div></div>` : ''}
   </div>
   <div class="foot">
     <div class="rule"></div>
@@ -518,9 +522,17 @@ export function drawSlides({ act, dir = PINS, appDir = SLIDES, chrome = findChro
 // lines hold the rule that matters: nothing in it is written from
 // memory.
 //
-// Four pictures to swipe on TikTok and Instagram (the line that makes
-// someone stop, the words from the book with their source, the same
-// in plain words, where the app is) and one tall picture for
+// A PASSAGE COMES WITH AN ACT (docs/posts.md in the app's repository,
+// rule 2, agreed 2026-12-01: "a passage alone is only reading"). Every
+// piece that is posted has `act`: Arcana's own small act that follows
+// from the passage. It is shown under its own heading and said to be
+// Arcana's, never the book's. A piece without an act, or with `hold`
+// (one of its lines says something that is in none of the library's
+// books), is not posted.
+//
+// Five pictures to swipe on TikTok and Instagram (the line that makes
+// someone stop, the words from the book with their source, what it
+// means, the act, what Arcana is) and one tall picture for
 // Pinterest. They are drawn once per item, into lore/, not once per
 // day: the items come round again, and the pictures are reused.
 
@@ -531,7 +543,8 @@ const LORE_PICS = join(ROOT, 'lore');
 export function todaysLore(now = new Date()) {
   if (!existsSync(LORE)) return undefined;
   const lore = JSON.parse(readFileSync(LORE, 'utf8'));
-  const items = Array.isArray(lore.items) ? lore.items : [];
+  // Only pieces that may be posted: an act, and nothing held back.
+  const items = (Array.isArray(lore.items) ? lore.items : []).filter((candidate) => candidate.act && !candidate.hold);
   if (!items.length) return undefined;
   // A piece made today (scripts/fetch-lore.mjs adds one a day, from the
   // relay) is today's. With none, the earlier pieces take turns.
@@ -539,7 +552,7 @@ export function todaysLore(now = new Date()) {
   const item =
     items.find((candidate) => candidate.date === today) ??
     items[Math.floor(now.getTime() / 86_400_000) % items.length];
-  if (!item?.id || !item.hook || !item.text || !item.say) return undefined;
+  if (!item?.id || !item.hook || !item.text || !item.say || !item.act) return undefined;
   const book = item.source ? lore.sources?.[item.source] : undefined;
   // A hand-made piece names its book by key; a fetched one carries its
   // source line whole.
@@ -553,6 +566,7 @@ export function lorePictures(item) {
       `lore/${item.id}-hook.png`,
       `lore/${item.id}-text.png`,
       `lore/${item.id}-say.png`,
+      `lore/${item.id}-act.png`,
       'slides/app-library-en.png',
     ],
     pin: `lore/${item.id}-pin.png`,
@@ -590,7 +604,18 @@ export function drawLore({ item, dir = LORE_PICS, appDir = SLIDES, chrome = find
         kicker: 'What it means',
         big: item.say,
         bigSize: sizeFor(item.say, [[200, 48], [150, 54], [100, 60], [0, 68]]),
-        next: 'Real magic · iPhone and Android',
+        next: 'An act from this, on the next picture',
+      }),
+    },
+    {
+      out: join(dir, `${item.id}-act.png`),
+      page: slideHtml({
+        kicker: 'An act from this',
+        big: item.act,
+        bigSize: sizeFor(item.act, [[190, 50], [150, 56], [110, 62], [0, 70]]),
+        small: 'The act is Arcana’s own, not the book’s.',
+        smallSize: 30,
+        next: 'What Arcana is, on the next picture',
       }),
     },
     {
@@ -615,7 +640,9 @@ export function drawLore({ item, dir = LORE_PICS, appDir = SLIDES, chrome = find
         big: item.hook,
         bigSize: sizeFor(item.hook, [[60, 76], [40, 88], [0, 100]]),
         small: [item.text, item.credit].filter(Boolean).join(' — '),
-        smallSize: sizeFor(item.text, [[190, 30], [120, 34], [0, 38]]),
+        smallSize: sizeFor(item.text, [[190, 28], [120, 31], [0, 34]]),
+        extraKicker: 'An act from this, Arcana’s own',
+        extra: item.act,
         next: 'Real magic · iPhone and Android',
       }),
     },
