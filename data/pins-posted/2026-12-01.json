@@ -1,3 +1,46 @@
 {
-  "tiktok": { "id": "6b0d418e39c644af42a01d8a", "at": "2026-11-30T10:20:00.000Z", "note": "scheduled by hand for 09:00 UTC as the first TikTok test" }
+  "tiktok": {
+    "id": "6b0d418e39c644af42a01d8a",
+    "at": "2026-11-30T10:20:00.000Z",
+    "note": "scheduled by hand for 09:00 UTC as the first TikTok test"
+  },
+  "en": {
+    "id": "6b0e286396b3c445a8ae9148",
+    "at": "2026-12-01T01:52:37.857Z"
+  },
+  "es": {
+    "id": "6b0e28669c075e0c0e2cdb79",
+    "at": "2026-12-01T01:52:39.280Z"
+  },
+  "sv": {
+    "id": "6b0e28673fa20eae53cb7155",
+    "at": "2026-12-01T01:52:40.827Z"
+  },
+  "pt": {
+    "id": "6b0e28697378ab8d1909b688",
+    "at": "2026-12-01T01:52:42.230Z"
+  },
+  "tiktok-b": {
+    "id": "6b0e286a7378ab8d1909b6ed",
+    "at": "2026-12-01T01:52:42.965Z",
+    "dueAt": "2026-12-01T17:00:00.000Z"
+  },
+  "instagram": {
+    "id": "6b0e286bcc53e2ea4f39ccfc",
+    "at": "2026-12-01T01:52:53.635Z"
+  },
+  "lore-pin": {
+    "id": "6b0e28757378ab8d1909ba4d",
+    "at": "2026-12-01T01:52:56.025Z"
+  },
+  "lore-tiktok": {
+    "id": "6b0e28789c075e0c0e2ce605",
+    "at": "2026-12-01T01:52:56.787Z",
+    "dueAt": "2026-12-01T20:00:00.000Z"
+  },
+  "lore-instagram": {
+    "id": "6b0e287896b3c445a8ae9bf3",
+    "at": "2026-12-01T01:52:57.049Z",
+    "dueAt": "2026-12-01T15:00:00.000Z"
+  }
 }
