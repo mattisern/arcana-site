@@ -75,3 +75,59 @@ texts/iamblichus-mysteries/
   Assyrians", translated from the Greek by Thomas Taylor; the second
   edition, London, 1895. Project Gutenberg ebook 72815. Here: section
   I, chapters XI, XII, XV and XXI, and section VII.
+
+SIX MORE BOOKS, FROM PROJECT GUTENBERG (added 2026-12-01)
+
+Like the three above, these were not proofread again by Arcana. Their
+texts come from Project Gutenberg. What is here is chosen stretches
+only, with the wrapped lines joined into paragraphs, and the marks
+for italics, the footnotes and their numbers, the captions of
+pictures and the headings left out. Nothing else was changed.
+
+Where one or more paragraphs were left out of the middle of a part,
+a line that reads [...] stands in their place. Nothing with a square
+bracket in it is ever quoted, so no quote runs across such a gap.
+
+texts/plotinus-enneads/
+  "Plotinos: Complete Works", by Kenneth Sylvan Guthrie (his English
+  of Plotinus); Comparative Literature Press, Alpine, New Jersey;
+  copyright 1918. Project Gutenberg ebooks 42931 (volume II) and
+  42933 (volume IV). Here: Ennead IV, book 4, sections 26, 32 to 37
+  and 39 to 45 in part; Ennead III, book 3, section 6 in part; Ennead
+  II, book 3, sections 7 and 8. The translator's headings in capitals
+  are left out; his words in round brackets inside the text are kept
+  as printed.
+
+texts/levi-history-of-magic/
+  Éliphas Lévi (Alphonse Louis Constant), "The History of Magic",
+  translated, with a preface and notes, by Arthur Edward Waite; the
+  second edition, London, William Rider & Son, 1922. Project
+  Gutenberg ebook 70033. Here: nine stretches from the Introduction
+  and from Books I, II, V and VII. Most of the book is not here.
+
+texts/iamblichus-pythagoras/
+  "Iamblichus' Life of Pythagoras, or Pythagoric Life", translated
+  from the Greek by Thomas Taylor; London, 1818. Project Gutenberg
+  ebook 63300. Here: chapters XII, XV, XVI, XX, XXI, XXIII and XXIX,
+  and parts of chapters XVII, XXVI and XXXII.
+
+texts/thiselton-dyer-plants/
+  T. F. Thiselton-Dyer, "The Folk-lore of Plants"; the title page
+  prints 1889 and the preface is dated November 1888. Project
+  Gutenberg ebook 10118. Here: parts of chapters IV, VII, X, XIV,
+  XVII, XIX and XXIII.
+
+texts/rydberg-middle-ages/
+  Viktor Rydberg, "The Magic of the Middle Ages", translated from the
+  Swedish by August Hjalmar Edgren; New York, Henry Holt and Company,
+  1879. Project Gutenberg ebook 39608. Here: the opening of chapters
+  I and II, and four stretches of chapter III. In chapter III the
+  words are those of a magician of the fifteenth century as the
+  author imagines him.
+
+texts/kunz-precious-stones/
+  George Frederick Kunz, "The Curious Lore of Precious Stones";
+  Philadelphia and London, J. B. Lippincott Company; copyright 1913,
+  the sixth impression. Project Gutenberg ebook 57978. Here: parts of
+  chapters I, II, III, IV, VII, IX and X. A small table inside a part
+  is printed as one run of words.
