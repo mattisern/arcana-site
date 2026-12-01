@@ -54,6 +54,15 @@
 // kind with no painting, is drawn in the plain dress as before. The
 // act, the why and the pieces from the old books stay words on black.
 //
+// THE LAST PICTURE SAYS WHAT ARCANA IS (Mattis, 2026-12-01: "most
+// scrollers WONT know what Arcana is, so we cant lead with 'arcanas
+// library...' if they dont know what arcana is"). On every slideshow
+// the last picture's big line is WHAT_ARCANA_IS, his sentence: what
+// the app is for and where to get it, starting at the reader. What
+// ties it to this post goes under it, small. The rules every post
+// follows are in the app's repository, docs/posts.md; change a rule
+// there and here, then the pictures already drawn.
+//
 // A picture that already exists is left alone. Run by
 // .github/workflows/sky.yml.
 
@@ -309,6 +318,9 @@ function html({ lang, c, shape = 'pin' }) {
 // The slideshow's pictures.
 
 const SLIDE = { w: 1080, h: 1350 };
+// His sentence (2026-12-01), with "the" before App Store.
+export const WHAT_ARCANA_IS =
+  'If you want to learn how to practice the occult, based on the historical tradition, download Arcana: Real Magic on the App Store or Google Play.';
 export const SLIDE_LANG = 'en';
 const SLIDES = join(ROOT, 'slides');
 const HOOKS = join(ROOT, 'data', 'hooks.json');
@@ -480,10 +492,10 @@ export function drawSlides({ act, dir = PINS, appDir = SLIDES, chrome = findChro
   pages.push({
     out: join(appDir, 'app-en.png'),
     page: slideHtml({
-      kicker: 'Every morning',
-      big: 'Arcana gives you one act like this each day, for what you want.',
-      bigSize: 76,
-      small: 'An app for practicing real magic. Search for “Arcana: Real Magic” on iPhone or Android.',
+      kicker: 'What Arcana is',
+      big: WHAT_ARCANA_IS,
+      bigSize: 60,
+      small: 'Each morning it gives you one act like this, for what you want.',
       smallSize: 38,
       next: 'Real magic · iPhone and Android',
     }),
@@ -584,10 +596,10 @@ export function drawLore({ item, dir = LORE_PICS, appDir = SLIDES, chrome = find
     {
       out: join(appDir, 'app-library-en.png'),
       page: slideHtml({
-        kicker: 'Read, not guessed',
-        big: 'Arcana’s library of correspondences is read against the old books, line by line.',
-        bigSize: 68,
-        small: 'An app for practicing real magic. Search for “Arcana: Real Magic” on iPhone or Android.',
+        kicker: 'What Arcana is',
+        big: WHAT_ARCANA_IS,
+        bigSize: 60,
+        small: 'Its library of correspondences is read against the old books, line by line.',
         smallSize: 38,
         next: 'Real magic · iPhone and Android',
       }),
