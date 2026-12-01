@@ -53,6 +53,10 @@ const POSTED = join(ROOT, 'data', 'pins-posted');
 // Arcana's Pinterest account in Buffer, and its board per language.
 // Ids, not secrets: they do nothing without the key.
 const CHANNEL_ID = '6b0d338c8541f09ecbf30e98';
+// `pinTail` is the same in fewer words, for Pinterest's 500. A pin's
+// words keep the act first; the painting's name, the why and the sky
+// give way when there is no room (they are on the picture or not
+// needed to do the act).
 // The `tail` ends every post's words. It says WHAT ARCANA IS, since
 // most people who see a post have never heard of it (Mattis,
 // 2026-12-01; the rules for posts are in the app's repository,
@@ -61,24 +65,28 @@ const TARGETS = {
   en: {
     board: '278660364383121623',
     tail: 'Arcana: Real Magic is an app for learning to practice the occult, based on the historical tradition. On the App Store and Google Play.',
+    pinTail: 'Arcana: Real Magic, an app for learning to practice the occult. On the App Store and Google Play.',
     title: (word) => `Simple spell for ${word}: a two-minute ritual with things at home`,
     lead: (word) => `A simple spell for ${word}: real magic you can do today.`,
   },
   es: {
     board: '278660364383121681',
     tail: 'Arcana: Real Magic es una app para aprender a practicar el ocultismo, según la tradición histórica. En App Store y Google Play.',
+    pinTail: 'Arcana: Real Magic, una app para aprender a practicar el ocultismo. En App Store y Google Play.',
     title: (word) => `Hechizo sencillo para ${word}: un ritual de dos minutos con cosas de casa`,
     lead: (word) => `Un hechizo sencillo para ${word}: magia de verdad que puedes hacer hoy.`,
   },
   sv: {
     board: '278660364383121683',
     tail: 'Arcana: Real Magic är en app för att lära sig utöva det ockulta, utifrån den historiska traditionen. I App Store och Google Play.',
+    pinTail: 'Arcana: Real Magic, en app för att lära sig utöva det ockulta. I App Store och Google Play.',
     title: (word) => `Enkel ritual för ${word}: två minuter, med saker du har hemma`,
     lead: (word) => `En enkel ritual för ${word}: riktig magi du kan göra i dag.`,
   },
   pt: {
     board: '278660364383121684',
     tail: 'Arcana: Real Magic é um app para aprender a praticar o ocultismo, com base na tradição histórica. Na App Store e no Google Play.',
+    pinTail: 'Arcana: Real Magic, um app para aprender a praticar o ocultismo. Na App Store e no Google Play.',
     title: (word) => `Feitiço simples para ${word}: um ritual de dois minutos com coisas de casa`,
     lead: (word) => `Um feitiço simples para ${word}: magia de verdade que você pode fazer hoje.`,
   },
@@ -95,8 +103,11 @@ const TARGETS = {
 const ART = { en: 'Art', es: 'Arte', sv: 'Konst', pt: 'Arte' };
 const artLine = (lang, painting) => (painting ? `${ART[lang]}: ${painting.credit}.` : '');
 // The longest text each place takes under a picture, with room to
-// spare (Pinterest 800, TikTok and Instagram 2,200).
-const TEXT_MAX = 760;
+// spare. PINTEREST TAKES 500 THROUGH BUFFER, not the 800 first assumed:
+// on 2026-12-01 a pin of 600 was refused ("Pinterest posts cannot
+// exceed 500 characters") and the day had no old-books pin until this
+// was 480. TikTok and Instagram take 2,200.
+const TEXT_MAX = 480;
 const TEXT_MAX_LONG = 1800;
 
 // Arcana's TikTok account in Buffer. One account, so one language:
@@ -221,7 +232,7 @@ async function main() {
       name: lang,
       pictures: [`pins/${day}-${lang}.png`],
       channelId: CHANNEL_ID,
-      text: fit(clean([target.lead(word), c.act, c.why, c.sky ?? '']), TEXT_MAX, [artLine(lang, paintingFor(reading)), target.tail]),
+      text: fit(clean([target.lead(word), c.act, artLine(lang, paintingFor(reading)), c.why, c.sky ?? '']), TEXT_MAX, [target.pinTail]),
       metadata: {
         pinterest: {
           boardServiceId: target.board,
@@ -293,12 +304,13 @@ async function main() {
     const actLine = `An act from this, Arcana's own: ${lore.act}`;
     const words = clean([lore.hook, lore.text, credit, lore.say, actLine]);
     // A pin has room for less: the act stays and the plain-words line gives way first.
-    const pinWords = clean([lore.hook, lore.text, credit, actLine, lore.say]);
+    // The quote never goes without its source, so the two are one part.
+    const pinWords = clean([lore.hook, actLine, [lore.text, credit].filter(Boolean).join(' '), lore.say]);
     sends.push({
       name: 'lore-pin',
       pictures: [pictures.pin],
       channelId: CHANNEL_ID,
-      text: fit(pinWords, TEXT_MAX, [TARGETS.en.tail]),
+      text: fit(pinWords, TEXT_MAX, [TARGETS.en.pinTail]),
       metadata: {
         pinterest: {
           boardServiceId: TARGETS.en.board,
