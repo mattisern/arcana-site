@@ -128,13 +128,21 @@ const TIKTOK = {
 // account, connected 2026-11-30 with Instagram alone, no Facebook
 // Page). It gets ONE slideshow a day: three near-identical posts a day
 // would fill the profile's grid with the same act. The first picture's
-// kind takes turns day by day. A link in an Instagram caption cannot
-// be pressed, so the caption and the last picture say where the app
-// is. The record's key is "instagram".
+// kind takes turns day by day. The record's key is "instagram".
+//
+// THE WORDS UNDER AN INSTAGRAM POST ARE ONE SHORT LINE AND THE TAGS
+// (Mattis, 2026-12-01: "i also think the instagram post carries to
+// much text in the post itself, the images are enough"; docs/posts.md
+// rule 16 in the app's repository). Nothing from the pictures is
+// written out again under them. What Arcana is and where to get it is
+// on the last picture; a link in an Instagram caption cannot be
+// pressed anyway. The tags stay: they are how a stranger finds a post
+// from an account nobody follows.
 const INSTAGRAM = {
   channelId: '6b0d65cd8541f09ecbf4fa92',
   tags: '#witchesofinstagram #spells #witchcraft #magic #realmagic',
 };
+const instagramWords = (line, tags) => `${/[.!?…”"]$/.test(line) ? line : `${line}.`}\n\n${tags}`;
 
 // The piece from the old books goes out at these UTC hours (one whose
 // hour has passed goes out at once), with tags of its own.
@@ -282,7 +290,7 @@ async function main() {
         name: 'instagram',
         pictures: slides(kind),
         channelId: INSTAGRAM.channelId,
-        text: fit([opening(kind), ...under(slideCopy)], TEXT_MAX_LONG, [art(kind), TARGETS[SLIDE_LANG].tail, INSTAGRAM.tags]),
+        text: instagramWords(`A spell for ${word}`, INSTAGRAM.tags),
         metadata: { instagram: { type: 'post', shouldShareToFeed: true } },
       });
     }
@@ -332,7 +340,7 @@ async function main() {
       pictures: pictures.slides,
       channelId: INSTAGRAM.channelId,
       dueAt: at(LORE_AT.instagram),
-      text: fit(words, TEXT_MAX_LONG, [TARGETS.en.tail, LORE_TAGS.instagram]),
+      text: instagramWords(lore.hook.replace(/\s+/g, ' ').trim(), LORE_TAGS.instagram),
       metadata: { instagram: { type: 'post', shouldShareToFeed: true } },
     });
   }
