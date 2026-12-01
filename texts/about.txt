@@ -1,0 +1,53 @@
+ARCANA'S OWN CHECKED COPIES OF OLD BOOKS
+
+These are the texts Arcana's relay reads when it picks the day's
+passage "from the old books" from a book whose only free text on the
+web is a machine reading with wrong letters in it. Each day's quote is
+compared with these files letter for letter before it is posted, so
+the files have to be right.
+
+WHAT IS HERE
+
+texts/crowley-book-four-2/
+  Frater Perdurabo (Aleister Crowley) and Soror Virakam, "Book Four",
+  part II, "Magick". London, Wieland and Co. The title page prints the
+  two mottoes only; no year is printed in the book, and 1913 is the
+  year in the library's catalogue record.
+  Read from the scan of the University of California Libraries' copy
+  on the Internet Archive, marked there as not in copyright:
+  https://archive.org/details/bookfour00crow
+  full/   every chapter as proofread, with its footnotes under NOTES,
+          the log of what was corrected, and what the title page and
+          the errata slip print
+  *.txt   the parts the relay reads: the same text without the notes,
+          long chapters cut at paragraph ends. Chapter IV is in full/
+          and is not read for posts.
+
+texts/crowley-liber-e/
+  Aleister Crowley, "Liber E vel Exercitiorum sub figura IX". First
+  printed in The Equinox in 1909; this is the text of the 1930
+  printing, as English Wikisource holds its scan (seven pages, printed
+  pages 368 to 374, which print no author, press or year themselves):
+  https://en.wikisource.org/wiki/Liber_E_vel_Exercitiorum
+  full/   all seven parts as proofread, and the log
+  *.txt   parts I to V, which the relay reads
+
+HOW THEY WERE CHECKED (2026-12-01)
+
+Each page was read from its picture and compared with the machine
+reading word by word. The picture decided, never a guess at what the
+word should be. The reading was done by an AI agent working for
+Arcana, not by a person; a second pass by program then listed every
+difference from the machine reading, and each difference is in the
+logs. One page of chapter X was read again against its picture by a
+second agent and agreed word for word.
+
+The text is as printed: the book's own spelling and punctuation, no
+modernising. Straight quotes; printers' thin spaces before ; : ! ?
+are not kept; italics are not marked. A word that could not be made
+out for certain is followed by [?], and a sign that cannot be typed
+is written [symbol]. Where the book's errata slip changes a sentence,
+the slip's wording stands beside the page's in square brackets.
+Nothing with a square bracket in it is ever quoted.
+
+If you find a wrong letter, write to arcana.realmagic@proton.me.
