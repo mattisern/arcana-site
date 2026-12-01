@@ -18,6 +18,11 @@
 // The rest speaks of that one day's sky and is kept as `sky`, for the
 // words under the post only: a picture is seen long after its day.
 //
+// The Wizard also says which of its ten kinds of advice the act is
+// ("Soften", "Ignite"…). In the app that kind picks the painting shown
+// beside the advice; it is kept here as `category` so the day's
+// pictures can show a painting picked the same way (build-pins.mjs).
+//
 // Nobody reads an act before it is posted, as nobody reads a phone's.
 // The relay runs the phone's own checks and gives nothing it refused.
 //
@@ -128,7 +133,9 @@ async function main() {
     return;
   }
   mkdirSync(ACTS, { recursive: true });
-  const out = { date, quality: act.quality, source: kept?.source ?? 'wizard', copy };
+  // One kind for the day, so every language shows the same painting.
+  const category = kept?.category ?? LANGS.map((lang) => text(act.copy[lang]?.category)).find(Boolean);
+  const out = { date, quality: act.quality, source: kept?.source ?? 'wizard', ...(category ? { category } : {}), copy };
   writeFileSync(file, `${JSON.stringify(out, null, 2)}\n`);
   console.log(`${date}: ${act.quality}, ${Object.keys(copy).length} of ${LANGS.length} languages (${added} new)`);
 }
