@@ -53,28 +53,32 @@ const POSTED = join(ROOT, 'data', 'pins-posted');
 // Arcana's Pinterest account in Buffer, and its board per language.
 // Ids, not secrets: they do nothing without the key.
 const CHANNEL_ID = '6b0d338c8541f09ecbf30e98';
+// The `tail` ends every post's words. It says WHAT ARCANA IS, since
+// most people who see a post have never heard of it (Mattis,
+// 2026-12-01; the rules for posts are in the app's repository,
+// docs/posts.md).
 const TARGETS = {
   en: {
     board: '278660364383121623',
-    tail: 'Arcana: real magic, a little each day. For iPhone and Android.',
+    tail: 'Arcana: Real Magic is an app for learning to practice the occult, based on the historical tradition. On the App Store and Google Play.',
     title: (word) => `Simple spell for ${word}: a two-minute ritual with things at home`,
     lead: (word) => `A simple spell for ${word}: real magic you can do today.`,
   },
   es: {
     board: '278660364383121681',
-    tail: 'Arcana: magia de verdad, un poco cada día. Para iPhone y Android.',
+    tail: 'Arcana: Real Magic es una app para aprender a practicar el ocultismo, según la tradición histórica. En App Store y Google Play.',
     title: (word) => `Hechizo sencillo para ${word}: un ritual de dos minutos con cosas de casa`,
     lead: (word) => `Un hechizo sencillo para ${word}: magia de verdad que puedes hacer hoy.`,
   },
   sv: {
     board: '278660364383121683',
-    tail: 'Arcana: riktig magi, lite varje dag. För iPhone och Android.',
+    tail: 'Arcana: Real Magic är en app för att lära sig utöva det ockulta, utifrån den historiska traditionen. I App Store och Google Play.',
     title: (word) => `Enkel ritual för ${word}: två minuter, med saker du har hemma`,
     lead: (word) => `En enkel ritual för ${word}: riktig magi du kan göra i dag.`,
   },
   pt: {
     board: '278660364383121684',
-    tail: 'Arcana: magia de verdade, um pouco a cada dia. Para iPhone e Android.',
+    tail: 'Arcana: Real Magic é um app para aprender a praticar o ocultismo, com base na tradição histórica. Na App Store e no Google Play.',
     title: (word) => `Feitiço simples para ${word}: um ritual de dois minutos com coisas de casa`,
     lead: (word) => `Um feitiço simples para ${word}: magia de verdade que você pode fazer hoje.`,
   },
