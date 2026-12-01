@@ -35,6 +35,7 @@ import {
   actCopy,
   hooksFor,
   lorePictures,
+  paintingFor,
   PIN_LANGS,
   qualityWord,
   SLIDE_LANG,
@@ -84,6 +85,11 @@ const TARGETS = {
 // beginners", "ritual for courage" (looked at on Pinterest itself,
 // 2026-11-30). So the title and the first line under the pin use
 // those words; the picture keeps the app's own.
+// A picture that shows a painting names it under the post too
+// ("Art: Moonrise over the Sea · Caspar David Friedrich, 1822."), in
+// the part that is always kept. The word before it, per language:
+const ART = { en: 'Art', es: 'Arte', sv: 'Konst', pt: 'Arte' };
+const artLine = (lang, painting) => (painting ? `${ART[lang]}: ${painting.credit}.` : '');
 // The longest text each place takes under a picture, with room to
 // spare (Pinterest 800, TikTok and Instagram 2,200).
 const TEXT_MAX = 760;
@@ -211,7 +217,7 @@ async function main() {
       name: lang,
       pictures: [`pins/${day}-${lang}.png`],
       channelId: CHANNEL_ID,
-      text: fit(clean([target.lead(word), c.act, c.why, c.sky ?? '']), TEXT_MAX, [target.tail]),
+      text: fit(clean([target.lead(word), c.act, c.why, c.sky ?? '']), TEXT_MAX, [artLine(lang, paintingFor(reading)), target.tail]),
       metadata: {
         pinterest: {
           boardServiceId: target.board,
@@ -235,6 +241,9 @@ async function main() {
   const under = (c) => clean([c.act, c.why, c.sky ?? '']);
   // The first picture's line opens the text too, as a sentence.
   const opening = (kind) => (/[.!?…]$/.test(hooks[kind].big) ? hooks[kind].big : `${hooks[kind].big}.`);
+  // The painting on a slideshow's first picture (build-pins.mjs draws
+  // a, b and c on three different ones).
+  const art = (kind) => artLine(SLIDE_LANG, paintingFor(reading, Math.max(0, 'abc'.indexOf(kind))));
   if (slideCopy) {
     const word = qualityWord(slideCopy);
     for (const kind of kinds) {
@@ -247,7 +256,7 @@ async function main() {
         channelId: TIKTOK.channelId,
         // A time less than ten minutes away, or gone, means now.
         dueAt: due && due.getTime() - Date.now() > 10 * 60 * 1000 ? due.toISOString() : undefined,
-        text: fit([opening(kind), ...under(slideCopy)], TEXT_MAX_LONG, [TARGETS[SLIDE_LANG].tail, TIKTOK.tags]),
+        text: fit([opening(kind), ...under(slideCopy)], TEXT_MAX_LONG, [art(kind), TARGETS[SLIDE_LANG].tail, TIKTOK.tags]),
         metadata: { tiktok: { title: `A spell for ${word}` } },
       });
     }
@@ -258,7 +267,7 @@ async function main() {
         name: 'instagram',
         pictures: slides(kind),
         channelId: INSTAGRAM.channelId,
-        text: fit([opening(kind), ...under(slideCopy)], TEXT_MAX_LONG, [TARGETS[SLIDE_LANG].tail, INSTAGRAM.tags]),
+        text: fit([opening(kind), ...under(slideCopy)], TEXT_MAX_LONG, [art(kind), TARGETS[SLIDE_LANG].tail, INSTAGRAM.tags]),
         metadata: { instagram: { type: 'post', shouldShareToFeed: true } },
       });
     }

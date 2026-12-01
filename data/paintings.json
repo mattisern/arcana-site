@@ -1,0 +1,1538 @@
+{
+ "about": [
+  "The paintings a post about the day's act may show: the same paintings the app shows beside its advice, by the same ten kinds of advice.",
+  "Every one is in the public domain or CC0. The small copies are in paintings/<id>.jpg (1,400 pixels on the long side); w and h are the copy's size.",
+  "at, where a painting has it, is where a crop should look (a CSS background-position), for a subject that sits somewhere unusual.",
+  "leftOut names the app's paintings that are NOT used in posts and why (TikTok and Instagram take down nudity and violence; a holy figure beside the word spell reads as a taunt). A painting added to the app later is looked at before it is added here.",
+  "Made on 2026-12-01 from the app's lib/paintings.ts and assets/paintings."
+ ],
+ "paintings": [
+  {
+   "id": "moonlight-marine-friedrich",
+   "title": "Moonrise over the Sea",
+   "artist": "Caspar David Friedrich",
+   "circa": "1822",
+   "category": "Soften",
+   "w": 1400,
+   "h": 1070
+  },
+  {
+   "id": "monk-by-sea-friedrich",
+   "title": "The Monk by the Sea",
+   "artist": "Caspar David Friedrich",
+   "circa": "1808–10",
+   "category": "Soften",
+   "w": 1400,
+   "h": 894
+  },
+  {
+   "id": "water-lily-pond-monet",
+   "title": "The Water-Lily Pond",
+   "artist": "Claude Monet",
+   "circa": "1899",
+   "category": "Soften",
+   "w": 1400,
+   "h": 933
+  },
+  {
+   "id": "starry-night-van-gogh",
+   "title": "The Starry Night",
+   "artist": "Vincent van Gogh",
+   "circa": "1889",
+   "category": "Soften",
+   "w": 1400,
+   "h": 1081
+  },
+  {
+   "id": "opal-sea-turner-calm",
+   "title": "Calm Sea",
+   "artist": "J. M. W. Turner",
+   "circa": "c. 1840s",
+   "category": "Soften",
+   "w": 1400,
+   "h": 878
+  },
+  {
+   "id": "japanese-bridge-monet-peace",
+   "title": "Bridge over a Pond of Water Lilies",
+   "artist": "Claude Monet",
+   "circa": "1899",
+   "category": "Soften",
+   "w": 1120,
+   "h": 1400
+  },
+  {
+   "id": "goldfish-matisse-early",
+   "title": "The Goldfish",
+   "artist": "Henri Matisse",
+   "circa": "1912",
+   "category": "Soften",
+   "w": 928,
+   "h": 1400
+  },
+  {
+   "id": "almond-blossom-van-gogh",
+   "title": "Almond Blossom",
+   "artist": "Vincent van Gogh",
+   "circa": "1890",
+   "category": "Soften",
+   "w": 1400,
+   "h": 1106
+  },
+  {
+   "id": "sunrise-impression-monet",
+   "title": "Impression, Sunrise",
+   "artist": "Claude Monet",
+   "circa": "1872",
+   "category": "Soften",
+   "w": 1400,
+   "h": 1086
+  },
+  {
+   "id": "flaming-june-leighton",
+   "title": "Flaming June",
+   "artist": "Frederic Leighton",
+   "circa": "1895",
+   "category": "Soften",
+   "w": 1399,
+   "h": 1400
+  },
+  {
+   "id": "soul-of-the-rose-waterhouse",
+   "title": "The Soul of the Rose",
+   "artist": "John William Waterhouse",
+   "circa": "c. 1908",
+   "category": "Soften",
+   "w": 910,
+   "h": 1400
+  },
+  {
+   "id": "winding-the-skein-leighton",
+   "title": "Winding the Skein",
+   "artist": "Frederic Leighton",
+   "circa": "c. 1878",
+   "category": "Soften",
+   "w": 1400,
+   "h": 858
+  },
+  {
+   "id": "dolce-far-niente-godward",
+   "title": "Dolce Far Niente",
+   "artist": "John William Godward",
+   "circa": "1904",
+   "category": "Soften",
+   "w": 1400,
+   "h": 921
+  },
+  {
+   "id": "the-siesta-lewis",
+   "title": "The Siesta",
+   "artist": "John Frederick Lewis",
+   "circa": "1876",
+   "category": "Soften",
+   "w": 1400,
+   "h": 1123
+  },
+  {
+   "id": "woman-with-parasol-monet",
+   "title": "Woman with a Parasol — Madame Monet and Her Son",
+   "artist": "Claude Monet",
+   "circa": "1875",
+   "category": "Soften",
+   "w": 1127,
+   "h": 1400
+  },
+  {
+   "id": "red-fuji-hokusai",
+   "title": "Fine Wind, Clear Morning (Red Fuji)",
+   "artist": "Katsushika Hokusai",
+   "circa": "c. 1830–32",
+   "category": "Soften",
+   "w": 1400,
+   "h": 934
+  },
+  {
+   "id": "kambara-evening-snow-hiroshige",
+   "title": "Kambara: Evening Snow",
+   "artist": "Utagawa Hiroshige",
+   "circa": "1833–34",
+   "category": "Soften",
+   "w": 1400,
+   "h": 891
+  },
+  {
+   "id": "kamtschatka-rose-redoute",
+   "title": "Kamtschatka Rose",
+   "artist": "Chapuy, after Pierre-Joseph Redouté",
+   "circa": "1817–24",
+   "category": "Soften",
+   "w": 1107,
+   "h": 1400
+  },
+  {
+   "id": "quiet-pet-godward",
+   "title": "The Quiet Pet",
+   "artist": "John William Godward",
+   "circa": "1906",
+   "category": "Soften",
+   "w": 1400,
+   "h": 924
+  },
+  {
+   "id": "april-love-hughes",
+   "title": "April Love",
+   "artist": "Arthur Hughes",
+   "circa": "1855–56",
+   "category": "Soften",
+   "w": 787,
+   "h": 1400
+  },
+  {
+   "id": "the-kiss-klimt",
+   "title": "The Kiss",
+   "artist": "Gustav Klimt",
+   "circa": "1907–08",
+   "category": "Soften",
+   "w": 1395,
+   "h": 1400
+  },
+  {
+   "id": "st-george-and-dragon-raphael",
+   "title": "Saint George and the Dragon",
+   "artist": "Raphael",
+   "circa": "c. 1505",
+   "category": "Ignite",
+   "w": 1066,
+   "h": 1400
+  },
+  {
+   "id": "napoleon-alps-david",
+   "title": "Napoleon Crossing the Alps",
+   "artist": "Jacques-Louis David",
+   "circa": "1801",
+   "category": "Ignite",
+   "w": 1172,
+   "h": 1400
+  },
+  {
+   "id": "horatii-david",
+   "title": "Oath of the Horatii",
+   "artist": "Jacques-Louis David",
+   "circa": "1784",
+   "category": "Ignite",
+   "w": 1400,
+   "h": 1091
+  },
+  {
+   "id": "sunflowers-van-gogh",
+   "title": "Sunflowers",
+   "artist": "Vincent van Gogh",
+   "circa": "1888",
+   "category": "Ignite",
+   "w": 1119,
+   "h": 1400
+  },
+  {
+   "id": "vesuvius-in-eruption-wright",
+   "title": "Vesuvius in Eruption, with a View over the Islands in the Bay of Naples",
+   "artist": "Joseph Wright of Derby",
+   "circa": "c. 1776–80",
+   "category": "Ignite",
+   "w": 1400,
+   "h": 994
+  },
+  {
+   "id": "cotopaxi-church",
+   "title": "Cotopaxi",
+   "artist": "Frederic Edwin Church",
+   "circa": "1862",
+   "category": "Ignite",
+   "w": 1400,
+   "h": 774
+  },
+  {
+   "id": "morgan-le-fay-sandys",
+   "title": "Morgan le Fay",
+   "artist": "Frederick Sandys",
+   "circa": "1864",
+   "category": "Ignite",
+   "w": 996,
+   "h": 1400
+  },
+  {
+   "id": "jason-and-medea-waterhouse",
+   "title": "Jason and Medea",
+   "artist": "John William Waterhouse",
+   "circa": "1907",
+   "category": "Ignite",
+   "w": 1120,
+   "h": 1400
+  },
+  {
+   "id": "burning-of-the-lords-turner",
+   "title": "The Burning of the Houses of Lords and Commons",
+   "artist": "J. M. W. Turner",
+   "circa": "1835",
+   "category": "Ignite",
+   "w": 1400,
+   "h": 1039
+  },
+  {
+   "id": "american-flamingo-audubon",
+   "title": "American Flamingo",
+   "artist": "Robert Havell after John James Audubon",
+   "circa": "1838",
+   "category": "Ignite",
+   "w": 1033,
+   "h": 1400,
+   "at": "center 80%"
+  },
+  {
+   "id": "wild-turkey-audubon",
+   "title": "Wild Turkey Cock, Hen and Young",
+   "artist": "John James Audubon",
+   "circa": "1826",
+   "category": "Ignite",
+   "w": 1400,
+   "h": 1139
+  },
+  {
+   "id": "carolina-parrot-audubon",
+   "title": "Carolina Parrot",
+   "artist": "Robert Havell after John James Audubon",
+   "circa": "1827",
+   "category": "Ignite",
+   "w": 997,
+   "h": 1400
+  },
+  {
+   "id": "ivory-billed-woodpecker-audubon",
+   "title": "Ivory-billed Woodpecker",
+   "artist": "Robert Havell after John James Audubon",
+   "circa": "1829",
+   "category": "Ignite",
+   "w": 928,
+   "h": 1400
+  },
+  {
+   "id": "consummation-empire-cole",
+   "title": "The Consummation of Empire",
+   "artist": "Thomas Cole",
+   "circa": "1836",
+   "category": "Ignite",
+   "w": 1400,
+   "h": 949
+  },
+  {
+   "id": "cafe-terrace-at-night-van-gogh",
+   "title": "Café Terrace at Night",
+   "artist": "Vincent van Gogh",
+   "circa": "1888",
+   "category": "Receive",
+   "w": 1116,
+   "h": 1400
+  },
+  {
+   "id": "dance-at-moulin-renoir",
+   "title": "Bal du moulin de la Galette",
+   "artist": "Pierre-Auguste Renoir",
+   "circa": "1876",
+   "category": "Receive",
+   "w": 1400,
+   "h": 1040
+  },
+  {
+   "id": "luncheon-boating-party-renoir",
+   "title": "Luncheon of the Boating Party",
+   "artist": "Pierre-Auguste Renoir",
+   "circa": "1880–81",
+   "category": "Receive",
+   "w": 1400,
+   "h": 1037
+  },
+  {
+   "id": "kiss-hayez",
+   "title": "The Kiss",
+   "artist": "Francesco Hayez",
+   "circa": "1859",
+   "category": "Receive",
+   "w": 1121,
+   "h": 1400
+  },
+  {
+   "id": "arnolfini-portrait-eyck",
+   "title": "The Arnolfini Portrait",
+   "artist": "Jan van Eyck",
+   "circa": "1434",
+   "category": "Receive",
+   "w": 1023,
+   "h": 1400
+  },
+  {
+   "id": "fireplace-chardin",
+   "title": "Saying Grace",
+   "artist": "Jean-Baptiste-Siméon Chardin",
+   "circa": "1740",
+   "category": "Receive",
+   "w": 1117,
+   "h": 1400
+  },
+  {
+   "id": "two-sisters-on-terrace-renoir",
+   "title": "Two Sisters (On the Terrace)",
+   "artist": "Pierre-Auguste Renoir",
+   "circa": "1881",
+   "category": "Receive",
+   "w": 1138,
+   "h": 1400,
+   "at": "center 28%"
+  },
+  {
+   "id": "wedding-at-cana-veronese",
+   "title": "The Wedding at Cana",
+   "artist": "Paolo Veronese",
+   "circa": "1563",
+   "category": "Receive",
+   "w": 1400,
+   "h": 937
+  },
+  {
+   "id": "sun-disk-akhenaten",
+   "title": "Akhenaten and family under the Aten",
+   "artist": "Amarna royal workshop",
+   "circa": "c. 1350 BCE",
+   "category": "Receive",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "id": "fruit-and-insects-de-heem",
+   "title": "Festoon of Fruit and Flowers",
+   "artist": "Jan Davidsz. de Heem",
+   "circa": "c. 1660s",
+   "category": "Receive",
+   "w": 1161,
+   "h": 1400
+  },
+  {
+   "id": "peaches-chardin",
+   "title": "Basket of Peaches",
+   "artist": "Jean-Baptiste-Siméon Chardin",
+   "circa": "1768",
+   "category": "Receive",
+   "w": 1400,
+   "h": 1086
+  },
+  {
+   "id": "roses-of-heliogabalus-alma-tadema",
+   "title": "The Roses of Heliogabalus",
+   "artist": "Lawrence Alma-Tadema",
+   "circa": "1888",
+   "category": "Receive",
+   "w": 1400,
+   "h": 862
+  },
+  {
+   "id": "flowers-ruysch-warsaw",
+   "title": "Flowers",
+   "artist": "Rachel Ruysch",
+   "circa": "c. 1700",
+   "category": "Receive",
+   "w": 1011,
+   "h": 1400
+  },
+  {
+   "id": "young-hare-durer",
+   "title": "Young Hare",
+   "artist": "Albrecht Dürer",
+   "circa": "1502",
+   "category": "Receive",
+   "w": 1267,
+   "h": 1400,
+   "at": "center 40%"
+  },
+  {
+   "id": "flowers-ledge-bosschaert",
+   "title": "Bouquet of Flowers on a Ledge",
+   "artist": "Ambrosius Bosschaert",
+   "circa": "1619",
+   "category": "Receive",
+   "w": 1149,
+   "h": 1400
+  },
+  {
+   "id": "flower-still-life-ruysch-1710",
+   "title": "Flower Still Life",
+   "artist": "Rachel Ruysch",
+   "circa": "1710",
+   "category": "Receive",
+   "w": 1106,
+   "h": 1400
+  },
+  {
+   "id": "whistlejacket-stubbs",
+   "title": "Whistlejacket",
+   "artist": "George Stubbs",
+   "circa": "c. 1762",
+   "category": "Act",
+   "w": 1185,
+   "h": 1400
+  },
+  {
+   "id": "sower-millet",
+   "title": "The Sower",
+   "artist": "Jean-François Millet",
+   "circa": "1850",
+   "category": "Act",
+   "w": 1137,
+   "h": 1400
+  },
+  {
+   "id": "egyptian-ploughing-tomb",
+   "title": "Agricultural scenes (Tomb of Nakht)",
+   "artist": "Unknown Egyptian workshop",
+   "circa": "c. 1400 BCE",
+   "category": "Act",
+   "w": 1221,
+   "h": 1400
+  },
+  {
+   "id": "ploughing-bonheur",
+   "title": "Ploughing in the Nivernais",
+   "artist": "Rosa Bonheur",
+   "circa": "1849",
+   "category": "Act",
+   "w": 1400,
+   "h": 716
+  },
+  {
+   "id": "harvest-bruegel",
+   "title": "The Harvesters",
+   "artist": "Pieter Bruegel the Elder",
+   "circa": "1565",
+   "category": "Act",
+   "w": 1400,
+   "h": 1020
+  },
+  {
+   "id": "nile-inundation-tomb",
+   "title": "Marsh hunting / abundance scene (Nebamun tomb paintings)",
+   "artist": "Unknown Egyptian workshop",
+   "circa": "c. 1350 BCE",
+   "category": "Act",
+   "w": 1400,
+   "h": 1166
+  },
+  {
+   "id": "washington-crossing-delaware-leutze",
+   "title": "Washington Crossing the Delaware",
+   "artist": "Emanuel Leutze",
+   "circa": "1851",
+   "category": "Act",
+   "w": 1400,
+   "h": 897
+  },
+  {
+   "id": "horse-fair-bonheur",
+   "title": "The Horse Fair",
+   "artist": "Rosa Bonheur",
+   "circa": "1852–55",
+   "category": "Act",
+   "w": 1400,
+   "h": 663
+  },
+  {
+   "id": "floor-scrapers-caillebotte",
+   "title": "The Floor Scrapers",
+   "artist": "Gustave Caillebotte",
+   "circa": "1875",
+   "category": "Act",
+   "w": 1400,
+   "h": 984
+  },
+  {
+   "id": "herring-net-homer",
+   "title": "The Herring Net",
+   "artist": "Winslow Homer",
+   "circa": "1885",
+   "category": "Act",
+   "w": 1400,
+   "h": 858
+  },
+  {
+   "id": "epsom-derby-gericault",
+   "title": "The 1821 Derby at Epsom",
+   "artist": "Théodore Géricault",
+   "circa": "1821",
+   "category": "Act",
+   "w": 1400,
+   "h": 983
+  },
+  {
+   "id": "the-star-degas",
+   "title": "The Star (L’Étoile)",
+   "artist": "Edgar Degas",
+   "circa": "1878",
+   "category": "Act",
+   "w": 1084,
+   "h": 1400,
+   "at": "70% 55%"
+  },
+  {
+   "id": "sewing-the-sail-sorolla",
+   "title": "Sewing the Sail",
+   "artist": "Joaquín Sorolla",
+   "circa": "1896",
+   "category": "Act",
+   "w": 1400,
+   "h": 1017
+  },
+  {
+   "id": "el-jaleo-sargent",
+   "title": "El Jaleo",
+   "artist": "John Singer Sargent",
+   "circa": "1882",
+   "category": "Act",
+   "w": 1400,
+   "h": 947
+  },
+  {
+   "id": "breezing-up-homer",
+   "title": "Breezing Up (A Fair Wind)",
+   "artist": "Winslow Homer",
+   "circa": "1873–76",
+   "category": "Act",
+   "w": 1400,
+   "h": 880
+  },
+  {
+   "id": "paris-street-rainy-caillebotte",
+   "title": "Paris Street; Rainy Day",
+   "artist": "Gustave Caillebotte",
+   "circa": "1877",
+   "category": "Act",
+   "w": 1400,
+   "h": 1060
+  },
+  {
+   "id": "ulysses-sirens-waterhouse",
+   "title": "Ulysses and the Sirens",
+   "artist": "John William Waterhouse",
+   "circa": "1891",
+   "category": "Act",
+   "w": 1400,
+   "h": 687
+  },
+  {
+   "id": "greek-girls-ball-leighton",
+   "title": "Greek Girls Playing at Ball",
+   "artist": "Frederic Leighton",
+   "circa": "1889",
+   "category": "Act",
+   "w": 1400,
+   "h": 803,
+   "at": "82% 40%"
+  },
+  {
+   "id": "music-lesson-leighton",
+   "title": "The Music Lesson",
+   "artist": "Frederic Leighton",
+   "circa": "1877",
+   "category": "Act",
+   "w": 1400,
+   "h": 1373
+  },
+  {
+   "id": "destiny-waterhouse",
+   "title": "Destiny",
+   "artist": "John William Waterhouse",
+   "circa": "1900",
+   "category": "Act",
+   "w": 1102,
+   "h": 1400
+  },
+  {
+   "id": "lady-with-ermine-leonardo",
+   "title": "Lady with an Ermine",
+   "artist": "Leonardo da Vinci",
+   "circa": "c. 1489–91",
+   "category": "Own",
+   "w": 1041,
+   "h": 1400
+  },
+  {
+   "id": "japanese-print-beauty-utamaro",
+   "title": "Three Beauties of the Present Day",
+   "artist": "Kitagawa Utamaro",
+   "circa": "c. 1793",
+   "category": "Own",
+   "w": 1005,
+   "h": 1400
+  },
+  {
+   "id": "rose-and-nightingale-persian",
+   "title": "Rose and Nightingale (typical Gul-o-bulbul folio)",
+   "artist": "Persian school",
+   "circa": "c. 17th–18th century",
+   "category": "Own",
+   "w": 1400,
+   "h": 1124
+  },
+  {
+   "id": "wanderer-above-sea-fog",
+   "title": "Wanderer above the Sea of Fog",
+   "artist": "Caspar David Friedrich",
+   "circa": "c. 1818",
+   "category": "Own",
+   "w": 1093,
+   "h": 1400
+  },
+  {
+   "id": "bashi-bazouk-gerome",
+   "title": "Black Bashi-Bazouk",
+   "artist": "Jean-Léon Gérôme",
+   "circa": "c. 1869",
+   "category": "Own",
+   "w": 1131,
+   "h": 1400,
+   "at": "center 30%"
+  },
+  {
+   "id": "tortoise-trainer-osman",
+   "title": "The Tortoise Trainer",
+   "artist": "Osman Hamdi Bey",
+   "circa": "1906",
+   "category": "Own",
+   "w": 748,
+   "h": 1400,
+   "at": "center 38%"
+  },
+  {
+   "id": "proserpine-rossetti",
+   "title": "Proserpine",
+   "artist": "Dante Gabriel Rossetti",
+   "circa": "1874",
+   "category": "Own",
+   "w": 633,
+   "h": 1400
+  },
+  {
+   "id": "circe-invidiosa-waterhouse",
+   "title": "Circe Invidiosa",
+   "artist": "John William Waterhouse",
+   "circa": "1892",
+   "category": "Own",
+   "w": 658,
+   "h": 1400
+  },
+  {
+   "id": "astarte-syriaca-rossetti",
+   "title": "Astarte Syriaca",
+   "artist": "Dante Gabriel Rossetti",
+   "circa": "1877",
+   "category": "Own",
+   "w": 845,
+   "h": 1400
+  },
+  {
+   "id": "nefertiti-bust-context",
+   "title": "Bust of Nefertiti (painted limestone)",
+   "artist": "Thutmose (attributed)",
+   "circa": "c. 1345 BCE",
+   "category": "Own",
+   "w": 1050,
+   "h": 1400,
+   "at": "center 32%"
+  },
+  {
+   "id": "tres-riches-heures-january",
+   "title": "Très Riches Heures — January",
+   "artist": "Limbourg brothers",
+   "circa": "c. 1412–16",
+   "category": "Own",
+   "w": 919,
+   "h": 1400
+  },
+  {
+   "id": "jahangir-sufi-bichitr",
+   "title": "Jahangir Preferring a Sufi Shaikh to Kings",
+   "artist": "Bichitr",
+   "circa": "c. 1615–18",
+   "category": "Own",
+   "w": 962,
+   "h": 1400,
+   "at": "center 40%"
+  },
+  {
+   "id": "shah-jahan-terrace",
+   "title": "Shah Jahan on a Terrace, Holding a Pendant",
+   "artist": "Chitarman (attributed)",
+   "circa": "c. 1627–28",
+   "category": "Own",
+   "w": 941,
+   "h": 1400,
+   "at": "center 45%"
+  },
+  {
+   "id": "prince-with-falcon-mughal",
+   "title": "A Prince with a Falcon",
+   "artist": "Mughal school",
+   "circa": "early 17th century",
+   "category": "Own",
+   "w": 896,
+   "h": 1400
+  },
+  {
+   "id": "adele-bloch-bauer-klimt",
+   "title": "Portrait of Adele Bloch-Bauer I",
+   "artist": "Gustav Klimt",
+   "circa": "1907",
+   "category": "Own",
+   "w": 1400,
+   "h": 1400
+  },
+  {
+   "id": "cottage-gainsborough",
+   "title": "The Cottage Door",
+   "artist": "Thomas Gainsborough",
+   "circa": "c. 1780",
+   "category": "Shield",
+   "w": 1400,
+   "h": 1141
+  },
+  {
+   "id": "night-watch-rembrandt",
+   "title": "The Night Watch",
+   "artist": "Rembrandt",
+   "circa": "1642",
+   "category": "Shield",
+   "w": 1400,
+   "h": 1173
+  },
+  {
+   "id": "guardian-angel-plockhorst",
+   "title": "Guardian Angel",
+   "artist": "Bernhard Plockhorst",
+   "circa": "c. 1886",
+   "category": "Shield",
+   "w": 1004,
+   "h": 1400
+  },
+  {
+   "id": "life-line-homer",
+   "title": "The Life Line",
+   "artist": "Winslow Homer",
+   "circa": "1884",
+   "category": "Shield",
+   "w": 1400,
+   "h": 889
+  },
+  {
+   "id": "sleeping-gypsy-rousseau",
+   "title": "The Sleeping Gypsy",
+   "artist": "Henri Rousseau",
+   "circa": "1897",
+   "category": "Shield",
+   "w": 1400,
+   "h": 912
+  },
+  {
+   "id": "joan-of-arc-coronation-ingres",
+   "title": "Joan of Arc at the Coronation of Charles VII",
+   "artist": "Jean-Auguste-Dominique Ingres",
+   "circa": "1854",
+   "category": "Shield",
+   "w": 1038,
+   "h": 1400
+  },
+  {
+   "id": "sheepfold-moonlight-millet",
+   "title": "The Sheepfold, Moonlight",
+   "artist": "Jean-François Millet",
+   "circa": "c. 1856–60",
+   "category": "Shield",
+   "w": 1400,
+   "h": 1006
+  },
+  {
+   "id": "magic-circle-waterhouse",
+   "title": "The Magic Circle",
+   "artist": "John William Waterhouse",
+   "circa": "1886",
+   "category": "Shield",
+   "w": 934,
+   "h": 1400,
+   "at": "center 40%"
+  },
+  {
+   "id": "palace-guard-deutsch",
+   "title": "The Palace Guard",
+   "artist": "Ludwig Deutsch",
+   "circa": "1893",
+   "category": "Shield",
+   "w": 994,
+   "h": 1400,
+   "at": "center 85%"
+  },
+  {
+   "id": "baleful-head-burne-jones",
+   "title": "The Baleful Head",
+   "artist": "Edward Burne-Jones",
+   "circa": "c. 1885",
+   "category": "Shield",
+   "w": 1096,
+   "h": 1400
+  },
+  {
+   "id": "fortitude-botticelli",
+   "title": "Fortitude",
+   "artist": "Sandro Botticelli",
+   "circa": "1470",
+   "category": "Shield",
+   "w": 728,
+   "h": 1400
+  },
+  {
+   "id": "merciful-knight-burne-jones",
+   "title": "The Merciful Knight",
+   "artist": "Edward Burne-Jones",
+   "circa": "1863",
+   "category": "Shield",
+   "w": 937,
+   "h": 1400
+  },
+  {
+   "id": "evening-bell-levitan",
+   "title": "Evening Bells",
+   "artist": "Isaac Levitan",
+   "circa": "1892",
+   "category": "Attune",
+   "w": 1400,
+   "h": 1120
+  },
+  {
+   "id": "milkmaid-vermeer",
+   "title": "The Milkmaid",
+   "artist": "Johannes Vermeer",
+   "circa": "c. 1658–60",
+   "category": "Attune",
+   "w": 1248,
+   "h": 1400
+  },
+  {
+   "id": "wheatfield-cypresses-van-gogh",
+   "title": "Wheat Field with Cypresses",
+   "artist": "Vincent van Gogh",
+   "circa": "1889",
+   "category": "Attune",
+   "w": 1400,
+   "h": 1113
+  },
+  {
+   "id": "mont-sainte-victoire-cezanne",
+   "title": "Mont Sainte-Victoire",
+   "artist": "Paul Cézanne",
+   "circa": "c. 1902–06",
+   "category": "Attune",
+   "w": 1400,
+   "h": 1113
+  },
+  {
+   "id": "thatched-cottages-van-gogh",
+   "title": "Thatched Cottages at Cordeville",
+   "artist": "Vincent van Gogh",
+   "circa": "1890",
+   "category": "Attune",
+   "w": 1400,
+   "h": 1107
+  },
+  {
+   "id": "oak-forest-shipovsky",
+   "title": "Morning in a Pine Forest",
+   "artist": "Ivan Shishkin (with Konstantin Savitsky)",
+   "circa": "1889",
+   "category": "Attune",
+   "w": 1400,
+   "h": 949
+  },
+  {
+   "id": "hay-wain-constable",
+   "title": "The Hay Wain",
+   "artist": "John Constable",
+   "circa": "1821",
+   "category": "Attune",
+   "w": 1400,
+   "h": 965
+  },
+  {
+   "id": "morning-in-mountains-friedrich",
+   "title": "Morning in the Mountains",
+   "artist": "Caspar David Friedrich",
+   "circa": "1822–23",
+   "category": "Attune",
+   "w": 1400,
+   "h": 1115
+  },
+  {
+   "id": "woman-before-rising-sun-friedrich",
+   "title": "Woman before the Rising Sun",
+   "artist": "Caspar David Friedrich",
+   "circa": "c. 1818",
+   "category": "Attune",
+   "w": 1400,
+   "h": 1007
+  },
+  {
+   "id": "kindred-spirits-durand",
+   "title": "Kindred Spirits",
+   "artist": "Asher Brown Durand",
+   "circa": "1849",
+   "category": "Attune",
+   "w": 1138,
+   "h": 1400
+  },
+  {
+   "id": "wivenhoe-park-constable",
+   "title": "Wivenhoe Park, Essex",
+   "artist": "John Constable",
+   "circa": "1816",
+   "category": "Attune",
+   "w": 1400,
+   "h": 757
+  },
+  {
+   "id": "twilight-wilderness-church",
+   "title": "Twilight in the Wilderness",
+   "artist": "Frederic Edwin Church",
+   "circa": "1860",
+   "category": "Attune",
+   "w": 1400,
+   "h": 872
+  },
+  {
+   "id": "among-sierra-nevada-bierstadt",
+   "title": "Among the Sierra Nevada, California",
+   "artist": "Albert Bierstadt",
+   "circa": "1868",
+   "category": "Attune",
+   "w": 1400,
+   "h": 837
+  },
+  {
+   "id": "golden-stairs-burne-jones",
+   "title": "The Golden Stairs",
+   "artist": "Edward Burne-Jones",
+   "circa": "1880",
+   "category": "Attune",
+   "w": 593,
+   "h": 1400
+  },
+  {
+   "id": "cellarius-ptolemaic",
+   "title": "Ptolemaic System (Harmonia Macrocosmica)",
+   "artist": "Andreas Cellarius",
+   "circa": "1660",
+   "category": "Attune",
+   "w": 1400,
+   "h": 1139
+  },
+  {
+   "id": "cellarius-braheum",
+   "title": "Planisphaerium Braheum",
+   "artist": "Andreas Cellarius",
+   "circa": "1660",
+   "category": "Attune",
+   "w": 1400,
+   "h": 1155
+  },
+  {
+   "id": "beata-beatrix-rossetti",
+   "title": "Beata Beatrix",
+   "artist": "Dante Gabriel Rossetti",
+   "circa": "1864–70",
+   "category": "Attune",
+   "w": 1084,
+   "h": 1400
+  },
+  {
+   "id": "acanthus-portiere-morris",
+   "title": "Acanthus portière",
+   "artist": "William Morris & Co.",
+   "circa": "c. 1890s",
+   "category": "Attune",
+   "w": 943,
+   "h": 1400
+  },
+  {
+   "id": "school-of-athens-raphael",
+   "title": "The School of Athens",
+   "artist": "Raphael",
+   "circa": "1509–11",
+   "category": "Clarify",
+   "w": 1400,
+   "h": 1086
+  },
+  {
+   "id": "astronomer-vermeer",
+   "title": "The Astronomer",
+   "artist": "Johannes Vermeer",
+   "circa": "c. 1668",
+   "category": "Clarify",
+   "w": 1226,
+   "h": 1400
+  },
+  {
+   "id": "geographer-vermeer",
+   "title": "The Geographer",
+   "artist": "Johannes Vermeer",
+   "circa": "c. 1669",
+   "category": "Clarify",
+   "w": 1248,
+   "h": 1400
+  },
+  {
+   "id": "st-jerome-study-durer",
+   "title": "Saint Jerome in His Study",
+   "artist": "Albrecht Dürer",
+   "circa": "1514",
+   "category": "Clarify",
+   "w": 1072,
+   "h": 1400
+  },
+  {
+   "id": "thoth-ibis-relief",
+   "title": "Striding Thoth (faience figure)",
+   "artist": "Unknown Egyptian workshop",
+   "circa": "New Kingdom–Late Period",
+   "category": "Clarify",
+   "w": 1050,
+   "h": 1400
+  },
+  {
+   "id": "las-meninas-velazquez",
+   "title": "Las Meninas",
+   "artist": "Diego Velázquez",
+   "circa": "1656",
+   "category": "Clarify",
+   "w": 1216,
+   "h": 1400,
+   "at": "center 85%"
+  },
+  {
+   "id": "ambassadors-holbein",
+   "title": "The Ambassadors",
+   "artist": "Hans Holbein the Younger",
+   "circa": "1533",
+   "category": "Clarify",
+   "w": 1400,
+   "h": 1379
+  },
+  {
+   "id": "reading-woman-corot",
+   "title": "Interrupted Reading",
+   "artist": "Jean-Baptiste-Camille Corot",
+   "circa": "c. 1870",
+   "category": "Clarify",
+   "w": 985,
+   "h": 1400
+  },
+  {
+   "id": "glass-of-wine-vermeer",
+   "title": "The Glass of Wine",
+   "artist": "Johannes Vermeer",
+   "circa": "c. 1658–60",
+   "category": "Clarify",
+   "w": 1400,
+   "h": 1208
+  },
+  {
+   "id": "saint-lucy-francesco",
+   "title": "Saint Lucy",
+   "artist": "Francesco del Cossa",
+   "circa": "c. 1473–74",
+   "category": "Clarify",
+   "w": 972,
+   "h": 1400
+  },
+  {
+   "id": "cellarius-christian-constellations",
+   "title": "Constellations according to Christian symbolism",
+   "artist": "Andreas Cellarius",
+   "circa": "1660",
+   "category": "Clarify",
+   "w": 1400,
+   "h": 1179
+  },
+  {
+   "id": "lindisfarne-matthew",
+   "title": "Lindisfarne Gospels — Matthew incipit",
+   "artist": "Eadfrith of Lindisfarne (attributed)",
+   "circa": "c. 715–720",
+   "category": "Clarify",
+   "w": 986,
+   "h": 1400
+  },
+  {
+   "id": "zodiac-mucha",
+   "title": "Zodiac",
+   "artist": "Alphonse Mucha",
+   "circa": "1896",
+   "category": "Clarify",
+   "w": 1037,
+   "h": 1400
+  },
+  {
+   "id": "stonebreakers-courbet",
+   "title": "The Stone Breakers",
+   "artist": "Gustave Courbet",
+   "circa": "1849",
+   "category": "Endure",
+   "w": 1400,
+   "h": 854
+  },
+  {
+   "id": "melencolia-durer",
+   "title": "Melencolia I",
+   "artist": "Albrecht Dürer",
+   "circa": "1514",
+   "category": "Endure",
+   "w": 1108,
+   "h": 1400
+  },
+  {
+   "id": "cairn-in-snow-friedrich",
+   "title": "Cairn in Snow",
+   "artist": "Caspar David Friedrich",
+   "circa": "1807",
+   "category": "Endure",
+   "w": 1400,
+   "h": 1061
+  },
+  {
+   "id": "stonehenge-constable",
+   "title": "Stonehenge",
+   "artist": "John Constable",
+   "circa": "1835",
+   "category": "Endure",
+   "w": 1400,
+   "h": 910
+  },
+  {
+   "id": "great-wave-hokusai",
+   "title": "The Great Wave off Kanagawa",
+   "artist": "Katsushika Hokusai",
+   "circa": "c. 1831",
+   "category": "Endure",
+   "w": 1400,
+   "h": 965
+  },
+  {
+   "id": "sudden-shower-hiroshige",
+   "title": "Sudden Shower over Shin-Ōhashi Bridge and Atake",
+   "artist": "Utagawa Hiroshige",
+   "circa": "1857",
+   "category": "Endure",
+   "w": 924,
+   "h": 1400,
+   "at": "center 80%"
+  },
+  {
+   "id": "gleaners-millet",
+   "title": "The Gleaners",
+   "artist": "Jean-François Millet",
+   "circa": "1857",
+   "category": "Endure",
+   "w": 1400,
+   "h": 1047
+  },
+  {
+   "id": "ninth-wave-aivazovsky",
+   "title": "The Ninth Wave",
+   "artist": "Ivan Aivazovsky",
+   "circa": "1850",
+   "category": "Endure",
+   "w": 1400,
+   "h": 924
+  },
+  {
+   "id": "hannibal-crossing-alps-turner",
+   "title": "Snow Storm: Hannibal and his Army Crossing the Alps",
+   "artist": "J. M. W. Turner",
+   "circa": "1812",
+   "category": "Endure",
+   "w": 1400,
+   "h": 858
+  },
+  {
+   "id": "hope-watts",
+   "title": "Hope",
+   "artist": "George Frederic Watts",
+   "circa": "1886",
+   "category": "Endure",
+   "w": 1109,
+   "h": 1400
+  },
+  {
+   "id": "sea-of-ice-friedrich",
+   "title": "The Sea of Ice",
+   "artist": "Caspar David Friedrich",
+   "circa": "1823–24",
+   "category": "Endure",
+   "w": 1400,
+   "h": 1046
+  },
+  {
+   "id": "winter-landscape-friedrich",
+   "title": "Winter Landscape",
+   "artist": "Caspar David Friedrich",
+   "circa": "1811",
+   "category": "Endure",
+   "w": 1400,
+   "h": 1006
+  },
+  {
+   "id": "snow-storm-steamboat-turner",
+   "title": "Snow Storm — Steam-Boat off a Harbour's Mouth",
+   "artist": "J. M. W. Turner",
+   "circa": "1842",
+   "category": "Endure",
+   "w": 1400,
+   "h": 1052
+  },
+  {
+   "id": "black-sea-aivazovsky",
+   "title": "The Black Sea",
+   "artist": "Ivan Aivazovsky",
+   "circa": "1881",
+   "category": "Endure",
+   "w": 1400,
+   "h": 1004
+  },
+  {
+   "id": "abbey-oakwood-friedrich",
+   "title": "The Abbey in the Oakwood",
+   "artist": "Caspar David Friedrich",
+   "circa": "1809–10",
+   "category": "Endure",
+   "w": 1400,
+   "h": 897
+  },
+  {
+   "id": "blind-girl-millais",
+   "title": "The Blind Girl",
+   "artist": "John Everett Millais",
+   "circa": "1854–56",
+   "category": "Endure",
+   "w": 946,
+   "h": 1400,
+   "at": "center 55%"
+  },
+  {
+   "id": "icarus-bruegel",
+   "title": "Landscape with the Fall of Icarus",
+   "artist": "Pieter Bruegel the Elder (after)",
+   "circa": "c. 1558",
+   "category": "Release",
+   "w": 1400,
+   "h": 913
+  },
+  {
+   "id": "rain-steam-speed-turner",
+   "title": "Rain, Steam and Speed — The Great Western Railway",
+   "artist": "J. M. W. Turner",
+   "circa": "1844",
+   "category": "Release",
+   "w": 1400,
+   "h": 1045
+  },
+  {
+   "id": "fighting-temeraire-turner",
+   "title": "The Fighting Temeraire",
+   "artist": "J. M. W. Turner",
+   "circa": "1839",
+   "category": "Release",
+   "w": 1400,
+   "h": 1040
+  },
+  {
+   "id": "chalk-cliffs-ruegen-friedrich",
+   "title": "Chalk Cliffs on Rügen",
+   "artist": "Caspar David Friedrich",
+   "circa": "1818",
+   "category": "Release",
+   "w": 1111,
+   "h": 1400
+  },
+  {
+   "id": "balloon-carnicero",
+   "title": "Ascent of a Montgolfier Balloon in the Gardens of Aranjuez",
+   "artist": "Antonio Carnicero",
+   "circa": "1784",
+   "category": "Release",
+   "w": 1400,
+   "h": 832
+  },
+  {
+   "id": "winged-victory-samothrace",
+   "title": "Winged Victory of Samothrace",
+   "artist": "Unknown Hellenistic sculptor",
+   "circa": "c. 190 BCE",
+   "category": "Release",
+   "w": 924,
+   "h": 1400
+  },
+  {
+   "id": "red-vineyard-van-gogh",
+   "title": "The Red Vineyard",
+   "artist": "Vincent van Gogh",
+   "circa": "1888",
+   "category": "Release",
+   "w": 1400,
+   "h": 1116
+  },
+  {
+   "id": "isle-of-the-dead-bocklin",
+   "title": "Isle of the Dead",
+   "artist": "Arnold Böcklin",
+   "circa": "1880–86",
+   "category": "Release",
+   "w": 1400,
+   "h": 770
+  },
+  {
+   "id": "farmers-resting-bruegel",
+   "title": "The Land of Cockaigne",
+   "artist": "Pieter Bruegel the Elder",
+   "circa": "1567",
+   "category": "Release",
+   "w": 1400,
+   "h": 940
+  },
+  {
+   "id": "night-and-sleep-de-morgan",
+   "title": "Night and Sleep",
+   "artist": "Evelyn De Morgan",
+   "circa": "1878",
+   "category": "Release",
+   "w": 1400,
+   "h": 965
+  },
+  {
+   "id": "lady-of-shalott-waterhouse",
+   "title": "The Lady of Shalott",
+   "artist": "John William Waterhouse",
+   "circa": "1888",
+   "category": "Release",
+   "w": 1400,
+   "h": 1074
+  },
+  {
+   "id": "sun-setting-over-lake-turner",
+   "title": "Sun Setting over a Lake",
+   "artist": "J. M. W. Turner",
+   "circa": "c. 1840",
+   "category": "Release",
+   "w": 1400,
+   "h": 1028
+  },
+  {
+   "id": "belle-dame-waterhouse",
+   "title": "La Belle Dame sans Merci",
+   "artist": "John William Waterhouse",
+   "circa": "1893",
+   "category": "Release",
+   "w": 1034,
+   "h": 1400
+  },
+  {
+   "id": "closed-eyes-redon",
+   "title": "Closed Eyes",
+   "artist": "Odilon Redon",
+   "circa": "1890",
+   "category": "Release",
+   "w": 1133,
+   "h": 1400
+  },
+  {
+   "id": "love-among-ruins-burne-jones",
+   "title": "Love among the Ruins",
+   "artist": "Edward Burne-Jones",
+   "circa": "1870–73",
+   "category": "Release",
+   "w": 1400,
+   "h": 896
+  },
+  {
+   "id": "beguiling-merlin-burne-jones",
+   "title": "The Beguiling of Merlin",
+   "artist": "Edward Burne-Jones",
+   "circa": "1874–77",
+   "category": "Release",
+   "w": 798,
+   "h": 1400
+  }
+ ],
+ "leftOut": {
+  "sleeping-venus-giorgione": "nudity",
+  "tepidarium-godward": "nudity",
+  "favourite-custom-alma-tadema": "nudity",
+  "hylas-nymphs-waterhouse": "nudity",
+  "bath-of-psyche-leighton": "nudity",
+  "psyche-revived-canova": "nudity",
+  "garden-hesperides-leighton": "nudity",
+  "creation-adam-michelangelo": "nudity",
+  "jupiter-semele-moreau": "nudity",
+  "perseus-andromeda-burne-jones": "nudity",
+  "venus-consoling-love-boucher": "nudity",
+  "feast-of-gods-bellini-titian": "nudity",
+  "danae-gentileschi": "nudity",
+  "birth-of-venus-bouguereau": "nudity",
+  "bacchus-and-ariadne-titian": "nudity",
+  "birth-of-venus-botticelli": "nudity",
+  "primavera-botticelli": "nudity",
+  "venus-of-urbino-titian": "nudity",
+  "apollo-belvedere": "nudity",
+  "ishtar-queen-night": "nudity",
+  "venus-de-milo": "nudity",
+  "charity-bouguereau": "nudity",
+  "tempest-giorgione": "nudity",
+  "knight-errant-millais": "nudity",
+  "judgement-of-paris-rubens": "nudity",
+  "colossus-goya": "nudity",
+  "villa-mysteries-fresco": "nudity",
+  "midas-touch-poussin": "nudity",
+  "garden-of-earthly-delights-center": "nudity",
+  "danae-klimt": "nudity",
+  "venus-and-mars-botticelli": "nudity",
+  "dance-matisse": "nudity",
+  "prometheus-bound-rubens": "nudity",
+  "circe-cup-waterhouse": "nudity",
+  "allegory-of-wealth-vouet": "nudity",
+  "sibyl-michelangelo-cumaean": "nudity",
+  "liberty-leading-people-delacroix": "violence or death",
+  "perseus-cellini-bronze": "violence or death",
+  "amazon-battle-rubens": "violence or death",
+  "lion-attacking-horse-stubbs": "violence or death",
+  "sea-gave-up-dead-leighton": "violence or death",
+  "ophelia-millais": "violence or death",
+  "charge-of-mamelukes-goya": "violence or death",
+  "archangel-michael-reni": "violence or death",
+  "st-michael-raphael": "violence or death",
+  "the-apparition-moreau": "violence or death",
+  "raft-of-medusa-gericault": "violence or death",
+  "third-of-may-goya": "violence or death",
+  "job-poster-mucha": "an advert",
+  "monaco-monte-carlo-mucha": "an advert",
+  "bacchus-caravaggio": "wine in the hand",
+  "holy-family-michelangelo-doni": "a holy figure, beside a spell",
+  "christ-in-wilderness-kramskoi": "a holy figure, beside a spell",
+  "sistine-madonna-raphael": "a holy figure, beside a spell",
+  "christ-storm-galilee-rembrandt": "a holy figure, beside a spell",
+  "annunciation-fra-angelico-san-marco": "a holy figure, beside a spell",
+  "annunciation-burne-jones": "a holy figure, beside a spell",
+  "magi-gentile": "a holy figure, beside a spell",
+  "tribute-money-masaccio": "a holy figure, beside a spell",
+  "disputation-holy-sacrament": "a holy figure, beside a spell",
+  "buddha-redon": "a holy figure, beside a spell"
+ }
+}

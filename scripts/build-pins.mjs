@@ -42,6 +42,18 @@
 //   c. the Wizard's own public line for the day ("Lake without wind";
 //      only when the act has one)                pins/<date>-s-hook-c.png
 //
+// THE PAINTINGS (2026-12-01; Mattis: "Are you using images from our
+// fantastic library?"). The app shows a painting beside every piece of
+// advice, picked by the Wizard's kind of advice. The posts do the same:
+// the pin has the painting on top with the act under it, and each
+// slideshow's first picture is a painting with the line low on it. The
+// painting's title, painter and year are on the picture in small
+// letters. data/paintings.json is the list (and says which of the
+// app's paintings are left out of posts, and why); the copies are in
+// paintings/. An act with no `category` (one written by hand), or a
+// kind with no painting, is drawn in the plain dress as before. The
+// act, the why and the pieces from the old books stay words on black.
+//
 // A picture that already exists is left alone. Run by
 // .github/workflows/sky.yml.
 
@@ -94,6 +106,127 @@ export function actCopy(act, lang) {
   const c = act?.copy?.[lang];
   if (!c?.for || !c?.act || !c?.why) return undefined;
   return c;
+}
+
+// ---------------------------------------------------------------
+// The paintings.
+
+const PAINTINGS = join(ROOT, 'data', 'paintings.json');
+const PAINTING_FILES = join(ROOT, 'paintings');
+
+/**
+ * The painting for an act, or undefined: from the paintings of the
+ * Wizard's kind of advice, by the day. `slot` 0 is the pin and first
+ * picture a; 1 and 2 are first pictures b and c, so the three
+ * slideshows of one day open on three different paintings.
+ * post-pins.mjs asks this too, to name the painting under the post.
+ */
+export function paintingFor(act, slot = 0) {
+  if (!act?.category || !act.date || !existsSync(PAINTINGS)) return undefined;
+  const pool = (JSON.parse(readFileSync(PAINTINGS, 'utf8')).paintings ?? []).filter(
+    (p) => p.category === act.category && existsSync(join(PAINTING_FILES, `${p.id}.jpg`))
+  );
+  if (!pool.length) return undefined;
+  const day = Math.floor(Date.parse(`${act.date}T12:00:00Z`) / 86_400_000);
+  const p = pool[(day * 3 + slot) % pool.length];
+  return { ...p, file: join(PAINTING_FILES, `${p.id}.jpg`), credit: `${p.title} · ${p.artist}, ${p.circa}` };
+}
+
+// Where a crop looks: the painting's own `at` when the list gives one;
+// else high on a tall painting (faces sit high) and a little above the
+// middle of a wide one.
+const lookAt = (p) => p.at ?? (p.w / p.h < 1.15 ? 'center 15%' : 'center 40%');
+
+const FACES = () => {
+  const font = (file) => pathToFileURL(join(FONTS, file)).href;
+  return `
+  @font-face { font-family: 'EB Garamond'; font-weight: 400; font-style: normal; src: url('${font('EBGaramond_400Regular.ttf')}'); }
+  @font-face { font-family: 'EB Garamond'; font-weight: 400; font-style: italic; src: url('${font('EBGaramond_400Regular_Italic.ttf')}'); }
+  @font-face { font-family: 'Newsreader'; font-weight: 500; font-style: normal; src: url('${font('Newsreader_500Medium.ttf')}'); }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { color: #EDE9E3; font-family: 'EB Garamond', Georgia, serif; -webkit-font-smoothing: antialiased; background: #0B0A09; overflow: hidden; }
+  .caps { font-family: Newsreader, Georgia, serif; font-weight: 500; text-transform: uppercase; }`;
+};
+const MARK = (size) =>
+  `<svg viewBox="0 0 48 48" width="${size}" height="${size}" fill="none" stroke="#D8B778" stroke-width="1" aria-hidden="true"><mask id="m"><rect x="-2" y="-2" width="52" height="52" fill="white"></rect><rect x="19.9" y="19.9" width="8.2" height="8.2" transform="rotate(45 24 24)" fill="black" stroke="none"></rect></mask><g mask="url(#m)"><line x1="24" y1="0" x2="24" y2="48"></line><line x1="0" y1="24" x2="48" y2="24"></line><line x1="12.1" y1="12.1" x2="35.9" y2="35.9"></line><line x1="12.1" y1="35.9" x2="35.9" y2="12.1"></line></g><rect x="20.8" y="20.8" width="6.4" height="6.4" transform="rotate(45 24 24)"></rect></svg>`;
+
+// The pin with a painting: the painting on top, fading into the page,
+// the act and its Why under it.
+function paintingPinHtml({ lang, c, painting }) {
+  const tight = whyScale(c.why);
+  return `<!doctype html>
+<html lang="${PIN_LANGS[lang].htmlLang}">
+<head>
+<meta charset="utf-8">
+<style>${FACES()}
+  html, body { width: 1000px; height: 1500px; }
+  .art { height: 560px; background: url('${pathToFileURL(painting.file).href}') ${lookAt(painting)} / cover no-repeat; position: relative; }
+  .art::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,10,9,0) 72%, rgba(11,10,9,1) 100%); }
+  .body { height: 940px; display: grid; grid-template-rows: auto 1fr auto; justify-items: center; text-align: center; padding: 16px 84px 44px; }
+  .kicker { font-size: 23px; letter-spacing: 0.32em; text-indent: 0.32em; color: #D8B778; }
+  .middle { align-self: center; display: grid; justify-items: center; }
+  h1 { font-weight: 400; font-size: ${Math.round(actSize(c.act) * 0.9 * (tight < 1 ? 0.94 : 1))}px; line-height: 1.16; letter-spacing: 0.005em; text-wrap: balance; }
+  .why { margin-top: 36px; padding-top: 30px; border-top: 1px solid #211E1B; width: 100%;
+         font-size: ${Math.round(33 * tight)}px; line-height: 1.42; color: #A5A099; text-wrap: pretty; }
+  .foot { display: grid; justify-items: center; gap: 12px; width: 100%; }
+  .wordmark { font-size: 34px; letter-spacing: 0.32em; text-indent: 0.32em; font-variant-caps: all-small-caps; color: #A5A099; }
+  .where { font-size: 16px; letter-spacing: 0.28em; text-indent: 0.28em; color: #57534E; }
+  .credit { font-size: 12px; letter-spacing: 0.16em; text-indent: 0.16em; line-height: 1.5; color: #57534E; text-wrap: balance; }
+</style>
+</head>
+<body>
+  <div class="art"></div>
+  <div class="body">
+    <div class="kicker caps">${esc(c.for)}</div>
+    <div class="middle">
+      <h1>${esc(c.act)}</h1>
+      <div class="why">${esc(c.why)}</div>
+    </div>
+    <div class="foot">
+      <div class="wordmark">Arcana</div>
+      <div class="where caps">${esc(PIN_LANGS[lang].foot)}</div>
+      <div class="credit caps">${esc(painting.credit)}</div>
+    </div>
+  </div>
+</body>
+</html>
+`;
+}
+
+// A slideshow's first picture with a painting: the painting fills the
+// top four fifths and fades to the page under it, with the line set
+// low, over the fade. (Filling the whole picture put the lower half of
+// every painting under the words, and many keep their people there.)
+// A shade under the name at the top, so it reads on a bright sky.
+function paintingHookHtml({ big, small, painting }) {
+  return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>${FACES()}
+  html, body { width: ${SLIDE.w}px; height: ${SLIDE.h}px; }
+  .art { position: absolute; left: 0; right: 0; top: 0; height: 1060px; background: url('${pathToFileURL(painting.file).href}') ${lookAt(painting)} / cover no-repeat; }
+  .shade { position: absolute; left: 0; right: 0; top: 0; height: 1062px; background: linear-gradient(180deg, rgba(11,10,9,0.62) 0px, rgba(11,10,9,0.08) 210px, rgba(11,10,9,0) 420px, rgba(11,10,9,0) 640px, rgba(11,10,9,0.62) 860px, rgba(11,10,9,1) 1060px); }
+  .brand { position: absolute; top: 56px; left: 0; right: 0; display: grid; justify-items: center; gap: 14px; }
+  .brand .caps { font-size: 20px; letter-spacing: 0.32em; text-indent: 0.32em; text-shadow: 0 1px 12px rgba(0,0,0,0.7); }
+  .low { position: absolute; left: 96px; right: 96px; bottom: 44px; display: grid; justify-items: center; text-align: center; }
+  h1 { font-weight: 400; font-size: ${sizeFor(big, [[60, 78], [40, 88], [0, 100]])}px; line-height: 1.1; text-wrap: balance; text-shadow: 0 2px 24px rgba(0,0,0,0.6); }
+  .small { margin-top: 30px; font-size: 36px; color: #D9D4CC; text-shadow: 0 1px 12px rgba(0,0,0,0.6); }
+  .credit { margin-top: 56px; font-size: 15px; letter-spacing: 0.2em; text-indent: 0.2em; line-height: 1.5; color: #A5A099; text-wrap: balance; }
+</style>
+</head>
+<body>
+  <div class="art"></div>
+  <div class="shade"></div>
+  <div class="brand">${MARK(54)}<div class="caps">Arcana</div></div>
+  <div class="low">
+    <h1>${esc(big)}</h1>
+    ${small ? `<div class="small">${esc(small)}</div>` : ''}
+    <div class="credit caps">${esc(painting.credit)}</div>
+  </div>
+</body>
+</html>
+`;
 }
 
 // The act is one to three short sentences, with its Why under it,
@@ -306,6 +439,14 @@ export function drawSlides({ act, dir = PINS, appDir = SLIDES, chrome = findChro
   const pages = [];
   const hooks = hooksFor(act);
   for (const [kind, hook] of Object.entries(hooks)) {
+    const painting = paintingFor(act, Math.max(0, 'abc'.indexOf(kind)));
+    if (painting) {
+      pages.push({
+        out: join(dir, `${act.date}-s-hook-${kind}.png`),
+        page: paintingHookHtml({ big: hook.big, small: hook.small, painting }),
+      });
+      continue;
+    }
     pages.push({
       out: join(dir, `${act.date}-s-hook-${kind}.png`),
       page: slideHtml({
@@ -489,12 +630,12 @@ function findChrome() {
 }
 
 /** Draw one language's picture to `out`. Used by the job and by local previews. */
-export function drawPin({ lang, c, out, shape = 'pin', chrome = findChrome() }) {
+export function drawPin({ lang, c, out, shape = 'pin', painting, chrome = findChrome() }) {
   if (!chrome) throw new Error('no Chrome found to draw with (set CHROME_BIN)');
   const work = mkdtempSync(join(tmpdir(), 'arcana-pins-'));
   try {
     const page = join(work, `${lang}.html`);
-    writeFileSync(page, html({ lang, c, shape }));
+    writeFileSync(page, painting && shape === 'pin' ? paintingPinHtml({ lang, c, painting }) : html({ lang, c, shape }));
     execFileSync(
       chrome,
       [
@@ -533,7 +674,7 @@ function main() {
     if (!c) continue;
     const out = join(PINS, `${act.date}-${lang}.png`);
     if (existsSync(out)) continue;
-    drawPin({ lang, c, out });
+    drawPin({ lang, c, out, painting: paintingFor(act) });
     drawn += 1;
   }
   drawn += drawSlides({ act });
