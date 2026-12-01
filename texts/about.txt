@@ -51,3 +51,27 @@ the slip's wording stands beside the page's in square brackets.
 Nothing with a square bracket in it is ever quoted.
 
 If you find a wrong letter, write to arcana.realmagic@proton.me.
+
+THREE MORE BOOKS, FROM PROJECT GUTENBERG (added 2026-12-01)
+
+These three were not proofread again by Arcana. Their texts come from
+Project Gutenberg, where volunteers proofread each book against its
+pages. What is here is the chosen chapters only, with the wrapped
+lines joined into paragraphs, the marks for italics removed and the
+footnotes and their numbers left out. Nothing else was changed.
+
+texts/frazer-golden-bough/
+  James George Frazer, "The Golden Bough: a study of magic and
+  religion", the abridged edition; its preface is dated June 1922.
+  Project Gutenberg ebook 3623. Here: chapter III, sections 1 and 4,
+  and chapter IV.
+
+texts/yeats-magic/
+  W. B. Yeats, the essay "Magic", dated 1901, from "Ideas of Good and
+  Evil", second edition, London, 1903. Project Gutenberg ebook 32884.
+
+texts/iamblichus-mysteries/
+  Iamblichus, "On the Mysteries of the Egyptians, Chaldeans, and
+  Assyrians", translated from the Greek by Thomas Taylor; the second
+  edition, London, 1895. Project Gutenberg ebook 72815. Here: section
+  I, chapters XI, XII, XV and XXI, and section VII.
