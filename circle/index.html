@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>You are invited | Arcana</title>
+<meta name="description" content="A friend invites you into their circle in Arcana.">
+<!-- Opened only from a link a person sends. Not a page to find by search. -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0B0A09">
+<meta property="og:title" content="You are invited into a circle">
+<meta property="og:description" content="A friend invites you into their circle in Arcana.">
+<meta property="og:site_name" content="Arcana">
+<meta property="og:image" content="https://arcana.lightly.io/icon-1024.png">
+<link rel="icon" href="/icon-1024.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,500;1,6..72,300&display=swap" rel="stylesheet">
+<!--
+  THE CIRCLE INVITATION PAGE (arcana [F233], 2026-12-01). A person
+  using Arcana sends this link to add a friend to their circle. Until
+  now the invitation was the app's own link (arcana://circle?...), which
+  did nothing on a phone without the app and which many message apps do
+  not make tappable. His word on that finding: "Yes, fix it".
+
+  A phone WITH a recent Arcana never sees this page: iOS hands the link
+  straight to the app (/.well-known/apple-app-site-association). This
+  page is for everyone else: a phone without the app, an older build,
+  or a link opened inside another app's own browser.
+
+  WHAT THE LINK CARRIES, all of it after the #, which a browser never
+  sends to a server: i the inviter's random ID, t a random token for
+  this one invitation, k the inviter's public key, l the language. This
+  host never receives any of it.
+
+  WHAT THIS PAGE SENDS: nothing. It only builds the app's own link from
+  those parts, each checked against its exact shape first, so a
+  hand-made link can put nothing on this page.
+-->
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #0B0A09; min-height: 100%; }
+  body { color: #EDE9E3; font-family: 'EB Garamond', Garamond, Georgia, serif;
+         -webkit-font-smoothing: antialiased; }
+  a { color: #EDE9E3; text-decoration: none; }
+  a:hover { color: #D8B778; }
+
+  .page { min-height: 100svh; display: grid; justify-items: center; align-content: start;
+          padding: 26px 28px calc(40px + env(safe-area-inset-bottom)); text-align: center; }
+  .wordmark { font-size: 19px; letter-spacing: 0.32em; text-indent: 0.32em;
+              font-variant-caps: all-small-caps; font-feature-settings: 'c2sc' 1, 'smcp' 1; }
+  .wordmark a { color: #A5A099; }
+  .wordmark a:hover { color: #D8B778; }
+  .mark { margin-bottom: 18px; overflow: visible; }
+
+  .kicker { margin-top: 44px; font-family: Newsreader, Georgia, serif; font-size: 11px; font-weight: 500;
+            letter-spacing: 0.32em; text-indent: 0.32em; text-transform: uppercase; color: #D8B778; }
+  h1 { margin: 10px 0 0; font-weight: 400; font-size: clamp(26px, 7vw, 36px); line-height: 1.1;
+       text-wrap: balance; max-width: 330px; }
+  .how { margin: 18px 0 0; max-width: 330px; font-size: 20px; line-height: 1.5; text-wrap: pretty; }
+
+  .doors { margin-top: 30px; display: grid; justify-items: center; gap: 14px; }
+  a.door { display: inline-block; min-width: 250px; border: 1px solid #D8B778; color: #D8B778;
+           border-radius: 2px; padding: 17px 30px 16px; font-family: Newsreader, Georgia, serif;
+           font-size: 12px; font-weight: 500; letter-spacing: 0.32em; text-indent: 0.32em;
+           text-transform: uppercase; }
+  a.door:active { background: #D8B778; color: #0B0A09; }
+  a.door.quiet { border-color: #3C3833; color: #A5A099; }
+  a.door.quiet:hover { border-color: #D8B778; color: #D8B778; }
+  .note { margin: 22px 0 0; max-width: 330px; font-size: 17px; line-height: 1.5; font-style: italic;
+          color: #A5A099; }
+
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <svg class="mark" viewBox="0 0 48 48" width="30" height="30" fill="none" stroke="#D8B778" stroke-width="1" aria-hidden="true">
+    <mask id="arcana-mark"><rect x="-2" y="-2" width="52" height="52" fill="white"></rect><rect x="19.9" y="19.9" width="8.2" height="8.2" transform="rotate(45 24 24)" fill="black" stroke="none"></rect></mask>
+    <g mask="url(#arcana-mark)"><line x1="24" y1="0" x2="24" y2="48"></line><line x1="0" y1="24" x2="48" y2="24"></line><line x1="12.1" y1="12.1" x2="35.9" y2="35.9"></line><line x1="12.1" y1="35.9" x2="35.9" y2="12.1"></line></g>
+    <rect x="20.8" y="20.8" width="6.4" height="6.4" transform="rotate(45 24 24)"></rect>
+  </svg>
+  <div class="wordmark"><a href="https://arcana.lightly.io/">Arcana</a></div>
+
+  <!-- The invitation: shown when the link is whole. -->
+  <div id="invite" hidden>
+    <div class="kicker" data-t="kicker"></div>
+    <h1 data-t="lead"></h1>
+    <div class="doors">
+      <a class="door" id="open" href="#" data-t="open"></a>
+      <a class="door quiet" href="https://apps.apple.com/app/id6791719419" rel="noopener noreferrer" data-t="get"></a>
+    </div>
+    <p class="note" data-t="note"></p>
+  </div>
+
+  <!-- A link with a part missing. -->
+  <div id="broken" hidden>
+    <p class="how" data-t="broken"></p>
+    <div class="doors">
+      <a class="door quiet" href="https://apps.apple.com/app/id6791719419" rel="noopener noreferrer" data-t="get"></a>
+    </div>
+  </div>
+
+</div>
+<script>
+(function () {
+  var WORDS = {
+    en: {
+      title: 'You are invited | Arcana',
+      kicker: 'A friend invites you',
+      lead: 'You are invited into a circle.',
+      open: 'Open in Arcana',
+      get: 'Get Arcana',
+      note: 'No Arcana yet? Get it, set it up, then open this link again.',
+      broken: 'This link is incomplete. Ask your friend to send it again.'
+    },
+    sv: {
+      title: 'Du är inbjuden | Arcana',
+      kicker: 'En vän bjuder in dig',
+      lead: 'Du är inbjuden till en cirkel.',
+      open: 'Öppna i Arcana',
+      get: 'Hämta Arcana',
+      note: 'Har du inte Arcana? Hämta appen, kom igång, och öppna sedan länken igen.',
+      broken: 'Länken är inte hel. Be din vän skicka den igen.'
+    },
+    es: {
+      title: 'Tienes una invitación | Arcana',
+      kicker: 'Alguien te invita',
+      lead: 'Te invitan a un círculo.',
+      open: 'Abrir en Arcana',
+      get: 'Descargar Arcana',
+      note: '¿Aún no tienes Arcana? Descárgala, configúrala y vuelve a abrir este enlace.',
+      broken: 'El enlace está incompleto. Pide que te lo envíen otra vez.'
+    },
+    pt: {
+      title: 'Você recebeu um convite | Arcana',
+      kicker: 'Alguém te convida',
+      lead: 'Você foi convidado para um círculo.',
+      open: 'Abrir no Arcana',
+      get: 'Baixar o Arcana',
+      note: 'Ainda não tem o Arcana? Baixe, configure e abra este link de novo.',
+      broken: 'O link está incompleto. Peça para enviarem de novo.'
+    }
+  };
+
+  function show(id, on) { document.getElementById(id).hidden = !on; }
+
+  function render() {
+    var p = new URLSearchParams(location.hash.replace(/^#/, ''));
+    var lang = (p.get('l') || navigator.language || 'en').slice(0, 2).toLowerCase();
+    var words = WORDS[lang] || WORDS.en;
+    document.documentElement.lang = WORDS[lang] ? lang : 'en';
+    document.title = words.title;
+    document.querySelectorAll('[data-t]').forEach(function (el) {
+      el.textContent = words[el.getAttribute('data-t')];
+    });
+
+    // The same three shapes the app checks (lib/circleRules.ts).
+    var id = /^[a-f0-9]{32}$/.test(p.get('i') || '') ? p.get('i') : null;
+    var token = /^[a-f0-9]{16}$/.test(p.get('t') || '') ? p.get('t') : null;
+    var key = /^[A-Za-z0-9_-]{43}$/.test(p.get('k') || '') ? p.get('k') : null;
+    var whole = !!(id && token);
+
+    show('invite', whole);
+    show('broken', !whole);
+    if (!whole) return;
+
+    // The app's own link, built only from the checked parts.
+    document.getElementById('open').href =
+      'arcana://circle?i=' + id + '&t=' + token + (key ? '&k=' + key : '');
+  }
+
+  render();
+  window.addEventListener('hashchange', render);
+})();
+</script>
+</body>
+</html>
