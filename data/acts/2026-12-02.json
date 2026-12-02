@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-02",
+  "quality": "Clarity",
+  "source": "wizard",
+  "category": "Clarify",
+  "copy": {
+    "en": {
+      "for": "For clarity",
+      "act": "Speak one single word aloud that names what you most need to see plainly, then say nothing for a slow count of seven. Let the word be the only sound you make in that span.",
+      "why": "A word spoken alone has no company to blur it. Naming one thing and then holding silence strips away the clutter of qualifying speech, and what remains in the air is a single clean outline — which is what clarity is, a thing distinguished from everything beside it. Silence afterwards is the frame that keeps the edge sharp.",
+      "sky": "Today the sky favours speech, precision and the sorting of small particulars, while the thinning moon asks for subtraction rather than addition. So the working takes one word and removes the rest, rather than reaching for more.",
+      "share": "Dew on bare stone"
+    },
+    "es": {
+      "for": "Para la claridad",
+      "act": "Di en voz alta, despacio, el nombre exacto de la cosa que hoy tienes más confusa: una sola palabra, sin adjetivos. Repítela tres veces, cada vez más bajo, y calla.",
+      "why": "Nombrar es el acto más delgado y más filoso que existe: una palabra separa una cosa de todo lo que no es esa cosa. La confusión vive de la masa indistinta; el nombre dicho en voz alta corta un borde y lo deja audible en el aire de la habitación. Al bajar el tono tres veces, pasas del ruido al contorno, que es justamente lo que hace la claridad.",
+      "sky": "Hoy el cielo favorece la palabra medida y el detalle limpio, y la luna que ya se vacía pide decir poco: una sola palabra basta, y el silencio posterior la sostiene mejor que una explicación.",
+      "share": "Vidrio lavado por lluvia"
+    },
+    "sv": {
+      "for": "För klarhet",
+      "act": "Säg ordet \"klart\" högt en gång, mycket långsamt, och håll ut slutljudet tills luften i rummet tar slut ur lungorna. Lyssna sedan på tystnaden som följer, tills den känns hel.",
+      "why": "Ett talat ord är luft som fått kant. När du drar ut slutet av \"klart\" blir ordet mätbart: du hör exakt var det börjar, var det tunnas ut och var det slutar, och den gränsen är själva klarheten i hörbar form. Tystnaden efteråt är inte tomhet utan den renskurna ytan ordet lämnar kvar.",
+      "sky": "Dagen står under kvicksilvrets snabba, skiljande tecken, och månen i ett noggrant, sovrande läge i avtagande skärva drar bort överflöd snarare än lägger till. Därför ett enda ord, långsamt, utan tillägg.",
+      "share": "Kall luft, skarp horisont"
+    },
+    "pt": {
+      "for": "Para a clareza",
+      "act": "Diga em voz alta, devagar, uma única palavra que nomeie o que você quer enxergar hoje. Repita-a três vezes, cada vez mais baixo, até a última ser quase só sopro, e então cale-se por um instante.",
+      "why": "A voz é ar com forma: ao nomear algo em som, você o separa do murmúrio indistinto em que tudo se confunde. Uma palavra dita recorta o silêncio como uma lâmina de luz recorta a poeira, e esse recorte é o próprio gesto da clareza. Diminuir o volume a cada repetição afina a palavra até o essencial, tirando-lhe o excesso.",
+      "sky": "O céu de hoje favorece a fala precisa e o discernimento minucioso, e a lua minguante trabalha a favor de tirar, não de acrescentar — por isso três vezes, cada uma mais enxuta que a anterior.",
+      "share": "Orvalho na teia fina"
+    }
+  }
+}

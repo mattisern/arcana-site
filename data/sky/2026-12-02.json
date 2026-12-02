@@ -1,0 +1,177 @@
+{
+  "version": 2,
+  "date": "2026-12-02",
+  "snapshotAt": "2026-12-02T12:00:00.000Z",
+  "generatedAt": "2026-12-01T00:06:10.389Z",
+  "model": "anthropic/claude-opus-5",
+  "facts": {
+    "date": "2026-12-02",
+    "snapshotAt": "2026-12-02T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waning Crescent",
+      "angle": 285.3
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Sagittarius",
+        "degree": 10.3,
+        "longitude": 250.3,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Virgo",
+        "degree": 25.6,
+        "longitude": 175.6,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Scorpio",
+        "degree": 24.2,
+        "longitude": 234.2,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Libra",
+        "degree": 28.9,
+        "longitude": 208.9,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 2.5,
+        "longitude": 152.5,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 26.8,
+        "longitude": 146.8,
+        "retrograde": false
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 8,
+        "longitude": 8,
+        "retrograde": true
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 3.4,
+        "longitude": 63.4,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.6,
+        "longitude": 1.6,
+        "retrograde": true
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 3.6,
+        "longitude": 303.6,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 0.2
+      },
+      {
+        "first": "Mars",
+        "second": "Uranus",
+        "kind": "square",
+        "orb": 0.9
+      },
+      {
+        "first": "Moon",
+        "second": "Mercury",
+        "kind": "sextile",
+        "orb": 1.4
+      },
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 1.8
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2
+      },
+      {
+        "first": "Venus",
+        "second": "Jupiter",
+        "kind": "sextile",
+        "orb": 2.1
+      },
+      {
+        "first": "Sun",
+        "second": "Saturn",
+        "kind": "trine",
+        "orb": 2.3
+      },
+      {
+        "first": "Mercury",
+        "second": "Jupiter",
+        "kind": "square",
+        "orb": 2.6
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Sort the small practical things",
+      "moon": "Waning crescent Moon in Virgo.",
+      "situation": "The Moon in Virgo works easily with Mercury in Scorpio; Venus and Jupiter are in friendly contact.",
+      "meaning": "A good day to tidy up the small practical matters you've been stepping over — the repair, the errand, the phone call you keep putting off. Go easy on big plans and grand ideas today; they'll want more than the day can hold. Keep it modest and you'll get a surprising amount done.",
+      "practice": "Why: The Moon in Virgo works easily with Mercury, which sharpens attention to detail — but Mercury is at odds with Jupiter, so anything oversized gets muddled."
+    },
+    "es": {
+      "headline": "Ocúpate de lo pequeño y práctico",
+      "moon": "Luna menguante en Virgo.",
+      "situation": "La Luna en Virgo se lleva bien con Mercurio en Escorpio; Venus y Júpiter están en buen contacto.",
+      "meaning": "Buen día para resolver esos asuntos pequeños y prácticos que vienes esquivando: el arreglo, el trámite, la llamada que sigues posponiendo. Ve con calma con los planes grandes y las ideas ambiciosas; piden más de lo que el día puede sostener. Si lo mantienes modesto, avanzarás bastante.",
+      "practice": "Por qué: La Luna en Virgo se lleva bien con Mercurio, y eso afina la atención al detalle; pero Mercurio está en desacuerdo con Júpiter, así que lo demasiado grande se enreda."
+    },
+    "sv": {
+      "headline": "Ta hand om det små praktiska",
+      "moon": "Avtagande månskära i Jungfrun.",
+      "situation": "Månen i Jungfrun samarbetar lätt med Merkurius i Skorpionen; Venus och Jupiter står i vänligt samspel.",
+      "meaning": "En bra dag att ta tag i de små praktiska sakerna du gått förbi ett tag — lagningen, ärendet, samtalet du skjuter upp. Gå varsamt fram med stora planer och vidlyftiga idéer i dag; de kräver mer än dagen rymmer. Håll det blygsamt, så blir förvånansvärt mycket gjort.",
+      "practice": "Varför: Månen i Jungfrun samarbetar lätt med Merkurius, vilket skärper blicken för detaljer — men Merkurius är i konflikt med Jupiter, så det alltför stora grumlas."
+    },
+    "pt": {
+      "headline": "Cuide das pequenas coisas práticas",
+      "moon": "Lua minguante crescente em Virgem.",
+      "situation": "A Lua em Virgem se entende bem com Mercúrio em Escorpião; Vênus e Júpiter estão em contato amigável.",
+      "meaning": "Bom dia para resolver aquelas pequenas questões práticas que você vem deixando de lado: o conserto, a tarefa, a ligação que fica adiando. Vá com calma com planos grandes e ideias ambiciosas hoje; eles pedem mais do que o dia comporta. Mantenha tudo modesto e você renderá bastante.",
+      "practice": "Por quê: A Lua em Virgem se entende bem com Mercúrio, o que aguça a atenção aos detalhes — mas Mercúrio está em desacordo com Júpiter, e o que é grande demais se embaralha."
+    }
+  }
+}
