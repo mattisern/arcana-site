@@ -1,5 +1,5 @@
 {
-  "about": "FROM THE OLD BOOKS: one a day beside the day's act (Mattis, 2026-11-30: posts can also show highlights from grimoires and knowledge about magic in general, naming the authors). THE RULE: nothing here is written from memory. Every quote and every attribution was read in a fetched text, either by the app's own library audit (LIBRARY.md in the app's repository, which quotes its sources) or for this file, and `read` says where. A line that could not be read in a source is not added: Dion Fortune and Ficino are named by him and are NOT here yet, for that reason, and neither is Crowley's definition of magick. Quotes keep the old spelling. `say` is Arcana's own plain words about the quote and claims nothing the source does not. IT OPENS BY TURNING TO THE READER (\"You…\", \"If you…\", \"Notice…\"); it may speak of the book after that, never before (Mattis, 2026-12-01, on a third picture that began \"That chapter sends its reader on…\": \"the start of the sentence needs to be pointed at the reader\"). Nothing here promises a result or speaks of health or money. PIECES MARKED by: relay were added by scripts/fetch-lore.mjs, one a day: the relay read a chapter on Wikisource, and its code checked the quote against that chapter letter for letter; `read` is the page where the quote stands. SINCE 2026-12-01 (docs/posts.md in the app's repository, rules 2 and 7): every piece that is posted carries `act`, Arcana's own small act that follows from the passage, shown as Arcana's and never as the book's; a piece without one is not posted. SINCE 2026-12-01 the relay also reads two texts by Aleister Crowley from Arcana's own checked copies under texts/ (texts/about.txt says how they were checked): Book Four, part II, and Liber E vel Exercitiorum. THE LIBRARY is the three books under `sources`, each with its translator and year, and the app's own audit of its correspondences (LIBRARY.md in the app's repository; Mattis, 2026-12-01: \"Yes, it counts\"). The 1651 English of Agrippa is credited to \"J.F.\", as its title page prints; who J.F. was is not agreed. A piece with `hold` is NOT posted: it names no book, or one of its lines says something that is in neither a book nor the audit, and `hold` says what. It comes back when that line is settled.",
+  "about": "FROM THE OLD BOOKS: one a day beside the day's act (Mattis, 2026-11-30: posts can also show highlights from grimoires and knowledge about magic in general, naming the authors). THE RULE: nothing here is written from memory. Every quote and every attribution was read in a fetched text, either by the app's own library audit (LIBRARY.md in the app's repository, which quotes its sources) or for this file, and `read` says where. A line that could not be read in a source is not added: Dion Fortune and Ficino are named by him and are NOT here yet, for that reason, and neither is Crowley's definition of magick. Quotes keep the old spelling. `say` is Arcana's own plain words about the quote and claims nothing the source does not. IT OPENS BY TURNING TO THE READER (\"You…\", \"If you…\", \"Notice…\"); it may speak of the book after that, never before (Mattis, 2026-12-01, on a third picture that began \"That chapter sends its reader on…\": \"the start of the sentence needs to be pointed at the reader\"). THE FIRST LINE (`hook`) SAYS ONE CONCRETE THING THE PIECE HOLDS, and never only names the subject (Mattis, 2026-12-02, on a first picture that read \"What belongs to Jupiter.\": \"wont catch people\"; docs/posts.md in the app's repository, rule 3). Nothing here promises a result or speaks of health or money. PIECES MARKED by: relay were added by scripts/fetch-lore.mjs, one a day: the relay read a chapter on Wikisource, and its code checked the quote against that chapter letter for letter; `read` is the page where the quote stands. SINCE 2026-12-01 (docs/posts.md in the app's repository, rules 2 and 7): every piece that is posted carries `act`, Arcana's own small act that follows from the passage, shown as Arcana's and never as the book's; a piece without one is not posted. SINCE 2026-12-01 the relay also reads two texts by Aleister Crowley from Arcana's own checked copies under texts/ (texts/about.txt says how they were checked): Book Four, part II, and Liber E vel Exercitiorum. THE LIBRARY is the three books under `sources`, each with its translator and year, and the app's own audit of its correspondences (LIBRARY.md in the app's repository; Mattis, 2026-12-01: \"Yes, it counts\"). The 1651 English of Agrippa is credited to \"J.F.\", as its title page prints; who J.F. was is not agreed. A piece with `hold` is NOT posted: it names no book, or one of its lines says something that is in neither a book nor the audit, and `hold` says what. It comes back when that line is settled.",
   "sources": {
     "agrippa": "Agrippa, Three Books of Occult Philosophy, 1533, translated by J.F., 1651",
     "orphic": "The Orphic Hymns, translated by Thomas Taylor, 1792",
@@ -8,7 +8,7 @@
   "items": [
     {
       "id": "agrippa-what-magic-is",
-      "hook": "What is magic? An answer from 1533.",
+      "hook": "In 1533, magic was defined as a kind of knowledge.",
       "text": "“Magick is a faculty of wonderfull vertue, full of most high mysteries, containing the most profound Contemplation of most secret things…”",
       "source": "agrippa",
       "where": "Book I, chapter 2",
@@ -19,7 +19,7 @@
     },
     {
       "id": "planet-numbers",
-      "hook": "Every planet has a number.",
+      "hook": "Saturn's number is three. The Moon's is nine.",
       "text": "Saturn 3. Jupiter 4. Mars 5. The Sun 6. Venus 7. Mercury 8. The Moon 9.",
       "source": "agrippa",
       "where": "Book II, chapter 22",
@@ -73,7 +73,7 @@
     },
     {
       "id": "seven-metals",
-      "hook": "Seven planets, seven metals.",
+      "hook": "Gold belongs to the Sun, and to Saturn too.",
       "text": "Lead for Saturn. Tin for Jupiter. Iron for Mars. Gold for the Sun. Copper for Venus. Quicksilver for Mercury. Silver for the Moon.",
       "source": "agrippa",
       "where": "Book I and the alchemists' scheme",
@@ -84,7 +84,7 @@
     },
     {
       "id": "mars-things",
-      "hook": "What belongs to Mars.",
+      "hook": "Iron, the nettle and the wolf belong to Mars.",
       "text": "“Iron, and red Brass.” The nettle. The blood-stone. The wolf.",
       "source": "agrippa",
       "where": "Book I, the things under Mars",
@@ -95,7 +95,7 @@
     },
     {
       "id": "sun-things",
-      "hook": "What belongs to the Sun.",
+      "hook": "The rooster is an animal of the Sun.",
       "text": "Gold. The bay-tree. The topaz. The lion and the cock. Frankincense.",
       "source": "agrippa",
       "where": "Book I, the things under the Sun",
@@ -106,7 +106,7 @@
     },
     {
       "id": "moon-things",
-      "hook": "What belongs to the Moon.",
+      "hook": "Pearls and silver belong to the Moon.",
       "text": "Silver. “Pearls.” “Crystall.” And “the stone Selenites”, the moon-stone.",
       "source": "agrippa",
       "where": "Book I, the things under the Moon",
@@ -117,7 +117,7 @@
     },
     {
       "id": "jupiter-things",
-      "hook": "What belongs to Jupiter.",
+      "hook": "The oak, the eagle and the sapphire share a planet.",
       "text": "Tin. The oak. The sapphire. The eagle and the hart.",
       "source": "agrippa",
       "where": "Book I, the things under Jupiter",
@@ -128,7 +128,7 @@
     },
     {
       "id": "saturn-things",
-      "hook": "What belongs to Saturn.",
+      "hook": "The crow is a bird of Saturn.",
       "text": "Lead. “The Onix.” The cypress-tree. The crow.",
       "source": "agrippa",
       "where": "Book I, the things under Saturn",
@@ -139,7 +139,7 @@
     },
     {
       "id": "mercury-things",
-      "hook": "What belongs to Mercury.",
+      "hook": "Mercury's metal will not hold still.",
       "text": "Quicksilver. The hazel. The agate, which the old book calls “Achates”.",
       "source": "agrippa",
       "where": "Book I, the things under Mercury",
@@ -172,7 +172,7 @@
     },
     {
       "id": "planet-gods",
-      "hook": "Each planet has a god.",
+      "hook": "Each planet is also a god, with old songs of its own.",
       "text": "Hermes for Mercury. Aphrodite for Venus. Apollo for the Sun. Diana for the Moon. Ares for Mars. Zeus for Jupiter. Kronos for Saturn.",
       "source": "agrippa",
       "where": "Book II, chapter 59",
@@ -183,7 +183,7 @@
     },
     {
       "id": "orphic-scents",
-      "hook": "A scent for each god.",
+      "hook": "Each old hymn to a god names a scent to burn.",
       "text": "Storax for Saturn and for Jupiter. Frankincense for Mars and for Mercury. “Frankinsence and Manna” for the Sun. “Aromatics” for the Moon.",
       "source": "orphic",
       "where": "the fumigation printed above each hymn",
@@ -230,7 +230,7 @@
     {
       "id": "agrippa-1-29-1",
       "date": "2026-12-01",
-      "hook": "Mercury's creatures are the clever, quick and changeable ones",
+      "hook": "Mercury's creatures are the clever, quick and changeable ones.",
       "text": "“Animals also, that are of quick sence, ingenious, strong, inconstant, swift, and such as become easily acquainted with men, as Dogs, Apes, Foxes, Weesels, the Hart, and Mule”",
       "credit": "Agrippa, Three Books of Occult Philosophy, 1533, translated by J.F., 1651 · Book I, chapter 29",
       "say": "You can spot a Mercury creature by its behaviour, not its looks. The book groups animals that are sharp-sensed, clever, restless, fast, and quick to make friends with people, and reads them all as Mercury's.",
@@ -245,7 +245,7 @@
       "hook": "Only heat, cold, moisture and dryness change a thing entirely.",
       "text": "“some are Elementary, as to heat, to cool, to moisten, to dry; and they are called operations, or first qualities, and the second act: for these qualities only do wholly change the whole substance, which none of the other qualities can do”",
       "credit": "Agrippa, Three Books of Occult Philosophy, 1533, translated by J.F., 1651 · Book I, chapter 9",
-      "say": "You can sort every power in a thing by rank. The book puts four at the root s heating, cooling, moistening, drying s and says these alone remake a substance through and through; all other qualities work on the surface of it.",
+      "say": "You can sort every power in a thing by rank. The book puts four at the root: heating, cooling, moistening and drying. It says these alone remake a substance through and through; all other qualities work on the surface of it.",
       "act": "Take two cups of water, one cold from the tap, one warm. Hold a finger in each for a slow count of twenty, then name aloud which of the four qualities each belongs to.",
       "title": "First qualities in Agrippa: heat, cold, moisture and dryness, from Agrippa",
       "read": "https://en.wikisource.org/wiki/Three_Books_of_Occult_Philosophy/Book_1/Chapter_9",
