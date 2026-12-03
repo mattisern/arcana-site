@@ -11,8 +11,12 @@
 // numbers lag the places' own by hours, and it has none for Instagram
 // on the free plan ("no numbers"). A post that is "scheduled" has not
 // gone out yet.
+//
+// A post that shows the app (scripts/release-post.mjs) has a record of
+// its own, data/pins-posted/release-<id>.json. It is listed after the
+// days, when it was sent inside the days asked for.
 
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -43,7 +47,18 @@ for (let back = days - 1; back >= 0; back -= 1) {
     continue;
   }
   console.log(date);
-  for (const [name, entry] of Object.entries(JSON.parse(readFileSync(file, 'utf8')))) {
+  for (const [name, entry] of Object.entries(JSON.parse(readFileSync(file, 'utf8')))) await show(name, entry);
+}
+const since = Date.now() - days * 86_400_000;
+for (const file of existsSync(POSTED) ? readdirSync(POSTED).filter((f) => /^release-.+\.json$/.test(f)).sort() : []) {
+  const entries = Object.entries(JSON.parse(readFileSync(join(POSTED, file), 'utf8'))).filter(([, e]) => Date.parse(e.at) >= since);
+  if (!entries.length) continue;
+  console.log(`the post that shows the app (${file.slice(8, -5)})`);
+  for (const [name, entry] of entries) await show(name, entry);
+}
+
+async function show(name, entry) {
+  {
     const out = await gql(
       `query($id: PostId!) { post(input: { id: $id }) { status sentAt externalLink error { message } metrics { name value } } }`,
       { id: entry.id }
@@ -51,7 +66,7 @@ for (let back = days - 1; back >= 0; back -= 1) {
     const post = out?.data?.post;
     if (!post) {
       console.log(`  ${name}: ${out?.errors?.[0]?.message ?? 'no answer'}`);
-      continue;
+      return;
     }
     const numbers = (post.metrics ?? []).filter((m) => m.value).map((m) => `${m.name} ${m.value}`);
     for (const m of post.metrics ?? []) {
