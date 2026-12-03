@@ -107,7 +107,7 @@ export const SHAPES = {
 // Instagram is one account, so one language.
 export const INSTAGRAM_LANG = 'en';
 
-const esc = (s) =>
+export const esc = (s) =>
   String(s ?? '')
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
@@ -158,7 +158,7 @@ export function paintingFor(act, slot = 0) {
 // middle of a wide one.
 const lookAt = (p) => p.at ?? (p.w / p.h < 1.15 ? 'center 15%' : 'center 40%');
 
-const FACES = () => {
+export const FACES = () => {
   const font = (file) => pathToFileURL(join(FONTS, file)).href;
   return `
   @font-face { font-family: 'EB Garamond'; font-weight: 400; font-style: normal; src: url('${font('EBGaramond_400Regular.ttf')}'); }
@@ -168,7 +168,7 @@ const FACES = () => {
   body { color: #EDE9E3; font-family: 'EB Garamond', Georgia, serif; -webkit-font-smoothing: antialiased; background: #0B0A09; overflow: hidden; }
   .caps { font-family: Newsreader, Georgia, serif; font-weight: 500; text-transform: uppercase; }`;
 };
-const MARK = (size) =>
+export const MARK = (size) =>
   `<svg viewBox="0 0 48 48" width="${size}" height="${size}" fill="none" stroke="#D8B778" stroke-width="1" aria-hidden="true"><mask id="m"><rect x="-2" y="-2" width="52" height="52" fill="white"></rect><rect x="19.9" y="19.9" width="8.2" height="8.2" transform="rotate(45 24 24)" fill="black" stroke="none"></rect></mask><g mask="url(#m)"><line x1="24" y1="0" x2="24" y2="48"></line><line x1="0" y1="24" x2="48" y2="24"></line><line x1="12.1" y1="12.1" x2="35.9" y2="35.9"></line><line x1="12.1" y1="35.9" x2="35.9" y2="12.1"></line></g><rect x="20.8" y="20.8" width="6.4" height="6.4" transform="rotate(45 24 24)"></rect></svg>`;
 
 // The pin with a painting: the painting on top, fading into the page,
@@ -363,7 +363,7 @@ export function hooksFor(act) {
   return hooks;
 }
 
-function sizeFor(text, steps) {
+export function sizeFor(text, steps) {
   const n = [...text].length;
   for (const [over, size] of steps) if (n > over) return size;
   return steps[steps.length - 1][1];
@@ -420,7 +420,7 @@ function slideHtml({ kicker, big, bigSize, small, smallSize = 34, extraKicker, e
 `;
 }
 
-function shoot({ page, out, w, h, chrome }) {
+export function shoot({ page, out, w, h, chrome }) {
   if (!chrome) throw new Error('no Chrome found to draw with (set CHROME_BIN)');
   const work = mkdtempSync(join(tmpdir(), 'arcana-pins-'));
   try {
@@ -647,7 +647,7 @@ export function drawLore({ item, dir = LORE_PICS, appDir = SLIDES, chrome = find
   return drawn;
 }
 
-function findChrome() {
+export function findChrome() {
   const candidates = [
     process.env.CHROME_BIN,
     '/usr/bin/google-chrome',

@@ -124,6 +124,15 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: node scripts/post-pins.mjs
+      # The post that shows the app, when a release has one waiting
+      # (scripts/release-post.mjs says when that is: its file in
+      # data/releases, the version live, no other such post inside a
+      # week). Most runs find nothing and end at once. Its record is
+      # data/pins-posted/release-<id>.json, committed by the next step.
+      - name: Send a waiting post that shows the app
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: node scripts/release-post.mjs send
       - name: Commit what was sent
         run: |
           if [ -d data/pins-posted ]; then git add data/pins-posted; fi

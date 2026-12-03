@@ -44,15 +44,15 @@ import {
 } from './build-pins.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const SITE = 'https://arcana.lightly.io';
+export const SITE = 'https://arcana.lightly.io';
 // One link for both stores; `s` names the place, so the stores can
 // count installs per place (see get/index.html).
-const appUrl = (source) => `${SITE}/get/?s=${source}`;
+export const appUrl = (source) => `${SITE}/get/?s=${source}`;
 const POSTED = join(ROOT, 'data', 'pins-posted');
 
 // Arcana's Pinterest account in Buffer, and its board per language.
 // Ids, not secrets: they do nothing without the key.
-const CHANNEL_ID = '6b0d338c8541f09ecbf30e98';
+export const CHANNEL_ID = '6b0d338c8541f09ecbf30e98';
 // `pinTail` is the same in fewer words, for Pinterest's 500. A pin's
 // words keep the act first; the painting's name, the why and the sky
 // give way when there is no room (they are on the picture or not
@@ -61,7 +61,7 @@ const CHANNEL_ID = '6b0d338c8541f09ecbf30e98';
 // most people who see a post have never heard of it (Mattis,
 // 2026-12-01; the rules for posts are in the app's repository,
 // docs/posts.md).
-const TARGETS = {
+export const TARGETS = {
   en: {
     board: '278660364383121623',
     tail: 'Arcana: Real Magic is an app for learning to practice the occult, based on the historical tradition. On the App Store and Google Play.',
@@ -118,7 +118,7 @@ const TEXT_MAX_LONG = 1800;
 // "tiktok" key is a single card sent before slideshows; a day that has
 // one skips "tiktok-a".) `at` is the UTC hour each goes out; one whose
 // hour has passed goes out at once.
-const TIKTOK = {
+export const TIKTOK = {
   channelId: '6b0d415f8541f09ecbf38e92',
   tags: '#witchtok #spellsforbeginners #magic #realmagic',
   at: { a: undefined, b: 17, c: 23 },
@@ -138,11 +138,11 @@ const TIKTOK = {
 // on the last picture; a link in an Instagram caption cannot be
 // pressed anyway. The tags stay: they are how a stranger finds a post
 // from an account nobody follows.
-const INSTAGRAM = {
+export const INSTAGRAM = {
   channelId: '6b0d65cd8541f09ecbf4fa92',
   tags: '#witchesofinstagram #spells #witchcraft #magic #realmagic',
 };
-const instagramWords = (line, tags) => `${/[.!?…”"]$/.test(line) ? line : `${line}.`}\n\n${tags}`;
+export const instagramWords = (line, tags) => `${/[.!?…”"]$/.test(line) ? line : `${line}.`}\n\n${tags}`;
 
 // The piece from the old books goes out at these UTC hours (one whose
 // hour has passed goes out at once), with tags of its own.
@@ -156,7 +156,7 @@ const LORE_TAGS = {
 // are never cut in the middle of a sentence. The `endings` (where the
 // app is, the tags) are always kept; the parts before them give way
 // first, from the last one back.
-function fit(parts, max, endings = []) {
+export function fit(parts, max, endings = []) {
   const end = endings.filter(Boolean).join(' ');
   const room = max - (end ? [...end].length + 1 : 0);
   let out = '';
@@ -171,7 +171,7 @@ function fit(parts, max, endings = []) {
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 /** Wait until the picture answers at its public address; Buffer fetches it from there. */
-async function isPublic(url, tries = 30) {
+export async function isPublic(url, tries = 30) {
   for (let i = 0; i < tries; i += 1) {
     try {
       const response = await fetch(url, { method: 'HEAD' });
@@ -184,7 +184,7 @@ async function isPublic(url, tries = 30) {
   return false;
 }
 
-async function createPost(key, { channelId, text, imageUrls, metadata, dueAt }) {
+export async function createPost(key, { channelId, text, imageUrls, metadata, dueAt }) {
   const query = `mutation($input: CreatePostInput!) {
     createPost(input: $input) {
       ... on PostActionSuccess { post { id status } }
@@ -388,7 +388,11 @@ async function main() {
   console.log(`${day}: ${Object.keys(record).length} of ${sends.length} sent${failed ? `, ${failed} left for the next run` : ''}`);
 }
 
-main().catch((error) => {
-  // A failure here must not stop the pages from publishing.
-  console.error(error.message);
-});
+// Only when run as the script itself: scripts/release-post.mjs imports
+// the pieces above, and must not send the day's posts by doing so.
+if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+  main().catch((error) => {
+    // A failure here must not stop the pages from publishing.
+    console.error(error.message);
+  });
+}

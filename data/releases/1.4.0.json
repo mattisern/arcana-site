@@ -1,0 +1,29 @@
+{
+  "about": "One post that shows the app (scripts/release-post.mjs; docs/posts.md rule 17 in the app's repository). Written 2026-12-03 for the release with the simpler home. No version number in any line. The screens are the app repository's store/screenshots at master c1d3dc67. Left out on purpose: 3-resonate.png, which shows 'Make my own magical practice'.",
+  "id": "1.4.0",
+  "version": "1.4.0",
+  "title": "An app for practicing real magic: one small ritual each morning",
+  "screens": [
+    {
+      "name": "home",
+      "store": "2-today.png",
+      "line": "An app that gives you one act of real magic each morning.",
+      "from": 0,
+      "to": 0.47
+    },
+    {
+      "name": "practice",
+      "store": "7-what-we-practice.png",
+      "line": "You will find no curses and no fortune-telling in it.",
+      "from": 0.335,
+      "to": 0.79
+    },
+    {
+      "name": "courses",
+      "store": "5-courses.png",
+      "line": "You learn the practice in courses, from the foundations up.",
+      "from": 0.07,
+      "to": 0.56
+    }
+  ]
+}
