@@ -1,0 +1,177 @@
+{
+  "version": 2,
+  "date": "2026-12-03",
+  "snapshotAt": "2026-12-03T12:00:00.000Z",
+  "generatedAt": "2026-12-02T00:06:13.686Z",
+  "model": "anthropic/claude-opus-5",
+  "facts": {
+    "date": "2026-12-03",
+    "snapshotAt": "2026-12-03T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waning Crescent",
+      "angle": 297.3
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Sagittarius",
+        "degree": 11.3,
+        "longitude": 251.3,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Libra",
+        "degree": 8.6,
+        "longitude": 188.6,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Scorpio",
+        "degree": 25.7,
+        "longitude": 235.7,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Libra",
+        "degree": 29.5,
+        "longitude": 209.5,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 2.8,
+        "longitude": 152.8,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 26.9,
+        "longitude": 146.9,
+        "retrograde": false
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 8,
+        "longitude": 8,
+        "retrograde": true
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 3.4,
+        "longitude": 63.4,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.6,
+        "longitude": 1.6,
+        "retrograde": true
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 3.6,
+        "longitude": 303.6,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 0.2
+      },
+      {
+        "first": "Moon",
+        "second": "Saturn",
+        "kind": "opposition",
+        "orb": 0.6
+      },
+      {
+        "first": "Mars",
+        "second": "Uranus",
+        "kind": "square",
+        "orb": 0.6
+      },
+      {
+        "first": "Mercury",
+        "second": "Jupiter",
+        "kind": "square",
+        "orb": 1.2
+      },
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 1.8
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2
+      },
+      {
+        "first": "Venus",
+        "second": "Jupiter",
+        "kind": "sextile",
+        "orb": 2.6
+      },
+      {
+        "first": "Sun",
+        "second": "Moon",
+        "kind": "sextile",
+        "orb": 2.7
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Keep to what you already carry",
+      "moon": "Waning crescent Moon in Libra.",
+      "situation": "The Moon in Libra stands opposite Saturn in Aries; Mercury in Scorpio is at odds with Jupiter in Leo.",
+      "meaning": "Keep today to what you've already taken on, and do that part well — that's where the day rewards you. Go easy on promising more than you can carry. If someone asks you for something big, tell them you'll give an answer tomorrow.",
+      "practice": "Why: The Moon in Libra stands directly across from Saturn in Aries, so agreement comes hard today, and Mercury is at odds with Jupiter, which makes plans sound bigger than they are."
+    },
+    "es": {
+      "headline": "Quédate con lo que ya llevas",
+      "moon": "Luna menguante en Libra.",
+      "situation": "La Luna en Libra está frente a Saturno en Aries; Mercurio en Escorpio está en desacuerdo con Júpiter en Leo.",
+      "meaning": "Quédate hoy con lo que ya asumiste y hazlo bien: ahí es donde el día te recompensa. Ve con calma a la hora de prometer más de lo que puedes cargar. Si alguien te pide algo grande, dile que mañana le das una respuesta.",
+      "practice": "Por qué: La Luna en Libra está justo enfrente de Saturno en Aries, así que hoy cuesta llegar a acuerdos, y Mercurio está en desacuerdo con Júpiter, lo que hace que los planes suenen más grandes de lo que son."
+    },
+    "sv": {
+      "headline": "Håll dig till det du redan bär",
+      "moon": "Avtagande skära i Vågen.",
+      "situation": "Månen i Vågen står mitt emot Saturnus i Väduren; Merkurius i Skorpionen är i konflikt med Jupiter i Lejonet.",
+      "meaning": "Håll dig i dag till det du redan tagit på dig, och gör just det ordentligt — det är där dagen lönar sig. Gå varsamt fram med att lova mer än du orkar bära. Om någon ber dig om något stort, säg att du svarar i morgon.",
+      "practice": "Varför: Månen i Vågen står rakt emot Saturnus i Väduren, så överenskommelser går trögt i dag, och Merkurius är i konflikt med Jupiter, vilket får planer att låta större än de är."
+    },
+    "pt": {
+      "headline": "Fique com o que já assumiu",
+      "moon": "Lua minguante em Libra.",
+      "situation": "A Lua em Libra está em frente a Saturno em Áries; Mercúrio em Escorpião está em desacordo com Júpiter em Leão.",
+      "meaning": "Fique hoje com aquilo que você já assumiu e faça bem essa parte — é aí que o dia recompensa. Vá com calma em prometer mais do que consegue carregar. Se alguém te pedir algo grande, diga que responde amanhã.",
+      "practice": "Por quê: A Lua em Libra está bem em frente a Saturno em Áries, então acordos custam a sair hoje, e Mercúrio está em desacordo com Júpiter, o que faz os planos soarem maiores do que são."
+    }
+  }
+}
