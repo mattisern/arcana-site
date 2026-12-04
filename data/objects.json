@@ -1,0 +1,128 @@
+{
+  "about": [
+    "The real objects a post may show, in the order they go out: one a week (scripts/object-post.mjs; docs/posts.md rule 18 in the app's repository).",
+    "Mattis, 2026-12-04: \"I think we can also sprinkle posts, once in a while, with a \"real\" magical artifact such as John Dees mirror for talking with angels, or pictures of REAL grimoires\".",
+    "ONLY A PICTURE A BUSINESS MAY USE: public domain, CC0 or CC BY, read on the picture's own page (`picture.page`), never assumed. A CC BY picture's credit names the source and the licence on the picture itself, and `under` says it was cropped.",
+    "EVERY FACT IN A LINE IS IN `read`: what was read, where and on which day. A fact that is not in `read` is not in a line. Where the tie to a person rests on a later note, the line says \"is said to\".",
+    "The object is shown as history: no line says the app does this or that the reader should. Nothing with nudity, and no page whose text asks for blood or a dead animal.",
+    "`line` is the first picture's line (a plain statement that says one concrete thing). `second` starts at the reader. `credit` is printed small on every picture of the object; `under` is the credit in the words under the post.",
+    "`photo` is the copy in objects/src/, `w` and `h` its size. `crop` is the part shown, as parts of the photo: left, top, right, bottom.",
+    "A new object is added by hand, at the end, after its picture has been looked at. When the list is used up nothing goes out."
+  ],
+  "objects": [
+    {
+      "id": "dee-mirror",
+      "name": "John Dee's mirror",
+      "title": "John Dee's black mirror: the Aztec obsidian mirror in the British Museum",
+      "line": "John Dee is said to have called spirits into this black mirror.",
+      "second": "You are looking at Aztec obsidian, made in Mexico and brought to Europe after the conquest. It is on show in the British Museum.",
+      "credit": "Obsidian mirror, Mexico · British Museum · Photo: Vassil",
+      "under": "Photo: Vassil, given to the public domain.",
+      "photo": "dee-mirror.jpg",
+      "w": 1920,
+      "h": 2168,
+      "crop": [0, 0.005, 1, 0.8],
+      "picture": {
+        "page": "https://commons.wikimedia.org/wiki/File:John_Dee%27s_mirror_British_Museum_26_07_2013.jpg",
+        "by": "Vassil",
+        "licence": "CC0",
+        "readOn": "2026-12-04"
+      },
+      "read": [
+        {
+          "where": "https://www.britishmuseum.org/collection/object/H_1966-1001-1",
+          "on": "2026-12-04",
+          "what": "Museum number 1966,1001.1, \"Dr Dee's Magical Mirror\". Obsidian, Aztec, made in Mexico, 14thC-16thC (?); the obsidian confirmed by analysis (2019) to be from Pachuca. A label on its case, thought to be in Horace Walpole's hand: \"The Black Stone into which Dr Dee used to call his Spirits\". Acquisition notes: \"Brought to Europe after the Conquest of Mexico. Acquired by Doctor Dee for use in his magical pursuits during late 16thC.\" The first owner after Dee: \"Direct aquisition from Dee uncertain\". On display, Room 1. The tie to Dee rests on the label, so the line says \"is said to\"."
+        }
+      ]
+    },
+    {
+      "id": "solomon-hours",
+      "name": "The Key of Solomon",
+      "title": "Key of Solomon grimoire page: the planets and angels of Saturday's hours",
+      "line": "This handwritten book of magic gives every hour of Saturday a planet and an angel.",
+      "second": "You are looking at the Key of Solomon, in a French copy from the late 1700s. The first hour of Saturday belongs to Saturn and the angel Cassiel.",
+      "credit": "Les Clavicules de R. Salomon · Wellcome Collection · CC BY 4.0",
+      "under": "Picture: Wellcome Collection, CC BY 4.0, cropped.",
+      "photo": "solomon-hours.jpg",
+      "w": 1920,
+      "h": 1230,
+      "crop": [0.2, 0.12, 0.492, 0.8],
+      "picture": {
+        "page": "https://commons.wikimedia.org/wiki/File:Vol._II._Les_Clavicules_de_R._Salomon_Wellcome_L0073127.jpg",
+        "by": "Wellcome Collection",
+        "licence": "CC BY 4.0",
+        "readOn": "2026-12-04"
+      },
+      "read": [
+        {
+          "where": "https://wellcomecollection.org/works/a724mhru",
+          "on": "2026-12-04",
+          "what": "The Wellcome Collection's catalogue (read through its public catalogue API): \"Vol. II. Les Clavicules de R. Salomon\"; \"La Clavicule ou la Clef de Salomon ... With other tracts on Magic\"; \"both volumes neatly written in black, red, and green, in late 18th Century hands\"; the calligrapher signs the title page of Vol. I \"J. S. Fyot, ecrivain. 1796\"."
+        },
+        {
+          "where": "the picture itself",
+          "on": "2026-12-04",
+          "what": "The left page, in French: \"Les Heures du Jour & de la Nuit du Samedi\", a table headed Heures, Planettes, Anges. Its first row gives hour 1 the sign of Saturn and the angel Cassiel. Two other pages of the same book were looked at and left out: their text asks for a dove's blood, a fox's brain and a magpie's blood."
+        }
+      ]
+    },
+    {
+      "id": "dee-seal",
+      "name": "John Dee's wax seal",
+      "title": "John Dee's wax seal, made on an angel's instructions (British Museum)",
+      "line": "John Dee wrote that an angel told him how to make a seal like this one.",
+      "second": "You are looking at the wax seal he used with his crystal and his mirror. It was made in the late 1500s and is on show in the British Museum.",
+      "credit": "Wax disc, late 1500s · British Museum · Photo: Vassil",
+      "under": "Photo: Vassil, given to the public domain.",
+      "photo": "dee-seal.jpg",
+      "w": 1920,
+      "h": 1445,
+      "crop": [0, 0, 1, 1],
+      "picture": {
+        "page": "https://commons.wikimedia.org/wiki/File:John_Dee%27s_Seal_of_God_British_Museum_26_07_2013.jpg",
+        "by": "Vassil",
+        "licence": "CC0",
+        "readOn": "2026-12-04"
+      },
+      "read": [
+        {
+          "where": "https://www.britishmuseum.org/collection/object/H_1838-1232-90-a",
+          "on": "2026-12-04",
+          "what": "Museum number 1838,1232.90.a: \"Disc; wax; engraved with magical figures and names; used by Doctor Dee when consulting \"shew stones\" or magic mirror.\" 16thC(late). Curator's comments: one of three wax discs which \"bear a striking similarity to the \"seals\" for which the angel Uriel was said to give instructions to John Dee on Saturday 10 March 1582 as recorded by Dee\". On display, Room 1. The museum says the discs are strikingly like the seals Dee wrote down, so the line says \"a seal like this one\"."
+        }
+      ]
+    },
+    {
+      "id": "splendor-sun",
+      "name": "Splendor Solis",
+      "title": "Splendor Solis, 1582: the rising sun from a painted book of alchemy",
+      "line": "This sun was painted in 1582 for a book about alchemy.",
+      "second": "You are looking at a page of Splendor Solis, which means the splendour of the sun. It was made in Germany and is kept in the British Library.",
+      "credit": "Splendor Solis, 1582 · British Library, Harley MS 3469",
+      "under": "Picture: the British Library, given to the public domain.",
+      "photo": "splendor-sun.jpg",
+      "w": 1390,
+      "h": 1994,
+      "crop": [0.172, 0.088, 0.872, 0.812],
+      "picture": {
+        "page": "https://commons.wikimedia.org/wiki/File:Sun_with_human_face_rising_-_Splendor_Solis_(1582),_f.33v_-_BL_Harley_MS_3469.jpg",
+        "by": "British Library",
+        "licence": "CC0",
+        "readOn": "2026-12-04"
+      },
+      "read": [
+        {
+          "where": "https://commons.wikimedia.org/wiki/File:Sun_with_human_face_rising_-_Splendor_Solis_(1582),_f.33v_-_BL_Harley_MS_3469.jpg",
+          "on": "2026-12-04",
+          "what": "The British Library's own description, given with the file: Harley MS 3469, f.33v; \"Illustration of the Fifth Treatise: the Sun with a human face rises over a darkened city and country landscape\"; \"Originally published/produced in Germany, 1582\"."
+        },
+        {
+          "where": "https://en.wikipedia.org/wiki/Splendor_Solis",
+          "on": "2026-12-04",
+          "what": "\"Splendor Solis (English: \"The Splendour of the Sun\") is a version of the illuminated alchemical text attributed to Salomon Trismosin.\" The British Library's catalogue could not be read that day; this one fact (that the book is about alchemy) rests on Wikipedia."
+        }
+      ]
+    }
+  ]
+}

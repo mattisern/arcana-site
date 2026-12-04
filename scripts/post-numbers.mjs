@@ -15,6 +15,9 @@
 // A post that shows the app (scripts/release-post.mjs) has a record of
 // its own, data/pins-posted/release-<id>.json. It is listed after the
 // days, when it was sent inside the days asked for.
+//
+// A post that shows a real object (scripts/object-post.mjs) has one too,
+// data/pins-posted/object-<id>.json, listed the same way.
 
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -54,6 +57,13 @@ for (const file of existsSync(POSTED) ? readdirSync(POSTED).filter((f) => /^rele
   const entries = Object.entries(JSON.parse(readFileSync(join(POSTED, file), 'utf8'))).filter(([, e]) => Date.parse(e.at) >= since);
   if (!entries.length) continue;
   console.log(`the post that shows the app (${file.slice(8, -5)})`);
+  for (const [name, entry] of entries) await show(name, entry);
+}
+
+for (const file of existsSync(POSTED) ? readdirSync(POSTED).filter((f) => /^object-.+\.json$/.test(f)).sort() : []) {
+  const entries = Object.entries(JSON.parse(readFileSync(join(POSTED, file), 'utf8'))).filter(([, e]) => Date.parse(e.at) >= since);
+  if (!entries.length) continue;
+  console.log(`the post that shows a real object (${file.slice(7, -5)})`);
   for (const [name, entry] of entries) await show(name, entry);
 }
 
