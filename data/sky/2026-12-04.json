@@ -1,0 +1,159 @@
+{
+  "version": 2,
+  "date": "2026-12-04",
+  "snapshotAt": "2026-12-04T12:00:00.000Z",
+  "generatedAt": "2026-12-03T00:06:12.835Z",
+  "model": "anthropic/claude-opus-5",
+  "facts": {
+    "date": "2026-12-04",
+    "snapshotAt": "2026-12-04T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waning Crescent",
+      "angle": 309
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Sagittarius",
+        "degree": 12.3,
+        "longitude": 252.3,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Libra",
+        "degree": 21.3,
+        "longitude": 201.3,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Scorpio",
+        "degree": 27.2,
+        "longitude": 237.2,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Scorpio",
+        "degree": 0.1,
+        "longitude": 210.1,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 3.2,
+        "longitude": 153.2,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 26.9,
+        "longitude": 146.9,
+        "retrograde": false
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 8,
+        "longitude": 8,
+        "retrograde": true
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 3.3,
+        "longitude": 63.3,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.6,
+        "longitude": 1.6,
+        "retrograde": true
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 3.6,
+        "longitude": 303.6,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Mars",
+        "second": "Uranus",
+        "kind": "square",
+        "orb": 0.1
+      },
+      {
+        "first": "Mercury",
+        "second": "Jupiter",
+        "kind": "square",
+        "orb": 0.3
+      },
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 0.3
+      },
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 1.7
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Smooth things over, promise nothing big",
+      "moon": "Waning crescent Moon in Libra.",
+      "situation": "Mercury in Scorpio stands at odds with Jupiter in Leo; the old Moon is in Libra.",
+      "meaning": "Today is good for evening things out with the people around you — hearing someone out, meeting them halfway. Go easy on saying yes to something bigger than you can carry. If you're tempted to promise a lot to settle a disagreement, keep the promise small.",
+      "practice": "Why: Mercury in Scorpio is at odds with Jupiter in Leo, which makes everything sound larger than it is, while the waning Moon in Libra favours fair dealing."
+    },
+    "es": {
+      "headline": "Limar asperezas, no prometer demasiado",
+      "moon": "Luna menguante creciente en Libra.",
+      "situation": "Mercurio en Escorpio está enfrentado con Júpiter en Leo; la Luna vieja está en Libra.",
+      "meaning": "Hoy es bueno para limar asperezas con la gente cercana: escuchar a alguien, ceder la mitad del camino. Ve con calma antes de decir que sí a algo más grande de lo que puedes sostener. Si te tienta prometer mucho para zanjar una discusión, que la promesa sea pequeña.",
+      "practice": "Por qué: Mercurio en Escorpio está enfrentado con Júpiter en Leo, y eso hace que todo suene más grande de lo que es, mientras la Luna menguante en Libra favorece el trato justo."
+    },
+    "sv": {
+      "headline": "Jämna ut, lova inget stort",
+      "moon": "Avtagande skära i Vågen.",
+      "situation": "Merkurius i Skorpionen står i konflikt med Jupiter i Lejonet; den gamla månen står i Vågen.",
+      "meaning": "Idag är bra för att jämna ut det som skaver med människorna omkring dig — lyssna färdigt, mötas på halva vägen. Ta det lugnt med att säga ja till något större än du orkar bära. Om du frestas att lova mycket för att avsluta ett gräl, håll löftet litet.",
+      "practice": "Varför: Merkurius i Skorpionen är i konflikt med Jupiter i Lejonet, vilket får allt att låta större än det är, medan den avtagande månen i Vågen gynnar rättvisa uppgörelser."
+    },
+    "pt": {
+      "headline": "Aparar arestas, não prometer demais",
+      "moon": "Lua minguante em Libra.",
+      "situation": "Mercúrio em Escorpião está em desacordo com Júpiter em Leão; a Lua velha está em Libra.",
+      "meaning": "Hoje é bom para aparar arestas com as pessoas próximas — ouvir alguém até o fim, ceder metade do caminho. Vá com calma antes de dizer sim a algo maior do que você consegue carregar. Se der vontade de prometer muito para encerrar uma discussão, mantenha a promessa pequena.",
+      "practice": "Por quê: Mercúrio em Escorpião está em desacordo com Júpiter em Leão, e isso faz tudo parecer maior do que é, enquanto a Lua minguante em Libra favorece o trato justo."
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-04",
+  "quality": "Beauty",
+  "source": "wizard",
+  "category": "Attune",
+  "copy": {
+    "en": {
+      "for": "For beauty",
+      "act": "Choose the most pleasing small object within arm's reach and set it alone on a clear surface, turning it slowly until one angle looks best to you. Leave it standing at that angle.",
+      "why": "Beauty is not added to a thing; it is the angle at which a thing's own proportion becomes visible. Clearing the surface removes competing shapes, and turning the object lets you find the single arrangement where its line, weight and light agree. Choosing one view is the whole act, because beauty lives in relation rather than in quantity.",
+      "sky": "Venus governs today and the Moon stands in Libra, a pairing of weighing and pleasing; the thinning crescent favours subtraction over addition. So you take nothing new, only place what already exists where it can finally be seen.",
+      "share": "Shell curved toward evening"
+    },
+    "es": {
+      "for": "Para la belleza",
+      "act": "Desabrocha el botón superior de tu prenda y dobla el cuello hacia fuera con dos dedos, alisando el pliegue una sola vez. Déjalo así, asimétrico apenas, y retira la mano.",
+      "why": "La belleza no vive en lo cerrado ni en lo perfecto, sino en el pliegue que revela sin exhibir: una tela doblada hacia fuera crea borde, luz y sombra donde antes había superficie lisa. El cuello es el punto donde la prenda toca la piel y decide cuánto muestra; al abrirlo apenas, das forma al equilibrio entre adorno y reserva, que es la medida misma de lo bello.",
+      "sky": "Hoy el cielo favorece la gracia medida y lo que mengua: por eso basta un botón, no dos, y un gesto que quita en vez de añadir.",
+      "share": "Pétalo caído intacto"
+    },
+    "sv": {
+      "for": "För skönhet",
+      "act": "Knäpp upp den översta knappen i ditt plagg och vik kragen rätt med två fingrar, långsamt, tills den ligger jämnt. Låt den stå öppen.",
+      "why": "Skönhet uppstår där något får ordning utan att spännas åt. En knapp är en liten mekanism för slutenhet; när du öppnar den översta och i stället rättar till tyget med fingrarna byter du tvång mot proportion, och plagget får sin linje av omsorg snarare än av tryck. Huden vid halsen känner luften, och det är där förändringen blir märkbar.",
+      "sky": "Dagens himmel lutar åt balans och milda ytor, med ett avtagande ljus som gör gesten diskret. Därför görs den långsamt och i mått, inte som pynt utan som en rak linje lagd på plats.",
+      "share": "Jämn snö över sluttning"
+    },
+    "pt": {
+      "for": "Para a beleza",
+      "act": "Pegue um objeto comum que esteja à vista e gire-o devagar entre os dedos até encontrar o ângulo em que a luz do cômodo o deixa mais bonito. Pare nesse ângulo e olhe por três respirações.",
+      "why": "Toda matéria tem um ângulo em que a luz a favorece, e esse ângulo existe antes de qualquer opinião sobre ela: é propriedade física da superfície encontrando o claro. Girar um objeto até achá-lo é aprender que a beleza não se acrescenta, se descobre pela posição certa.",
+      "sky": "Sob o dia de Vênus, com a Lua em Libra, o acordo entre coisa e luz é o próprio tema da jornada; na lua minguante o gesto fica pequeno e discreto, um ajuste fino em vez de exibição. O ângulo achado é a forma que seu objetivo toma hoje.",
+      "share": "Concha polida pela maré"
+    }
+  }
+}
