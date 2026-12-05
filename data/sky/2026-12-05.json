@@ -2,8 +2,8 @@
   "version": 2,
   "date": "2026-12-05",
   "snapshotAt": "2026-12-05T12:00:00.000Z",
-  "generatedAt": "2026-12-04T00:06:10.613Z",
-  "model": "anthropic/claude-opus-5",
+  "generatedAt": "2026-12-05T12:52:59.693Z",
+  "model": "openai/gpt-6.2-sol",
   "facts": {
     "date": "2026-12-05",
     "snapshotAt": "2026-12-05T12:00:00.000Z",
@@ -158,32 +158,32 @@
   },
   "copy": {
     "en": {
-      "headline": "Do the small jobs, promise little",
+      "headline": "Finish what can be mended",
       "moon": "Waning crescent Moon in Scorpio.",
-      "situation": "The Moon works easily with Mars, while Mercury is at odds with Jupiter.",
-      "meaning": "This is a good day for quietly getting through the small practical jobs you've been putting off, one at a time. Just go easy on saying yes to more than you can carry. If you're asked to take something on, give a smaller answer than you feel like giving.",
-      "practice": "Why: The Moon works easily with Mars today, which steadies ordinary effort, while Mercury stands at odds with Jupiter and tempts everyone to promise bigger than they should."
+      "situation": "The Moon in Scorpio works easily with Mars in Virgo. Mercury in Scorpio is at odds with Jupiter in Leo.",
+      "meaning": "Finish a repair you’ve already started, and go easy on promising more than you know you can get done. If you’re fixing something for someone, it’s fine to tell them what you’ve managed without saying when the rest will be ready.",
+      "practice": "Why: The Moon in Scorpio works easily with Mars in Virgo, favouring practical effort. Mercury in Scorpio is at odds with Jupiter in Leo, so promises can run ahead."
     },
     "es": {
-      "headline": "Haz lo pequeño, promete poco",
+      "headline": "Termina lo que puedas arreglar",
       "moon": "Luna menguante en Escorpio.",
-      "situation": "La Luna se lleva bien con Marte, mientras Mercurio está enfrentado con Júpiter.",
-      "meaning": "Hoy es buen día para ir sacando con calma esas tareas pequeñas que has ido dejando, una por una. Pero ten cuidado con decir que sí a más de lo que puedes cargar. Si te piden asumir algo, responde con menos de lo que te nace ofrecer.",
-      "practice": "Por qué: La Luna se lleva bien con Marte hoy, y eso sostiene el esfuerzo corriente, mientras Mercurio está enfrentado con Júpiter y tienta a prometer de más."
+      "situation": "La Luna en Escorpio se entiende bien con Marte en Virgo. Mercurio en Escorpio choca con Júpiter en Leo.",
+      "meaning": "Termina un arreglo que ya hayas empezado y procura no prometer más de lo que sabes que puedes hacer. Si estás arreglando algo para alguien, puedes contarle lo que ya has hecho sin decirle cuándo estará listo lo demás.",
+      "practice": "Por qué: La Luna en Escorpio se entiende con Marte en Virgo y favorece el trabajo práctico. Mercurio en Escorpio choca con Júpiter en Leo, y es fácil prometer de más."
     },
     "sv": {
-      "headline": "Ta småsakerna, lova lite",
+      "headline": "Laga färdigt det som går",
       "moon": "Avtagande månskära i Skorpionen.",
-      "situation": "Månen samspelar lätt med Mars, medan Merkurius står i strid med Jupiter.",
-      "meaning": "Det här är en bra dag för att lugnt beta av de små praktiska sysslorna du skjutit upp, en i taget. Men var försiktig med att säga ja till mer än du orkar bära. Om någon ber dig ta på dig något, svara mindre än du känner för.",
-      "practice": "Varför: Månen samspelar lätt med Mars idag, vilket ger stadga åt vanligt arbete, medan Merkurius står i strid med Jupiter och lockar alla att lova för stort."
+      "situation": "Månen i Skorpionen samspelar lätt med Mars i Jungfrun. Merkurius i Skorpionen går på tvärs med Jupiter i Lejonet.",
+      "meaning": "Laga färdigt något du redan börjat med, men lova inte mer än du vet att du hinner med. Om du lagar något åt någon kan du berätta vad du har fått gjort utan att säga när resten blir klart.",
+      "practice": "Varför: Månen i Skorpionen samspelar med Mars i Jungfrun och gynnar praktiskt arbete. Merkurius i Skorpionen går på tvärs med Jupiter i Lejonet, så löftena kan bli för stora."
     },
     "pt": {
-      "headline": "Faça as pequenas tarefas, prometa pouco",
+      "headline": "Termine o que dá para consertar",
       "moon": "Lua minguante em Escorpião.",
-      "situation": "A Lua se entende bem com Marte, enquanto Mercúrio está em conflito com Júpiter.",
-      "meaning": "Hoje é um bom dia para ir vencendo com calma aquelas pequenas tarefas que você vem adiando, uma de cada vez. Só vá com cuidado ao dizer sim para mais do que consegue carregar. Se pedirem que você assuma algo, responda com menos do que tem vontade de oferecer.",
-      "practice": "Por quê: A Lua se entende bem com Marte hoje, o que firma o esforço comum, enquanto Mercúrio está em conflito com Júpiter e tenta todo mundo a prometer grande demais."
+      "situation": "A Lua em Escorpião se dá bem com Marte em Virgem. Mercúrio em Escorpião entra em atrito com Júpiter em Leão.",
+      "meaning": "Termine um conserto que você já começou, mas procure não prometer mais do que sabe que consegue fazer. Se você estiver consertando algo para alguém, pode contar o que já fez sem dizer quando o resto vai ficar pronto.",
+      "practice": "Por quê: A Lua em Escorpião se dá bem com Marte em Virgem, favorecendo o trabalho prático. Mercúrio em Escorpião bate de frente com Júpiter em Leão, favorecendo promessas exageradas."
     }
   }
 }
