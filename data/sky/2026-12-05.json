@@ -1,0 +1,189 @@
+{
+  "version": 2,
+  "date": "2026-12-05",
+  "snapshotAt": "2026-12-05T12:00:00.000Z",
+  "generatedAt": "2026-12-04T00:06:10.613Z",
+  "model": "anthropic/claude-opus-5",
+  "facts": {
+    "date": "2026-12-05",
+    "snapshotAt": "2026-12-05T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waning Crescent",
+      "angle": 320.5
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Sagittarius",
+        "degree": 13.4,
+        "longitude": 253.4,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Scorpio",
+        "degree": 3.9,
+        "longitude": 213.9,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Scorpio",
+        "degree": 28.7,
+        "longitude": 238.7,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Scorpio",
+        "degree": 0.8,
+        "longitude": 210.8,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 3.5,
+        "longitude": 153.5,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 26.9,
+        "longitude": 146.9,
+        "retrograde": false
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 8,
+        "longitude": 8,
+        "retrograde": true
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 3.3,
+        "longitude": 63.3,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.6,
+        "longitude": 1.6,
+        "retrograde": true
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 3.7,
+        "longitude": 303.7,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Moon",
+        "second": "Pluto",
+        "kind": "square",
+        "orb": 0.2
+      },
+      {
+        "first": "Mars",
+        "second": "Uranus",
+        "kind": "square",
+        "orb": 0.2
+      },
+      {
+        "first": "Moon",
+        "second": "Mars",
+        "kind": "sextile",
+        "orb": 0.4
+      },
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 0.4
+      },
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 1.7
+      },
+      {
+        "first": "Mercury",
+        "second": "Jupiter",
+        "kind": "square",
+        "orb": 1.8
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2.1
+      },
+      {
+        "first": "Venus",
+        "second": "Mars",
+        "kind": "sextile",
+        "orb": 2.7
+      },
+      {
+        "first": "Mercury",
+        "second": "Neptune",
+        "kind": "trine",
+        "orb": 2.9
+      },
+      {
+        "first": "Venus",
+        "second": "Pluto",
+        "kind": "square",
+        "orb": 2.9
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Do the small jobs, promise little",
+      "moon": "Waning crescent Moon in Scorpio.",
+      "situation": "The Moon works easily with Mars, while Mercury is at odds with Jupiter.",
+      "meaning": "This is a good day for quietly getting through the small practical jobs you've been putting off, one at a time. Just go easy on saying yes to more than you can carry. If you're asked to take something on, give a smaller answer than you feel like giving.",
+      "practice": "Why: The Moon works easily with Mars today, which steadies ordinary effort, while Mercury stands at odds with Jupiter and tempts everyone to promise bigger than they should."
+    },
+    "es": {
+      "headline": "Haz lo pequeño, promete poco",
+      "moon": "Luna menguante en Escorpio.",
+      "situation": "La Luna se lleva bien con Marte, mientras Mercurio está enfrentado con Júpiter.",
+      "meaning": "Hoy es buen día para ir sacando con calma esas tareas pequeñas que has ido dejando, una por una. Pero ten cuidado con decir que sí a más de lo que puedes cargar. Si te piden asumir algo, responde con menos de lo que te nace ofrecer.",
+      "practice": "Por qué: La Luna se lleva bien con Marte hoy, y eso sostiene el esfuerzo corriente, mientras Mercurio está enfrentado con Júpiter y tienta a prometer de más."
+    },
+    "sv": {
+      "headline": "Ta småsakerna, lova lite",
+      "moon": "Avtagande månskära i Skorpionen.",
+      "situation": "Månen samspelar lätt med Mars, medan Merkurius står i strid med Jupiter.",
+      "meaning": "Det här är en bra dag för att lugnt beta av de små praktiska sysslorna du skjutit upp, en i taget. Men var försiktig med att säga ja till mer än du orkar bära. Om någon ber dig ta på dig något, svara mindre än du känner för.",
+      "practice": "Varför: Månen samspelar lätt med Mars idag, vilket ger stadga åt vanligt arbete, medan Merkurius står i strid med Jupiter och lockar alla att lova för stort."
+    },
+    "pt": {
+      "headline": "Faça as pequenas tarefas, prometa pouco",
+      "moon": "Lua minguante em Escorpião.",
+      "situation": "A Lua se entende bem com Marte, enquanto Mercúrio está em conflito com Júpiter.",
+      "meaning": "Hoje é um bom dia para ir vencendo com calma aquelas pequenas tarefas que você vem adiando, uma de cada vez. Só vá com cuidado ao dizer sim para mais do que consegue carregar. Se pedirem que você assuma algo, responda com menos do que tem vontade de oferecer.",
+      "practice": "Por quê: A Lua se entende bem com Marte hoje, o que firma o esforço comum, enquanto Mercúrio está em conflito com Júpiter e tenta todo mundo a prometer grande demais."
+    }
+  }
+}
