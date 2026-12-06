@@ -46,10 +46,18 @@ import {
 } from './build-pins.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+// Where the site lives. The pictures a post is made of are fetched
+// from here, and nobody sees this address.
 export const SITE = 'https://arcana.lightly.io';
+// THE LINK PEOPLE SEE is naturalmagic.app (Mattis, 2026-12-06: "point
+// the links to naturalmagic.app too"). That address shows this site's
+// download page itself, it does not redirect there: Pinterest can
+// block a pin whose link redirects. The small Worker that does it is
+// in the app's repository, relay/naturalmagic-redirect.
+export const LINK_SITE = 'https://naturalmagic.app';
 // One link for both stores; `s` names the place, so the stores can
 // count installs per place (see get/index.html).
-export const appUrl = (source) => `${SITE}/get/?s=${source}`;
+export const appUrl = (source) => `${LINK_SITE}/get/?s=${source}`;
 const POSTED = join(ROOT, 'data', 'pins-posted');
 
 // Arcana's Pinterest account in Buffer, and its board per language.
