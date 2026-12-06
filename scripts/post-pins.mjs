@@ -182,6 +182,10 @@ export const instagramWords = (line, tags) => `${/[.!?…”"]$/.test(line) ? li
 // always, the why when there is room (it is about 340 characters, so
 // most days it is left out). A day whose act does not fit gives no
 // text, and the routine posts nothing.
+// THE LINK ENDS `?s=thread`, not `threads`: Meta read the address with
+// `threads` before the download page had a preview picture and keeps
+// that card without one. A new ending gets the card with the picture
+// (seen in the composer, 2026-12-06).
 // WHICH DAY: today's act (UTC), and yesterday's when today's is not
 // written yet. The nightly job often makes the day's act after the
 // routine has run (07:37 UTC on 2026-12-05; the routine runs at
@@ -191,7 +195,7 @@ export const instagramWords = (line, tags) => `${/[.!?…”"]$/.test(line) ? li
 const THREADS_MAX = 500;
 export function threadsWords(word, c, moment) {
   const squash = (p) => p.replace(/\s+/g, ' ').trim();
-  const end = `${TARGETS.en.pinTail}\n${appUrl('threads')}`;
+  const end = `${TARGETS.en.pinTail}\n${appUrl('thread')}`;
   const room = THREADS_MAX - [...end].length - 2;
   const opens = moment ? `${/[.!?…]$/.test(moment) ? moment : `${moment}.`} ` : '';
   const lead = `${opens}A spell for ${word}.`;
