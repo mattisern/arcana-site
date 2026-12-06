@@ -556,6 +556,33 @@ export function todaysLore(now = new Date()) {
   return { ...item, credit: item.credit ?? [book, item.where].filter(Boolean).join(' · ') };
 }
 
+/**
+ * THE TOP LINE OF A PIECE: WHOSE WORDS FOLLOW, NEVER THE KIND OF PICTURE.
+ * Mattis, 2026-12-06: "The copy on the "from the old books" on the top
+ * is too literal; it says like "from the old books" and "from the books"
+ * and such." Until then every picture had a heading that named what it
+ * was ("From the old books of magic", "From the book", "What it means",
+ * "An act from this"). Now the first picture and the pin name the author
+ * and the book's own year ("Agrippa · 1533") and the other pictures have
+ * the mark alone: the quote stands in quote marks with its source under
+ * it, and the act picture's bottom line says the act is Arcana's.
+ *
+ * Read from the piece's source line, so a new book in the relay's
+ * library needs nothing here. The author is the part before the first
+ * comma; a name in brackets wins ("Frater Perdurabo (Aleister Crowley)
+ * and Soror Virakam" is Aleister Crowley; the full line is on the next
+ * picture). The year is the first one before "translated by": a
+ * translation's year is not the book's, so Iamblichus gets none.
+ */
+export function whose(credit) {
+  const book = String(credit ?? '').split(' · ')[0];
+  const first = book.split(',')[0].trim();
+  if (!first) return undefined;
+  const author = first.match(/\(([^)]+)\)/)?.[1] ?? first;
+  const year = book.slice(first.length).split(/,\s*translated by/)[0].match(/\b1\d{3}\b/)?.[0];
+  return [author, year].filter(Boolean).join(' · ');
+}
+
 /** Where an item's pictures live on the site, in the order shown. */
 export function lorePictures(item) {
   return {
@@ -578,7 +605,7 @@ export function drawLore({ item, dir = LORE_PICS, appDir = SLIDES, chrome = find
     {
       out: join(dir, `${item.id}-hook.png`),
       page: slideHtml({
-        kicker: 'From the old books of magic',
+        kicker: whose(item.credit),
         big: item.hook,
         bigSize: sizeFor(item.hook, [[60, 84], [40, 96], [0, 108]]),
       }),
@@ -586,7 +613,6 @@ export function drawLore({ item, dir = LORE_PICS, appDir = SLIDES, chrome = find
     {
       out: join(dir, `${item.id}-text.png`),
       page: slideHtml({
-        kicker: 'From the book',
         big: item.text,
         bigSize: sizeFor(item.text, [[190, 50], [140, 56], [90, 64], [0, 76]]),
         small: item.credit,
@@ -596,7 +622,6 @@ export function drawLore({ item, dir = LORE_PICS, appDir = SLIDES, chrome = find
     {
       out: join(dir, `${item.id}-say.png`),
       page: slideHtml({
-        kicker: 'What it means',
         big: item.say,
         bigSize: sizeFor(item.say, [[200, 48], [150, 54], [100, 60], [0, 68]]),
       }),
@@ -604,7 +629,6 @@ export function drawLore({ item, dir = LORE_PICS, appDir = SLIDES, chrome = find
     {
       out: join(dir, `${item.id}-act.png`),
       page: slideHtml({
-        kicker: 'An act from this',
         big: item.act,
         bigSize: sizeFor(item.act, [[190, 50], [150, 56], [110, 62], [0, 70]]),
         small: 'The act is Arcana’s own, not the book’s.',
@@ -627,12 +651,12 @@ export function drawLore({ item, dir = LORE_PICS, appDir = SLIDES, chrome = find
       page: slideHtml({
         w: 1000,
         h: 1500,
-        kicker: 'From the old books of magic',
+        kicker: whose(item.credit),
         big: item.hook,
         bigSize: sizeFor(item.hook, [[60, 76], [40, 88], [0, 100]]),
         small: [item.text, item.credit].filter(Boolean).join(' — '),
         smallSize: sizeFor(item.text, [[190, 28], [120, 31], [0, 34]]),
-        extraKicker: 'An act from this, Arcana’s own',
+        extraKicker: 'Arcana’s own act',
         extra: item.act,
         name: PIN_LANGS.en.name,
       }),
