@@ -1,0 +1,177 @@
+{
+  "version": 2,
+  "date": "2026-12-06",
+  "snapshotAt": "2026-12-06T12:00:00.000Z",
+  "generatedAt": "2026-12-05T21:30:20.294Z",
+  "model": "openai/gpt-6.2-sol",
+  "facts": {
+    "date": "2026-12-06",
+    "snapshotAt": "2026-12-06T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waning Crescent",
+      "angle": 331.8
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Sagittarius",
+        "degree": 14.4,
+        "longitude": 254.4,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Scorpio",
+        "degree": 16.2,
+        "longitude": 226.2,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Sagittarius",
+        "degree": 0.2,
+        "longitude": 240.2,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Scorpio",
+        "degree": 1.4,
+        "longitude": 211.4,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 3.9,
+        "longitude": 153.9,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 27,
+        "longitude": 147,
+        "retrograde": false
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 7.9,
+        "longitude": 7.9,
+        "retrograde": true
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 3.2,
+        "longitude": 63.2,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.6,
+        "longitude": 1.6,
+        "retrograde": true
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 3.7,
+        "longitude": 303.7,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 0.5
+      },
+      {
+        "first": "Mars",
+        "second": "Uranus",
+        "kind": "square",
+        "orb": 0.7
+      },
+      {
+        "first": "Mercury",
+        "second": "Neptune",
+        "kind": "trine",
+        "orb": 1.4
+      },
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 1.6
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2.1
+      },
+      {
+        "first": "Venus",
+        "second": "Pluto",
+        "kind": "square",
+        "orb": 2.3
+      },
+      {
+        "first": "Venus",
+        "second": "Mars",
+        "kind": "sextile",
+        "orb": 2.5
+      },
+      {
+        "first": "Mercury",
+        "second": "Uranus",
+        "kind": "opposition",
+        "orb": 3
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Make a shared chore nicer",
+      "moon": "Waning crescent Moon in Scorpio.",
+      "situation": "The Moon is a waning crescent in Scorpio. Venus in Scorpio works easily with Mars in Virgo.",
+      "meaning": "Make a chore you share a little more pleasant, without taking on anything extra. If you’re clearing up with someone after a meal, keep each other company while you finish rather than turning it into a proper clean of the kitchen.",
+      "practice": "Why: The waning crescent Moon in Scorpio favours finishing, and Venus in Scorpio works easily with Mars in Virgo, lending a little pleasure to practical work."
+    },
+    "es": {
+      "headline": "Haz más agradable una tarea compartida",
+      "moon": "Luna menguante en Escorpio.",
+      "situation": "La Luna está en su fase menguante en Escorpio. Venus en Escorpio se entiende bien con Marte en Virgo.",
+      "meaning": "Haz un poco más agradable una tarea que compartes, sin añadir nada más. Si estás recogiendo con alguien después de comer, hazle compañía mientras termináis, en vez de aprovechar para limpiar la cocina a fondo.",
+      "practice": "Por qué: La Luna menguante en Escorpio ayuda a terminar, y Venus en Escorpio se entiende bien con Marte en Virgo y hace más llevaderas las tareas."
+    },
+    "sv": {
+      "headline": "Gör en gemensam syssla trevligare",
+      "moon": "Avtagande månskära i Skorpionen.",
+      "situation": "Månen är en avtagande skära i Skorpionen. Venus i Skorpionen samspelar lätt med Mars i Jungfrun.",
+      "meaning": "Gör en syssla du delar med någon lite trevligare, utan att ta på dig mer. Om du plockar undan efter maten tillsammans med någon, håll varandra sällskap tills ni är klara i stället för att passa på att storstäda köket.",
+      "practice": "Varför: Den avtagande månskäran i Skorpionen gynnar avslut, och Venus i Skorpionen samspelar lätt med Mars i Jungfrun och gör praktiska sysslor lite trevligare."
+    },
+    "pt": {
+      "headline": "Deixe uma tarefa compartilhada mais agradável",
+      "moon": "Lua minguante em Escorpião.",
+      "situation": "A Lua está na fase minguante em Escorpião. Vênus em Escorpião se entende bem com Marte em Virgem.",
+      "meaning": "Deixe um pouco mais agradável uma tarefa que você divide com alguém, sem assumir nada a mais. Se estiver arrumando a mesa com alguém depois de comer, façam companhia um ao outro até terminar, sem aproveitar para fazer uma faxina na cozinha.",
+      "practice": "Por quê: A Lua minguante em Escorpião favorece terminar o que já começou, e Vênus em Escorpião se entende bem com Marte em Virgem, tornando as tarefas mais agradáveis."
+    }
+  }
+}
