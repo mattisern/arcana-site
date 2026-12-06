@@ -36,8 +36,10 @@
 //
 //   node scripts/release-post.mjs draw <id> <folder with the store's pictures>
 //       draws releases/<id>/<n>-<name>.png (1080 x 1350, to swipe),
-//       releases/<id>/pin.png (1000 x 1500) and the last picture,
-//       slides/app-plain-en.png. A picture that exists is left alone.
+//       releases/<id>/pin.png (1000 x 1500) and the last pictures,
+//       slides/app-*.png. A picture that exists is left alone; a newer
+//       store picture of home replaces slides/home-screen.png and the
+//       last pictures are then drawn again.
 //   node scripts/release-post.mjs last
 //       draws only the last picture, when it is missing. The nightly
 //       job runs this: the picture is deleted on the night the stores
@@ -57,10 +59,10 @@
 // `send` is run by .github/workflows/sky.yml on every run, after the
 // day's own posts.
 
-import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { esc, FACES, findChrome, MARK, shoot, sizeFor, STILL_LISTED, WHAT_ARCANA_IS } from './build-pins.mjs';
+import { drawLastSlides, esc, FACES, findChrome, HOME_SCREEN, LAST_SLIDES, MARK, shoot, sizeFor } from './build-pins.mjs';
 import {
   appUrl,
   CHANNEL_ID,
@@ -160,33 +162,19 @@ function screenHtml({ line, file, from = 0, to = 1, shape }) {
 `;
 }
 
-// The last picture: his sentence alone (posts.md rule 5). The day's
-// last pictures carry a second line that points back at an act or at
-// the library; after screens of the app there is nothing to add.
-function lastHtml() {
-  const d = SHAPES.slide;
-  return `<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<style>${FACES()}
-  html, body { width: ${d.w}px; height: ${d.h}px; }
-  body { display: grid; grid-template-rows: auto 1fr auto; justify-items: center; padding: 110px 104px 84px; text-align: center; }
-  .middle { align-self: center; display: grid; justify-items: center; padding-bottom: 30px; }
-  h1 { font-weight: 400; font-size: 60px; line-height: 1.14; letter-spacing: 0.005em; text-wrap: balance; }
-  .small { margin-top: 52px; font-size: 38px; line-height: 1.42; color: #A5A099; text-wrap: pretty; }
-  .foot { display: grid; justify-items: center; gap: 28px; width: 100%; }
-</style>
-</head>
-<body>
-  ${MARK(76)}
-  <div class="middle">
-    <h1>${esc(WHAT_ARCANA_IS)}</h1>
-    ${STILL_LISTED ? `<div class="small">${esc(STILL_LISTED)}</div>` : ''}
-  </div>
-</body>
-</html>
-`;
+// The last pictures (slides/app-*.png) show the app's home in a phone:
+// build-pins.mjs draws them from slides/home-screen.png. That file is a
+// copy of the store's picture of home. When the store's picture is a
+// newer one, take it and draw the last pictures again, so they never
+// show a home the stores no longer have.
+const HOME_STORE_PICTURE = '2-today.png';
+function takeHomeScreen(storeDir) {
+  const store = join(storeDir, HOME_STORE_PICTURE);
+  if (!existsSync(store)) return;
+  if (existsSync(HOME_SCREEN) && readFileSync(store).equals(readFileSync(HOME_SCREEN))) return;
+  copyFileSync(store, HOME_SCREEN);
+  for (const file of LAST_SLIDES) rmSync(file, { force: true });
+  console.log('the home screen in the last pictures is the store\'s new one');
 }
 
 function draw(id, storeDir) {
@@ -209,13 +197,14 @@ function draw(id, storeDir) {
     shape: 'pin',
     page: screenHtml({ line: first.line, file: join(storeDir, first.store), from: first.from, to: first.to, shape: 'pin' }),
   });
-  pages.push({ out: join(ROOT, LAST), shape: 'slide', page: lastHtml() });
   let drawn = 0;
   for (const { out, shape, page } of pages) {
     if (existsSync(out)) continue;
     shoot({ page, out, w: SHAPES[shape].w, h: SHAPES[shape].h, chrome });
     drawn += 1;
   }
+  takeHomeScreen(storeDir);
+  drawn += drawLastSlides({ chrome });
   console.log(`${id}: ${drawn} picture(s) drawn`);
 }
 
@@ -337,11 +326,8 @@ async function send() {
 }
 
 function drawLast() {
-  const out = join(ROOT, LAST);
-  if (existsSync(out)) return console.log('the last picture is there');
-  mkdirSync(join(ROOT, 'slides'), { recursive: true });
-  shoot({ page: lastHtml(), out, w: SHAPES.slide.w, h: SHAPES.slide.h, chrome: findChrome() });
-  console.log('the last picture was drawn');
+  const drawn = drawLastSlides();
+  console.log(drawn ? `${drawn} last picture(s) drawn` : 'the last pictures are there');
 }
 
 const [, , command, ...rest] = process.argv;
