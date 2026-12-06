@@ -124,7 +124,7 @@ jobs:
           urls=$(node -e "const u=require('fs').readFileSync('data/fresh-urls.txt','utf8').trim().split('\n');process.stdout.write(JSON.stringify(u))")
           curl -sS -o /dev/null -w "indexnow answered %{http_code}\n" -X POST "https://api.indexnow.org/indexnow" \
             -H "content-type: application/json; charset=utf-8" \
-            -d "{\"host\":\"arcana.lightly.io\",\"key\":\"91b735aba9f5f5db4c9139d1d737268a\",\"keyLocation\":\"https://arcana.lightly.io/91b735aba9f5f5db4c9139d1d737268a.txt\",\"urlList\":$urls}" || true
+            -d "{\"host\":\"naturalmagic.app\",\"key\":\"91b735aba9f5f5db4c9139d1d737268a\",\"keyLocation\":\"https://naturalmagic.app/91b735aba9f5f5db4c9139d1d737268a.txt\",\"urlList\":$urls}" || true
       # Every run, not only the one that committed: a language Buffer
       # refused is tried again by the next run, and one already sent is
       # skipped by the record in data/pins-posted. The script waits for
