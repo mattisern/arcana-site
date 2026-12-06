@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sv">
-  <title>Arcana — himlen, dag för dag</title>
+  <title>Natural Magic — himlen, dag för dag</title>
   <link href="https://arcana.lightly.io/sv/himlen/"/>
   <link rel="self" href="https://arcana.lightly.io/sv/himlen/feed.xml"/>
   <id>https://arcana.lightly.io/sv/himlen/</id>
   <updated>2026-12-06T00:00:00Z</updated>
-  <author><name>Arcana</name></author>
+  <author><name>Natural Magic</name></author>
   <entry>
     <title>Gör en gemensam syssla trevligare</title>
     <link href="https://arcana.lightly.io/sv/himlen/2026-12-06/"/>

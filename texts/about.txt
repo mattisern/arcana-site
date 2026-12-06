@@ -1,6 +1,6 @@
 ARCANA'S OWN CHECKED COPIES OF OLD BOOKS
 
-These are the texts Arcana's relay reads when it picks the day's
+These are the texts Natural Magic's relay reads when it picks the day's
 passage "from the old books" from a book whose only free text on the
 web is a machine reading with wrong letters in it. Each day's quote is
 compared with these files letter for letter before it is posted, so
@@ -37,7 +37,7 @@ HOW THEY WERE CHECKED (2026-12-01)
 Each page was read from its picture and compared with the machine
 reading word by word. The picture decided, never a guess at what the
 word should be. The reading was done by an AI agent working for
-Arcana, not by a person; a second pass by program then listed every
+Natural Magic, not by a person; a second pass by program then listed every
 difference from the machine reading, and each difference is in the
 logs. One page of chapter X was read again against its picture by a
 second agent and agreed word for word.
@@ -54,7 +54,7 @@ If you find a wrong letter, write to arcana.realmagic@proton.me.
 
 THREE MORE BOOKS, FROM PROJECT GUTENBERG (added 2026-12-01)
 
-These three were not proofread again by Arcana. Their texts come from
+These three were not proofread again by Natural Magic. Their texts come from
 Project Gutenberg, where volunteers proofread each book against its
 pages. What is here is the chosen chapters only, with the wrapped
 lines joined into paragraphs, the marks for italics removed and the
@@ -78,7 +78,7 @@ texts/iamblichus-mysteries/
 
 SIX MORE BOOKS, FROM PROJECT GUTENBERG (added 2026-12-01)
 
-Like the three above, these were not proofread again by Arcana. Their
+Like the three above, these were not proofread again by Natural Magic. Their
 texts come from Project Gutenberg. What is here is chosen stretches
 only, with the wrapped lines joined into paragraphs, and the marks
 for italics, the footnotes and their numbers, the captions of

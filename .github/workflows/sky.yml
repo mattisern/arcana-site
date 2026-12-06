@@ -73,11 +73,19 @@ jobs:
       # is posted.
       - name: Fetch the day's piece from the old books
         run: node scripts/fetch-lore.mjs
+      # Outside the app the name is Natural Magic. Until both stores show
+      # that name, posts also name the one the stores still list. This
+      # looks at the stores and drops that line by itself when they have
+      # changed (scripts/store-name.mjs). It never fails the job.
+      - name: See whether the stores show the new name yet
+        run: node scripts/store-name.mjs || true
       # Drawn with the Chrome already on the runner. A day whose
       # pictures exist is left alone. A failure here must not stop the
       # pages, so it only warns.
       - name: Draw the day's pictures
-        run: node scripts/build-pins.mjs || echo "::warning::the day's pictures were not drawn"
+        run: |
+          node scripts/build-pins.mjs || echo "::warning::the day's pictures were not drawn"
+          node scripts/release-post.mjs last || echo "::warning::the plain last picture was not drawn"
       - name: Commit the new day
         id: commit
         run: |
@@ -89,6 +97,7 @@ jobs:
           if [ -d slides ]; then git add slides; fi
           if [ -d lore ]; then git add lore; fi
           if [ -f data/lore.json ]; then git add data/lore.json; fi
+          git add data/name.json
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "nothing new"

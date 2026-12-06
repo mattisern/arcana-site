@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
-  <title>Arcana — the sky, day by day</title>
+  <title>Natural Magic — the sky, day by day</title>
   <link href="https://arcana.lightly.io/sky/"/>
   <link rel="self" href="https://arcana.lightly.io/sky/feed.xml"/>
   <id>https://arcana.lightly.io/sky/</id>
   <updated>2026-12-06T00:00:00Z</updated>
-  <author><name>Arcana</name></author>
+  <author><name>Natural Magic</name></author>
   <entry>
     <title>Make a shared chore nicer</title>
     <link href="https://arcana.lightly.io/sky/2026-12-06/"/>

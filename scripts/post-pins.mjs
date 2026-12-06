@@ -32,11 +32,13 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
+  APP_NAME,
   actCopy,
   hooksFor,
   lorePictures,
   paintingFor,
   PIN_LANGS,
+  LISTED_AS,
   qualityWord,
   SLIDE_LANG,
   todaysAct,
@@ -61,32 +63,47 @@ export const CHANNEL_ID = '6b0d338c8541f09ecbf30e98';
 // most people who see a post have never heard of it (Mattis,
 // 2026-12-01; the rules for posts are in the app's repository,
 // docs/posts.md).
+// THE NAME (2026-12-06): Natural Magic. While the stores still list
+// the app under its old name (data/name.json, `listedAs`), the tail
+// says so in the same sentence that names the stores; see the top of
+// build-pins.mjs. With `listedAs` empty the tail ends as it always
+// did.
+const stores = (plain, long, short) => ({
+  long: LISTED_AS ? long.replace('{old}', LISTED_AS) : plain,
+  short: LISTED_AS ? short.replace('{old}', LISTED_AS) : plain,
+});
+const STORES = {
+  en: stores('On the App Store and Google Play.', 'On the App Store and Google Play, for now under its old name, {old}.', 'On the App Store and Google Play as {old}.'),
+  es: stores('En App Store y Google Play.', 'En App Store y Google Play, por ahora con su nombre anterior, {old}.', 'En App Store y Google Play como {old}.'),
+  sv: stores('I App Store och Google Play.', 'I App Store och Google Play, tills vidare under sitt gamla namn, {old}.', 'I App Store och Google Play som {old}.'),
+  pt: stores('Na App Store e no Google Play.', 'Na App Store e no Google Play, por enquanto com o nome antigo, {old}.', 'Na App Store e no Google Play como {old}.'),
+};
 export const TARGETS = {
   en: {
     board: '278660364383121623',
-    tail: 'Arcana: Real Magic is an app for learning to practice the occult, based on the historical tradition. On the App Store and Google Play.',
-    pinTail: 'Arcana: Real Magic, an app for learning to practice the occult. On the App Store and Google Play.',
+    tail: `${APP_NAME} is an app for learning to practice the occult, based on the historical tradition. ${STORES.en.long}`,
+    pinTail: `${APP_NAME}, an app for learning to practice the occult. ${STORES.en.short}`,
     title: (word) => `Simple spell for ${word}: a two-minute ritual with things at home`,
     lead: (word) => `A simple spell for ${word}: real magic you can do today.`,
   },
   es: {
     board: '278660364383121681',
-    tail: 'Arcana: Real Magic es una app para aprender a practicar el ocultismo, según la tradición histórica. En App Store y Google Play.',
-    pinTail: 'Arcana: Real Magic, una app para aprender a practicar el ocultismo. En App Store y Google Play.',
+    tail: `${APP_NAME} es una app para aprender a practicar el ocultismo, según la tradición histórica. ${STORES.es.long}`,
+    pinTail: `${APP_NAME}, una app para aprender a practicar el ocultismo. ${STORES.es.short}`,
     title: (word) => `Hechizo sencillo para ${word}: un ritual de dos minutos con cosas de casa`,
     lead: (word) => `Un hechizo sencillo para ${word}: magia de verdad que puedes hacer hoy.`,
   },
   sv: {
     board: '278660364383121683',
-    tail: 'Arcana: Real Magic är en app för att lära sig utöva det ockulta, utifrån den historiska traditionen. I App Store och Google Play.',
-    pinTail: 'Arcana: Real Magic, en app för att lära sig utöva det ockulta. I App Store och Google Play.',
+    tail: `${APP_NAME} är en app för att lära sig utöva det ockulta, utifrån den historiska traditionen. ${STORES.sv.long}`,
+    pinTail: `${APP_NAME}, en app för att lära sig utöva det ockulta. ${STORES.sv.short}`,
     title: (word) => `Enkel ritual för ${word}: två minuter, med saker du har hemma`,
     lead: (word) => `En enkel ritual för ${word}: riktig magi du kan göra i dag.`,
   },
   pt: {
     board: '278660364383121684',
-    tail: 'Arcana: Real Magic é um app para aprender a praticar o ocultismo, com base na tradição histórica. Na App Store e no Google Play.',
-    pinTail: 'Arcana: Real Magic, um app para aprender a praticar o ocultismo. Na App Store e no Google Play.',
+    tail: `${APP_NAME} é um app para aprender a praticar o ocultismo, com base na tradição histórica. ${STORES.pt.long}`,
+    pinTail: `${APP_NAME}, um app para aprender a praticar o ocultismo. ${STORES.pt.short}`,
     title: (word) => `Feitiço simples para ${word}: um ritual de dois minutos com coisas de casa`,
     lead: (word) => `Um feitiço simples para ${word}: magia de verdade que você pode fazer hoje.`,
   },
@@ -124,7 +141,7 @@ export const TIKTOK = {
   at: { a: undefined, b: 17, c: 23 },
 };
 
-// Arcana's Instagram account in Buffer (@arcana.realmagic, a business
+// Arcana's Instagram account in Buffer (@naturalmagic.app, a business
 // account, connected 2026-11-30 with Instagram alone, no Facebook
 // Page). It gets ONE slideshow a day: three near-identical posts a day
 // would fill the profile's grid with the same act. The first picture's
@@ -308,8 +325,8 @@ async function main() {
       return due.getTime() - Date.now() > 10 * 60 * 1000 ? due.toISOString() : undefined;
     };
     const credit = lore.credit ? `${lore.credit}.` : '';
-    // The act is Arcana's own and says so, so it is never read as the book's.
-    const actLine = `An act from this, Arcana's own: ${lore.act}`;
+    // The act is the app's own and says so, so it is never read as the book's.
+    const actLine = `An act from this, ${APP_NAME}'s own: ${lore.act}`;
     const words = clean([lore.hook, lore.text, credit, lore.say, actLine]);
     // A pin has room for less: the act stays and the plain-words line gives way first.
     // The quote never goes without its source, so the two are one part.
