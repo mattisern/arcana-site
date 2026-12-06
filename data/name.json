@@ -1,5 +1,5 @@
 {
   "name": "Natural Magic",
-  "listedAs": "Arcana: Real Magic",
-  "about": "The app's name on everything posted outside the app (Mattis, 2026-12-06: 'make all that say Natural Magic'). listedAs is the name the App Store and Google Play still show. While it is set, the last picture of a post and the words under a post say that the stores list the app under that name, so a person who searches a store finds it. scripts/store-name.mjs empties it by itself on the first night both stores show the new name; it can also be emptied by hand."
+  "listedAs": "",
+  "about": "The app's name on everything posted outside the app (Mattis, 2026-12-06: 'make all that say Natural Magic'). listedAs was the name the App Store and Google Play still showed; while it was set, the last picture of a post, the words under a post and two pages said that the stores list the app under that name. Emptied by hand on 2026-12-06 on his word: 'Remove everywhere it says its arcana in stores for now, thats not relevant. we are getting an new build out pretty much right now'. Do not fill it again."
 }
