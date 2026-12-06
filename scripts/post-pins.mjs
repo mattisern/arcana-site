@@ -60,6 +60,12 @@ export const LINK_SITE = 'https://naturalmagic.app';
 // count installs per place (see get/index.html).
 export const appUrl = (source) => `${LINK_SITE}/get/?s=${source}`;
 const POSTED = join(ROOT, 'data', 'pins-posted');
+// PAUSED KINDS (data/paused.json). While "spells" is named there, the
+// day's act is sent nowhere: no pins, no slideshows, no Threads text.
+// The piece from the old books, the real objects and the post that
+// shows the app go out as before.
+const PAUSED_FILE = join(ROOT, 'data', 'paused.json');
+export const paused = (kind) => existsSync(PAUSED_FILE) && Boolean(JSON.parse(readFileSync(PAUSED_FILE, 'utf8'))[kind]);
 
 // Arcana's Pinterest account in Buffer, and its board per language.
 // Ids, not secrets: they do nothing without the key.
@@ -277,6 +283,10 @@ export async function createPost(key, { channelId, text, imageUrls, metadata, du
 async function main() {
   if (process.argv[2] === 'threads') {
     // The day's Threads post, for the morning routine. Nothing is sent.
+    if (paused('spells')) {
+      console.log('NO THREADS POST TODAY (the spells are paused: data/paused.json)');
+      return;
+    }
     const asked = /^\d{4}-\d{2}-\d{2}$/.test(process.argv[3] ?? '') ? new Date(`${process.argv[3]}T12:00:00Z`) : undefined;
     const reading = asked ? todaysAct(asked) : (todaysAct() ?? todaysAct(new Date(Date.now() - 86_400_000)));
     const c = reading ? actCopy(reading, SLIDE_LANG) : undefined;
@@ -291,7 +301,9 @@ async function main() {
   }
   // The act may be missing for a day (the Wizard gave none); the day's
   // piece from the old books still goes out.
-  const reading = todaysAct();
+  const spellsPaused = paused('spells');
+  if (spellsPaused) console.log('the spells are paused (data/paused.json): the day\'s act is not sent');
+  const reading = spellsPaused ? undefined : todaysAct();
   const day = reading?.date ?? new Date().toISOString().slice(0, 10);
 
   mkdirSync(POSTED, { recursive: true });
