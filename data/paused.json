@@ -1,0 +1,8 @@
+{
+  "about": "Kinds of post that are paused. A kind named here is not sent by the nightly job (scripts/post-pins.mjs reads this). The day's act is still fetched and its pictures are still drawn, so taking the entry away starts the posts again the same night. To pause or start a kind, change this file; nothing else.",
+  "spells": {
+    "since": "2026-12-06",
+    "why": "Mattis, 2026-12-06: \"I'm not sure about the daily spells, we can pause them for now.\"",
+    "what": "The day's act everywhere: the four Pinterest pins, TikTok's three slideshows, Instagram's one, and the post in words on Threads."
+  }
+}
