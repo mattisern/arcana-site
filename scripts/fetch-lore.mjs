@@ -27,6 +27,8 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { isDay } from './rotation.mjs';
+
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const LORE = join(ROOT, 'data', 'lore.json');
 const RELAY = process.env.ARCANA_RELAY ?? 'https://arcana-relay.lightly-arcana.workers.dev';
@@ -34,6 +36,10 @@ const RELAY = process.env.ARCANA_RELAY ?? 'https://arcana-relay.lightly-arcana.w
 const text = (value) => (typeof value === 'string' ? value.replace(/\s+/g, ' ').trim() : '');
 
 async function main() {
+  if (!isDay('books')) {
+    console.log('not an old-books day (data/rotation.json): no piece is fetched');
+    return;
+  }
   if (!existsSync(LORE)) {
     console.log('no data/lore.json: nothing to add to');
     return;

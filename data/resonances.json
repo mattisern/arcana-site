@@ -1,0 +1,97 @@
+{
+  "about": [
+    "RESONANCES: one thing and what belongs with it, as a slideshow (scripts/resonance-post.mjs; docs/posts.md rule 21 in the app's repository). Mattis, 2026-12-06: \"I'd like to have resonances, like a color and what that resonates with, a planet and what that resonates with ...\" and \"i think its better with slides, like the first one being / Red / the color of courage, fire ... / Then sliding gives more details on different resonances to red\".",
+    "The items go out in this order, one on each resonance day (data/rotation.json). When the last one has gone out, nothing goes out on those days until one is added.",
+    "ONLY WHAT WAS READ. Every `quote` is copied from the text at `read` (Agrippa, the 1651 English translation, at esotericarchives.com; fetched and read 2026-12-06), letter for letter, with … where words are left out. The editor's notes in square brackets on that page are not Agrippa's and are left out. A `say` is our own plain sentence and is never set in quotation marks. Rows the old books disagree on (Venus and green, Mercury and orange, lapis lazuli: LIBRARY.md in the app's repository) are not used.",
+    "`line` on the first slide and `use` on the last are Natural Magic's own words, not the book's. \"Courage\" for Mars is the app's word; Agrippa says \"boldness\" there and gives courage to the Sun.",
+    "`plain` is the same resonance as a sentence, for the words under the post and for Threads.",
+    "`bg`, `ink` and `mark` are the slide's colours. After changing an item, delete its pictures in resonances/<id>/ and run `node scripts/resonance-post.mjs draw <id>`, then LOOK at them."
+  ],
+  "credit": "Agrippa, Three Books of Occult Philosophy, 1533 (translated by J.F., 1651)",
+  "read": [
+    "http://www.esotericarchives.com/agrippa/agripp1b.htm",
+    "http://www.esotericarchives.com/agrippa/agripp1c.htm"
+  ],
+  "items": [
+    {
+      "id": "red",
+      "name": "Red",
+      "glyph": "♂",
+      "bg": "#A8382E",
+      "ink": "#FBF3EA",
+      "mark": "#FBF3EA",
+      "line": "the colour of courage, fire and iron",
+      "with": "resonates with Mars",
+      "title": "The colour red in magic: its planet, day, metal, stone and animal",
+      "slides": [
+        { "kicker": "Its planet", "big": "Mars", "plain": "Its planet is Mars.", "quote": "“Red colours, and burning, fiery, flaming … resemble Mars.”" },
+        { "kicker": "Its day", "big": "Tuesday", "plain": "Its day is Tuesday.", "say": "The day of Mars. In Spanish it still carries his name: martes." },
+        { "kicker": "Its metal", "big": "Iron", "plain": "Its metal is iron.", "quote": "“Amongst Metals, Iron, and red Brass; and all fiery, red, and sulphureous things.”" },
+        { "kicker": "Its stone", "big": "The bloodstone", "plain": "Its stone is the bloodstone.", "quote": "“Amongst Stones the Diamond, Loadstone, the Blood-stone …”" },
+        { "kicker": "Its animal", "big": "The wolf", "plain": "Its animal is the wolf.", "quote": "“… all such Animals as are warlike, ravenous, bold, and of clear fancy, as the Horse, Mule, Goat, Kid, Wolf …”" }
+      ],
+      "use": "Wear red on a day that asks for courage.",
+      "when": "A Tuesday most of all."
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "glyph": "♃",
+      "bg": "#1F2A52",
+      "ink": "#EEF0F8",
+      "mark": "#D8B778",
+      "line": "the colour of honour, the open air and the oak",
+      "with": "resonates with Jupiter",
+      "title": "The colour blue in magic: its planet, day, stone, tree and bird",
+      "slides": [
+        { "kicker": "Its planet", "big": "Jupiter", "plain": "Its planet is Jupiter.", "quote": "“Saphire, and airy colours … belong to Jupiter.”" },
+        { "kicker": "Its day", "big": "Thursday", "plain": "Its day is Thursday.", "say": "The day of Jupiter. In Spanish it still carries his name: jueves." },
+        { "kicker": "Its stone", "big": "The sapphire", "plain": "Its stone is the sapphire.", "quote": "“Amongst stones, the Hyacinth, Beril, Saphir …”" },
+        { "kicker": "Its tree", "big": "The oak", "plain": "Its tree is the oak.", "quote": "“… those which are called lucky trees, as the Oke …”" },
+        { "kicker": "Its bird", "big": "The eagle", "plain": "Its bird is the eagle.", "quote": "“The Eagle is dedicated to Jupiter, she is the Ensigne of Emperours, and an Embleme of Justice, and Clemency.”" }
+      ],
+      "use": "Wear blue on a day that asks for a generous heart.",
+      "when": "A Thursday most of all."
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "glyph": "♄",
+      "bg": "#0B0A09",
+      "ink": "#EDE9E3",
+      "mark": "#D8B778",
+      "line": "the colour of endurance, earth and lead",
+      "with": "resonates with Saturn",
+      "title": "The colour black in magic: its planet, day, metal, stone and tree",
+      "slides": [
+        { "kicker": "Its planet", "big": "Saturn", "plain": "Its planet is Saturn.", "quote": "“For all colours, black, lucid, earthy, leaden, brown, have relation to Saturne.”" },
+        { "kicker": "Its day", "big": "Saturday", "plain": "Its day is Saturday.", "say": "The day of Saturn. English still carries his name." },
+        { "kicker": "Its metal", "big": "Lead", "plain": "Its metal is lead.", "quote": "“Amongst Metals, Lead, and Gold, by reason of its weight …”" },
+        { "kicker": "Its stone", "big": "The onyx", "plain": "Its stone is the onyx.", "quote": "“Amongst stones, the Onix … and all dark, weighty, earthy things.”" },
+        { "kicker": "Its tree", "big": "The cypress", "plain": "Its tree is the cypress.", "quote": "“… those which bring forth berries of a dark colour, and black fruit, as the black Fig-tree, the Pine-tree, the Cypress-tree …”" }
+      ],
+      "use": "Wear black on a day that asks for endurance.",
+      "when": "A Saturday most of all."
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "glyph": "☉",
+      "bg": "#C6A14A",
+      "ink": "#17130A",
+      "mark": "#17130A",
+      "line": "the colour of glory, flame and the lion",
+      "with": "resonates with the Sun",
+      "title": "The colour gold in magic: its planet, day, metal, flower and animal",
+      "slides": [
+        { "kicker": "Its planet", "big": "The Sun", "plain": "It belongs to the Sun.", "quote": "“Golden, Saffron, purple, and bright colours, resemble the Sun.”" },
+        { "kicker": "Its day", "big": "Sunday", "plain": "Its day is Sunday.", "say": "The day of the Sun. English still carries its name." },
+        { "kicker": "Its metal", "big": "Gold", "plain": "Its metal is gold.", "quote": "“Amongst Metals, Gold by reason of its splendor …”" },
+        { "kicker": "Its flower", "big": "The marigold", "plain": "Its flower is the marigold.", "quote": "“… those are Solary, which turn towards the Sun, as the Marygold …”" },
+        { "kicker": "Its animal", "big": "The lion", "plain": "Its animal is the lion.", "quote": "“… as the Lyon, King of beasts …”" }
+      ],
+      "use": "Wear gold on a day you want to be seen.",
+      "when": "A Sunday most of all."
+    }
+  ]
+}
