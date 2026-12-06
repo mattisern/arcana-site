@@ -424,6 +424,61 @@ function slideHtml({ kicker, big, bigSize, small, smallSize = 34, extraKicker, e
 `;
 }
 
+// THE LAST PICTURE OF EVERY SLIDESHOW: his sentence, then the app's home
+// in a phone (Mattis, 2026-12-06: "can we moving forward include a
+// screenshot of the app (with a phone around it so to say) on the last
+// slide?"). The screen is slides/home-screen.png, a copy of the store's
+// own picture of home (the app repository's
+// store/screenshots/2-today.png), so it is never a screen of something
+// not released; `release-post.mjs draw` takes a newer one by itself.
+// There is no second line under his sentence any more: the screen shows
+// what that line said, and the picture has fewer words. The phone runs
+// off the bottom edge and fades out, so the act on the screen is big
+// enough to read. Without the screen file the picture is his sentence
+// alone, as before.
+export const HOME_SCREEN = join(SLIDES, 'home-screen.png');
+export const LAST_SLIDES = ['app-en.png', 'app-library-en.png', 'app-plain-en.png'].map((f) => join(SLIDES, f));
+export function lastSlideHtml() {
+  if (!existsSync(HOME_SCREEN)) return slideHtml({ big: WHAT_ARCANA_IS, bigSize: 60 });
+  const phone = 640;
+  return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>${FACES()}
+  html, body { width: ${SLIDE.w}px; height: ${SLIDE.h}px; overflow: hidden; }
+  body { display: grid; grid-template-rows: auto auto 1fr; justify-items: center; padding: 84px 96px 0; text-align: center; }
+  h1 { margin-top: 44px; max-width: 880px; font-weight: 400; font-size: 46px; line-height: 1.2; letter-spacing: 0.005em; text-wrap: balance; }
+  .phone { position: relative; margin-top: 64px; width: ${phone}px; height: 1300px; padding: 11px; border-radius: 84px; background: #26221F;
+           box-shadow: inset 0 0 0 1.5px #7A7063, 0 0 0 1px #3A352F; }
+  .screen { width: 100%; height: 100%; border-radius: 74px; overflow: hidden; background: #000; }
+  .screen img { display: block; width: 100%; }
+  .island { position: absolute; left: 50%; top: 27px; width: ${Math.round(phone * 0.27)}px; height: ${Math.round(phone * 0.078)}px; margin-left: -${Math.round(phone * 0.135)}px; border-radius: 40px; background: #000; }
+  .fade { position: absolute; left: 0; right: 0; bottom: 0; height: 330px; background: linear-gradient(to bottom, rgba(11, 10, 9, 0) 0%, #0B0A09 80%); }
+</style>
+</head>
+<body>
+  ${MARK(64)}
+  <h1>${esc(WHAT_ARCANA_IS)}</h1>
+  <div class="phone"><div class="screen"><img src="${pathToFileURL(HOME_SCREEN).href}" alt=""></div><div class="island"></div></div>
+  <div class="fade"></div>
+</body>
+</html>
+`;
+}
+
+/** Draw the last pictures that are not there. Returns how many it drew. */
+export function drawLastSlides({ chrome = findChrome() } = {}) {
+  mkdirSync(SLIDES, { recursive: true });
+  let drawn = 0;
+  for (const out of LAST_SLIDES) {
+    if (existsSync(out)) continue;
+    shoot({ page: lastSlideHtml(), out, w: SLIDE.w, h: SLIDE.h, chrome });
+    drawn += 1;
+  }
+  return drawn;
+}
+
 export function shoot({ page, out, w, h, chrome }) {
   if (!chrome) throw new Error('no Chrome found to draw with (set CHROME_BIN)');
   const work = mkdtempSync(join(tmpdir(), 'arcana-pins-'));
@@ -498,12 +553,7 @@ export function drawSlides({ act, dir = PINS, appDir = SLIDES, chrome = findChro
   mkdirSync(appDir, { recursive: true });
   pages.push({
     out: join(appDir, 'app-en.png'),
-    page: slideHtml({
-      big: WHAT_ARCANA_IS,
-      bigSize: 60,
-      small: STILL_LISTED || 'Each morning it gives you one act like this, for what you want.',
-      smallSize: 38,
-    }),
+    page: lastSlideHtml(),
   });
   let drawn = 0;
   for (const { out, page } of pages) {
@@ -646,12 +696,7 @@ export function drawLore({ item, dir = LORE_PICS, appDir = SLIDES, chrome = find
     },
     {
       out: join(appDir, 'app-library-en.png'),
-      page: slideHtml({
-        big: WHAT_ARCANA_IS,
-        bigSize: 60,
-        small: STILL_LISTED || 'Its library of correspondences is read against the old books, line by line.',
-        smallSize: 38,
-      }),
+      page: lastSlideHtml(),
     },
     {
       out: join(dir, `${item.id}-pin.png`),
