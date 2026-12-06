@@ -1,7 +1,7 @@
 // SEND THE DAY'S PICTURES TO PINTEREST, TIKTOK AND INSTAGRAM, ONCE EACH.
 //
 //   POST_PINS_DRY=1 node scripts/post-pins.mjs   says what would go, sends nothing
-//   node scripts/post-pins.mjs threads           prints the day's Threads post, sends nothing
+//   node scripts/post-pins.mjs threads [day]     prints the day's Threads post, sends nothing
 //
 // For today's act (data/acts/<date>.json, see build-pins.mjs), each
 // language's picture in pins/ is handed to Buffer (the posting tool
@@ -182,6 +182,12 @@ export const instagramWords = (line, tags) => `${/[.!?…”"]$/.test(line) ? li
 // always, the why when there is room (it is about 340 characters, so
 // most days it is left out). A day whose act does not fit gives no
 // text, and the routine posts nothing.
+// WHICH DAY: today's act (UTC), and yesterday's when today's is not
+// written yet. The nightly job often makes the day's act after the
+// routine has run (07:37 UTC on 2026-12-05; the routine runs at
+// 07:30). The text has no line about the sky, so an act that is a day
+// old reads the same. The first line printed is "DAY <date>", so the
+// routine can tell which act it holds; it is not part of the post.
 const THREADS_MAX = 500;
 export function threadsWords(word, c, moment) {
   const squash = (p) => p.replace(/\s+/g, ' ').trim();
@@ -267,10 +273,11 @@ export async function createPost(key, { channelId, text, imageUrls, metadata, du
 async function main() {
   if (process.argv[2] === 'threads') {
     // The day's Threads post, for the morning routine. Nothing is sent.
-    const reading = todaysAct();
+    const asked = /^\d{4}-\d{2}-\d{2}$/.test(process.argv[3] ?? '') ? new Date(`${process.argv[3]}T12:00:00Z`) : undefined;
+    const reading = asked ? todaysAct(asked) : (todaysAct() ?? todaysAct(new Date(Date.now() - 86_400_000)));
     const c = reading ? actCopy(reading, SLIDE_LANG) : undefined;
     const text = c ? threadsWords(qualityWord(c), c, hooksFor(reading).a?.big) : undefined;
-    console.log(text ?? 'NO THREADS POST TODAY');
+    console.log(text ? `DAY ${reading.date}\n${text}` : 'NO THREADS POST TODAY');
     return;
   }
   const key = process.env.BUFFER_API_KEY?.trim();
