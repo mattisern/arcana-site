@@ -45,6 +45,7 @@ import {
   todaysAct,
   todaysLore,
 } from './build-pins.mjs';
+import { isDay } from './rotation.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 // Where the site lives. The pictures a post is made of are fetched
@@ -280,11 +281,39 @@ export async function createPost(key, { channelId, text, imageUrls, metadata, du
   throw new Error(why);
 }
 
+// The piece from the old books as words for Threads: its first line,
+// the quote with its source, the line that turns to the reader. Whole
+// parts only. It is the newest piece in the list, since the morning
+// routine may run before the night's piece is fetched.
+function threadsLore() {
+  const file = join(ROOT, 'data', 'lore.json');
+  if (!existsSync(file)) return undefined;
+  const today = new Date().toISOString().slice(0, 10);
+  const newest = (JSON.parse(readFileSync(file, 'utf8')).items ?? [])
+    .filter((item) => item.act && !item.hold && item.date && item.date <= today && item.hook && item.text && item.say)
+    .sort((a, b) => (a.date < b.date ? 1 : -1))[0];
+  if (!newest) return undefined;
+  const squash = (p) => String(p ?? '').replace(/\s+/g, ' ').trim();
+  const end = `${TARGETS.en.pinTail}\n${appUrl('thread')}`;
+  const room = 500 - [...end].length - 2;
+  let out = squash(newest.hook);
+  const quote = [squash(newest.text), newest.credit ? `${squash(newest.credit)}.` : ''].filter(Boolean).join(' ');
+  for (const part of [quote, squash(newest.say)]) {
+    if ([...out].length + 2 + [...part].length <= room) out = `${out}\n\n${part}`;
+  }
+  return { date: newest.date, text: `${out}\n\n${end}` };
+}
+
 async function main() {
+  if (process.argv[2] === 'threads' && isDay('books')) {
+    const piece = threadsLore();
+    console.log(piece ? `DAY ${piece.date}\n${piece.text}` : 'NO THREADS POST TODAY');
+    return;
+  }
   if (process.argv[2] === 'threads') {
     // The day's Threads post, for the morning routine. Nothing is sent.
-    if (paused('spells')) {
-      console.log('NO THREADS POST TODAY (the spells are paused: data/paused.json)');
+    if (paused('spells') || !isDay('spells')) {
+      console.log('NO THREADS POST TODAY');
       return;
     }
     const asked = /^\d{4}-\d{2}-\d{2}$/.test(process.argv[3] ?? '') ? new Date(`${process.argv[3]}T12:00:00Z`) : undefined;
@@ -384,7 +413,10 @@ async function main() {
   // and Instagram, at hours of its own so it does not sit on top of
   // the day's act. The record's keys are "lore-pin", "lore-tiktok",
   // "lore-instagram".
-  const lore = todaysLore();
+  // ONE KIND A DAY (data/rotation.json): the old books go out on their
+  // own days only.
+  const lore = isDay('books') ? todaysLore() : undefined;
+  if (!isDay('books')) console.log('not an old-books day (data/rotation.json): the piece is not sent');
   if (lore) {
     const pictures = lorePictures(lore);
     const at = (hour) => {

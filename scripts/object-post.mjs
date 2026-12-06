@@ -45,6 +45,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { APP_NAME, esc, FACES, findChrome, MARK, PIN_LANGS, shoot, sizeFor } from './build-pins.mjs';
+import { isDay } from './rotation.mjs';
 import { appUrl, CHANNEL_ID, createPost, fit, INSTAGRAM, instagramWords, isPublic, SITE, TARGETS, TIKTOK } from './post-pins.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -235,6 +236,12 @@ async function send() {
     for (const o of all) for (const s of sendsFor(o, today)) show(o, s);
     return;
   }
+  // ONE KIND A DAY (data/rotation.json): an object goes out on the
+  // object's day only.
+  if (!isDay('object')) {
+    console.log('not an object day (data/rotation.json): nothing is sent');
+    return;
+  }
   mkdirSync(POSTED, { recursive: true });
   // The first object, in the list's order, with a place still to go.
   const next = all.find((o) => sendsFor(o, today).some((s) => !record(o.id).sent[s.name]));
@@ -285,11 +292,34 @@ async function send() {
   }
 }
 
+// The object as words for Threads, on the object's day: the one that
+// went out today, else the next in the list. Sends nothing.
+function threads() {
+  const today = new Date().toISOString().slice(0, 10);
+  const began = (o) => Object.values(record(o.id).sent).map((s) => s.at.slice(0, 10)).sort()[0];
+  const all = objects();
+  const o = isDay('object') ? all.find((x) => began(x) === today) ?? all.find((x) => !began(x)) : undefined;
+  if (!o) {
+    console.log('NO THREADS POST TODAY');
+    return;
+  }
+  const clean = (s) => String(s ?? '').replace(/\s+/g, ' ').trim();
+  const end = `${TARGETS.en.pinTail}\n${appUrl('thread')}`;
+  const room = 500 - [...end].length - 2;
+  let out = clean(o.line);
+  // Not `under`: it credits the photograph, and Threads shows none.
+  for (const part of [clean(o.second)].filter(Boolean)) {
+    if ([...out].length + 2 + [...part].length <= room) out = `${out}\n\n${part}`;
+  }
+  console.log(`DAY ${today}\n${out}\n\n${end}`);
+}
+
 const [, , command, ...rest] = process.argv;
 try {
   if (command === 'draw') draw(rest[0]);
   else if (command === 'send') await send();
-  else console.log('node scripts/object-post.mjs draw [id] | send');
+  else if (command === 'threads') threads();
+  else console.log('node scripts/object-post.mjs draw [id] | send | threads');
 } catch (error) {
   // In the nightly job a failure here must not stop the pages.
   console.error(error.message);

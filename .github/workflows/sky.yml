@@ -151,6 +151,15 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: node scripts/object-post.mjs send
+      # The resonance post: one thing and what belongs with it, on the
+      # resonance days of data/rotation.json (scripts/resonance-post.mjs).
+      # Its pictures are drawn by hand and committed; this only sends. Its
+      # record is data/pins-posted/resonance-<id>.json, committed by the
+      # next step.
+      - name: Send the day's resonance
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: node scripts/resonance-post.mjs send
       - name: Commit what was sent
         run: |
           if [ -d data/pins-posted ]; then git add data/pins-posted; fi

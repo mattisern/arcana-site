@@ -1,0 +1,18 @@
+{
+  "about": [
+    "ONE KIND OF POST A DAY (Mattis, 2026-12-06: \"we dont need one every night, that will get old quick. maybe we can do like one post per day and rotate between books, videos, resonance, etc...?\"). The rule is docs/posts.md rule 20 in the app's repository; change it there first.",
+    "`week` says which kind goes out on which day (UTC). The kinds: `books` (the piece from the old books, scripts/post-pins.mjs), `resonance` (scripts/resonance-post.mjs), `object` (the real object, scripts/object-post.mjs). Each script sends only on its own days (scripts/rotation.mjs).",
+    "`skip` is a list of dates (YYYY-MM-DD) on which no kind goes out by itself: a day Mattis's own video is posted, for one. The post that shows the app (scripts/release-post.mjs) is not in the week: it goes out when a release earns one.",
+    "The daily spells are not a kind here while data/paused.json names them."
+  ],
+  "week": {
+    "mon": "books",
+    "tue": "resonance",
+    "wed": "books",
+    "thu": "resonance",
+    "fri": "object",
+    "sat": "resonance",
+    "sun": "books"
+  },
+  "skip": []
+}
