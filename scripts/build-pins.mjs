@@ -603,6 +603,11 @@ export function lorePictures(item) {
 
 /** Draw an item's pictures that are not there yet. Returns how many it drew. */
 export function drawLore({ item, dir = LORE_PICS, appDir = SLIDES, chrome = findChrome() }) {
+  // TRAP: a hand-made piece in data/lore.json has no `credit`; todaysLore
+  // puts it together from `source` and `where`. Drawn straight from the
+  // file, the pictures lose the author line and the source under the quote
+  // (done by mistake on 2026-12-06 and drawn again the same day).
+  if (item.credit === undefined) throw new Error(`${item.id}: no credit line; take the piece from todaysLore, not from the file`);
   mkdirSync(dir, { recursive: true });
   mkdirSync(appDir, { recursive: true });
   const pages = [
