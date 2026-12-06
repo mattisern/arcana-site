@@ -38,6 +38,11 @@
 //       draws releases/<id>/<n>-<name>.png (1080 x 1350, to swipe),
 //       releases/<id>/pin.png (1000 x 1500) and the last picture,
 //       slides/app-plain-en.png. A picture that exists is left alone.
+//   node scripts/release-post.mjs last
+//       draws only the last picture, when it is missing. The nightly
+//       job runs this: the picture is deleted on the night the stores
+//       take the app's new name (scripts/store-name.mjs), and the
+//       posts that end with it wait until it is there again.
 //   BUFFER_API_KEY=... node scripts/release-post.mjs send
 //       sends every release that has pictures and has not gone out:
 //       a pin on the English board at once, a slideshow to Instagram
@@ -55,7 +60,7 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { esc, FACES, findChrome, MARK, PIN_LANGS, shoot, sizeFor, WHAT_ARCANA_IS } from './build-pins.mjs';
+import { APP_NAME, esc, FACES, findChrome, MARK, PIN_LANGS, shoot, sizeFor, STILL_LISTED, WHAT_ARCANA_IS } from './build-pins.mjs';
 import {
   appUrl,
   CHANNEL_ID,
@@ -83,7 +88,7 @@ const TEXT_MAX = 480;
 const TEXT_MAX_LONG = 1800;
 
 const SHAPES = {
-  slide: { w: 1080, h: 1350, pad: '84px 96px 70px', mark: 64, card: 780, sizes: [[60, 54], [44, 60], [0, 68]], name: 'Arcana' },
+  slide: { w: 1080, h: 1350, pad: '84px 96px 70px', mark: 64, card: 780, sizes: [[60, 54], [44, 60], [0, 68]], name: APP_NAME },
   pin: { w: 1000, h: 1500, pad: '104px 84px 84px', mark: 72, card: 760, sizes: [[60, 56], [44, 62], [0, 70]], name: PIN_LANGS.en.name },
 };
 
@@ -173,18 +178,23 @@ function lastHtml() {
 <style>${FACES()}
   html, body { width: ${d.w}px; height: ${d.h}px; }
   body { display: grid; grid-template-rows: auto 1fr auto; justify-items: center; padding: 110px 104px 84px; text-align: center; }
-  h1 { align-self: center; padding-bottom: 30px; font-weight: 400; font-size: 60px; line-height: 1.14; letter-spacing: 0.005em; text-wrap: balance; }
+  .middle { align-self: center; display: grid; justify-items: center; padding-bottom: 30px; }
+  h1 { font-weight: 400; font-size: 60px; line-height: 1.14; letter-spacing: 0.005em; text-wrap: balance; }
+  .small { margin-top: 52px; font-size: 38px; line-height: 1.42; color: #A5A099; text-wrap: pretty; }
   .foot { display: grid; justify-items: center; gap: 28px; width: 100%; }
   .rule { width: 100%; height: 1px; background: #211E1B; }
-  .wordmark { font-size: 36px; letter-spacing: 0.32em; text-indent: 0.32em; font-variant-caps: all-small-caps; color: #A5A099; }
+  .wordmark { font-size: 32px; letter-spacing: 0.32em; text-indent: 0.32em; font-variant-caps: all-small-caps; color: #A5A099; }
 </style>
 </head>
 <body>
   ${MARK(76)}
-  <h1>${esc(WHAT_ARCANA_IS)}</h1>
+  <div class="middle">
+    <h1>${esc(WHAT_ARCANA_IS)}</h1>
+    ${STILL_LISTED ? `<div class="small">${esc(STILL_LISTED)}</div>` : ''}
+  </div>
   <div class="foot">
     <div class="rule"></div>
-    <div class="wordmark">Arcana</div>
+    <div class="wordmark">${esc(APP_NAME)}</div>
   </div>
 </body>
 </html>
@@ -338,11 +348,20 @@ async function send() {
   }
 }
 
+function drawLast() {
+  const out = join(ROOT, LAST);
+  if (existsSync(out)) return console.log('the last picture is there');
+  mkdirSync(join(ROOT, 'slides'), { recursive: true });
+  shoot({ page: lastHtml(), out, w: SHAPES.slide.w, h: SHAPES.slide.h, chrome: findChrome() });
+  console.log('the last picture was drawn');
+}
+
 const [, , command, ...rest] = process.argv;
 try {
   if (command === 'draw') draw(rest[0], rest[1]);
+  else if (command === 'last') drawLast();
   else if (command === 'send') await send();
-  else console.log('node scripts/release-post.mjs draw <id> <store pictures folder> | send');
+  else console.log('node scripts/release-post.mjs draw <id> <store pictures folder> | last | send');
 } catch (error) {
   // In the nightly job a failure here must not stop the pages.
   console.error(error.message);

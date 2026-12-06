@@ -3,13 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Get Arcana</title>
-<meta name="description" content="Arcana: an app for practicing real magic. For iPhone and Android.">
+<title>Get Natural Magic</title>
+<meta name="description" content="Natural Magic: an app for practicing real magic. For iPhone and Android.">
 <meta name="theme-color" content="#0B0A09">
 <meta name="apple-itunes-app" content="app-id=6791719419">
 <link rel="icon" href="/arcana-icon.png" type="image/png">
 <link rel="canonical" href="https://arcana.lightly.io/get/">
 <!--
+  THE NAME. Outside the app it is Natural Magic since 2026-12-06. The
+  stores were renamed later; while /data/name.json has "listedAs", a
+  small line under the buttons names what the stores still show. It
+  goes away by itself (scripts/store-name.mjs).
+
   ONE LINK FOR BOTH STORES. Everything Arcana posts outside the app
   points here (scripts/post-pins.mjs). An iPhone or iPad is sent on to
   the App Store, an Android phone to Google Play; any other screen sees
@@ -57,6 +62,7 @@
               font-family: Newsreader, Georgia, serif; font-weight: 500; font-size: 13px; letter-spacing: 0.26em;
               text-indent: 0.26em; text-transform: uppercase; }
   .stores a:hover { border-color: #D8B778; color: #D8B778; }
+  .listed { margin: 34px 0 0; font-size: 19px; line-height: 1.4; color: #A5A099; text-wrap: balance; }
 </style>
 </head>
 <body>
@@ -66,12 +72,13 @@
     <g mask="url(#m)"><line x1="24" y1="0" x2="24" y2="48"></line><line x1="0" y1="24" x2="48" y2="24"></line><line x1="12.1" y1="12.1" x2="35.9" y2="35.9"></line><line x1="12.1" y1="35.9" x2="35.9" y2="12.1"></line></g>
     <rect x="20.8" y="20.8" width="6.4" height="6.4" transform="rotate(45 24 24)"></rect>
   </svg>
-  <div class="wordmark">Arcana</div>
+  <div class="wordmark">Natural Magic</div>
   <h1 id="line">An app for practicing real magic.</h1>
   <div class="stores">
     <a id="ios" href="https://apps.apple.com/app/id6791719419">Get it for iPhone</a>
     <a id="android" href="https://play.google.com/store/apps/details?id=io.lightly.arcana">Get it for Android</a>
   </div>
+  <p class="listed" id="listed" hidden></p>
 </main>
 <script>
   (function () {
@@ -80,6 +87,19 @@
       sv: ['En app för att utöva riktig magi.', 'Hämta för iPhone', 'Hämta för Android'],
       pt: ['Um app para praticar magia de verdade.', 'Para iPhone', 'Para Android']
     };
+    var listed = {
+      en: 'In the stores it is still listed as {old}.',
+      es: 'En las tiendas todavía aparece como {old}.',
+      sv: 'I butikerna heter den fortfarande {old}.',
+      pt: 'Nas lojas ainda aparece como {old}.'
+    };
+    fetch('/data/name.json').then(function (r) { return r.json(); }).then(function (n) {
+      if (!n.listedAs) return;
+      var l = (navigator.language || 'en').slice(0, 2).toLowerCase();
+      var p = document.getElementById('listed');
+      p.textContent = (listed[l] || listed.en).replace('{old}', n.listedAs);
+      p.hidden = false;
+    }).catch(function () {});
     document.getElementById('ios').href = IOS_URL;
     document.getElementById('android').href = ANDROID_URL;
     var lang = (navigator.language || 'en').slice(0, 2).toLowerCase();

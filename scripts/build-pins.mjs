@@ -73,6 +73,22 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+
+// THE APP'S NAME, OUTSIDE THE APP: Natural Magic (Mattis, 2026-12-06:
+// "Its decided", and "focus on the outwards marketing stuff and make
+// all that say Natural Magic"). The app and its two store pages were
+// still named "Arcana: Real Magic" that day, and a person who reads
+// "Natural Magic" on a picture and searches a store would find
+// nothing. So while data/name.json has `listedAs`, a post's last
+// picture and the words under a post name that too. The line goes
+// away by itself: scripts/store-name.mjs empties `listedAs` on the
+// first night both stores show the new name, and the three last
+// pictures are drawn again without it.
+const NAMES = JSON.parse(readFileSync(join(ROOT, 'data', 'name.json'), 'utf8'));
+export const APP_NAME = NAMES.name;
+export const LISTED_AS = NAMES.listedAs || '';
+// Only on pictures. The old name is kept on one line.
+export const STILL_LISTED = LISTED_AS ? `For now the stores list it under its old name, ${LISTED_AS.replaceAll(' ', '\u00a0')}.` : '';
 const ACTS = join(ROOT, 'data', 'acts');
 const PINS = join(ROOT, 'pins');
 const FONTS = join(ROOT, 'fonts');
@@ -88,14 +104,16 @@ const FONTS = join(ROOT, 'fonts');
 // whose.
 //
 // A picture that stands alone (a pin) has nothing after it to say
-// what Arcana is, so its one line is the name with "real magic". The
-// phones and the stores are named in the words under the post and on
-// a slideshow's last picture, both of them, never one alone.
+// what the app is, so its one line is the name, which says "magic"
+// itself and is not translated (until 2026-12-06 it was "Arcana" with
+// "real magic" in the picture's language). The phones and the stores
+// are named in the words under the post and on a slideshow's last
+// picture, both of them, never one alone.
 export const PIN_LANGS = {
-  en: { htmlLang: 'en', name: 'Arcana · Real magic' },
-  es: { htmlLang: 'es', name: 'Arcana · Magia de verdad' },
-  sv: { htmlLang: 'sv', name: 'Arcana · Riktig magi' },
-  pt: { htmlLang: 'pt-BR', name: 'Arcana · Magia de verdade' },
+  en: { htmlLang: 'en', name: APP_NAME },
+  es: { htmlLang: 'es', name: APP_NAME },
+  sv: { htmlLang: 'sv', name: APP_NAME },
+  pt: { htmlLang: 'pt-BR', name: APP_NAME },
 };
 
 // The two shapes a picture is drawn in. `act` scales the act's size;
@@ -237,7 +255,7 @@ function paintingHookHtml({ big, small, painting }) {
 <body>
   <div class="art"></div>
   <div class="shade"></div>
-  <div class="brand">${MARK(54)}<div class="caps">Arcana</div></div>
+  <div class="brand">${MARK(54)}<div class="caps">${esc(APP_NAME)}</div></div>
   <div class="low">
     <h1>${esc(big)}</h1>
     ${small ? `<div class="small">${esc(small)}</div>` : ''}
@@ -325,9 +343,10 @@ function html({ lang, c, shape = 'pin' }) {
 // The slideshow's pictures.
 
 const SLIDE = { w: 1080, h: 1350 };
-// His sentence (2026-12-01), with "the" before App Store.
+// His sentence (2026-12-01), with "the" before App Store. Only the
+// app's name in it changed on 2026-12-06, from "Arcana: Real Magic".
 export const WHAT_ARCANA_IS =
-  'If you want to learn how to practice the occult, based on the historical tradition, download Arcana: Real Magic on the App Store or Google Play.';
+  `If you want to learn how to practice the occult, based on the historical tradition, download ${APP_NAME} on the App Store or Google Play.`;
 export const SLIDE_LANG = 'en';
 const SLIDES = join(ROOT, 'slides');
 const HOOKS = join(ROOT, 'data', 'hooks.json');
@@ -369,7 +388,7 @@ export function sizeFor(text, steps) {
   return steps[steps.length - 1][1];
 }
 
-function slideHtml({ kicker, big, bigSize, small, smallSize = 34, extraKicker, extra, name = 'Arcana', w = SLIDE.w, h = SLIDE.h }) {
+function slideHtml({ kicker, big, bigSize, small, smallSize = 34, extraKicker, extra, name = APP_NAME, w = SLIDE.w, h = SLIDE.h }) {
   const font = (file) => pathToFileURL(join(FONTS, file)).href;
   return `<!doctype html>
 <html lang="en">
@@ -497,7 +516,7 @@ export function drawSlides({ act, dir = PINS, appDir = SLIDES, chrome = findChro
     page: slideHtml({
       big: WHAT_ARCANA_IS,
       bigSize: 60,
-      small: 'Each morning it gives you one act like this, for what you want.',
+      small: STILL_LISTED || 'Each morning it gives you one act like this, for what you want.',
       smallSize: 38,
     }),
   });
@@ -631,7 +650,7 @@ export function drawLore({ item, dir = LORE_PICS, appDir = SLIDES, chrome = find
       page: slideHtml({
         big: item.act,
         bigSize: sizeFor(item.act, [[190, 50], [150, 56], [110, 62], [0, 70]]),
-        small: 'The act is Arcana’s own, not the book’s.',
+        small: `The act is ${APP_NAME}’s own, not the book’s.`,
         smallSize: 30,
       }),
     },
@@ -640,7 +659,7 @@ export function drawLore({ item, dir = LORE_PICS, appDir = SLIDES, chrome = find
       page: slideHtml({
         big: WHAT_ARCANA_IS,
         bigSize: 60,
-        small: 'Its library of correspondences is read against the old books, line by line.',
+        small: STILL_LISTED || 'Its library of correspondences is read against the old books, line by line.',
         smallSize: 38,
       }),
     },
@@ -656,7 +675,7 @@ export function drawLore({ item, dir = LORE_PICS, appDir = SLIDES, chrome = find
         bigSize: sizeFor(item.hook, [[60, 76], [40, 88], [0, 100]]),
         small: [item.text, item.credit].filter(Boolean).join(' — '),
         smallSize: sizeFor(item.text, [[190, 28], [120, 31], [0, 34]]),
-        extraKicker: 'Arcana’s own act',
+        extraKicker: `${APP_NAME}’s own act`,
         extra: item.act,
         name: PIN_LANGS.en.name,
       }),

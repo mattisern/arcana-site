@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
-  <title>Arcana — el cielo, día a día</title>
+  <title>Natural Magic — el cielo, día a día</title>
   <link href="https://arcana.lightly.io/es/cielo/"/>
   <link rel="self" href="https://arcana.lightly.io/es/cielo/feed.xml"/>
   <id>https://arcana.lightly.io/es/cielo/</id>
   <updated>2026-12-06T00:00:00Z</updated>
-  <author><name>Arcana</name></author>
+  <author><name>Natural Magic</name></author>
   <entry>
     <title>Haz más agradable una tarea compartida</title>
     <link href="https://arcana.lightly.io/es/cielo/2026-12-06/"/>

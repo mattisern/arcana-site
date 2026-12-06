@@ -44,7 +44,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { esc, FACES, findChrome, MARK, PIN_LANGS, shoot, sizeFor } from './build-pins.mjs';
+import { APP_NAME, esc, FACES, findChrome, MARK, PIN_LANGS, shoot, sizeFor } from './build-pins.mjs';
 import { appUrl, CHANNEL_ID, createPost, fit, INSTAGRAM, instagramWords, isPublic, SITE, TARGETS, TIKTOK } from './post-pins.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -70,7 +70,7 @@ const TEXT_MAX_LONG = 1800;
 // `art` is the tallest a photograph that fills the width may be;
 // `card` is how tall one stands when it is narrower than the picture.
 const SHAPES = {
-  slide: { w: 1080, h: 1350, art: 980, card: 800, side: 88, sizes: [[70, 54], [50, 60], [0, 68]], name: 'Arcana' },
+  slide: { w: 1080, h: 1350, art: 980, card: 800, side: 88, sizes: [[70, 54], [50, 60], [0, 68]], name: APP_NAME },
   pin: { w: 1000, h: 1500, art: 1040, card: 930, side: 80, sizes: [[70, 58], [50, 64], [0, 72]], name: PIN_LANGS.en.name },
 };
 
@@ -142,7 +142,7 @@ function secondHtml(o) {
   h1 { align-self: center; padding-bottom: 30px; font-weight: 400; font-size: ${sizeFor(o.second, [[150, 50], [110, 56], [0, 62]])}px; line-height: 1.2; letter-spacing: 0.005em; text-wrap: pretty; }
   .foot { display: grid; justify-items: center; gap: 28px; width: 100%; }
   .rule { width: 100%; height: 1px; background: #211E1B; }
-  .wordmark { font-size: 36px; letter-spacing: 0.32em; text-indent: 0.32em; font-variant-caps: all-small-caps; color: #A5A099; }
+  .wordmark { font-size: 32px; letter-spacing: 0.32em; text-indent: 0.32em; font-variant-caps: all-small-caps; color: #A5A099; }
 </style>
 </head>
 <body>
@@ -150,7 +150,7 @@ function secondHtml(o) {
   <h1>${esc(o.second)}</h1>
   <div class="foot">
     <div class="rule"></div>
-    <div class="wordmark">Arcana</div>
+    <div class="wordmark">${esc(APP_NAME)}</div>
   </div>
 </body>
 </html>
