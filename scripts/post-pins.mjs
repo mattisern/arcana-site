@@ -1,6 +1,7 @@
 // SEND THE DAY'S PICTURES TO PINTEREST, TIKTOK AND INSTAGRAM, ONCE EACH.
 //
 //   POST_PINS_DRY=1 node scripts/post-pins.mjs   says what would go, sends nothing
+//   node scripts/post-pins.mjs threads           prints the day's Threads post, sends nothing
 //
 // For today's act (data/acts/<date>.json, see build-pins.mjs), each
 // language's picture in pins/ is handed to Buffer (the posting tool
@@ -169,6 +170,33 @@ export const INSTAGRAM = {
 };
 export const instagramWords = (line, tags) => `${/[.!?…”"]$/.test(line) ? line : `${line}.`}\n\n${tags}`;
 
+// THREADS (@naturalmagic.app) IS NOT SENT FROM HERE. Buffer's free plan
+// holds three accounts and all three are used, so the morning routine
+// on Mattis's Mac writes ONE post a day on Threads by hand, in the
+// Claude app's browser (his choice, 2026-12-06). It gets its words
+// from `node scripts/post-pins.mjs threads`. Words only: a link in a
+// Threads post can be pressed, so the post ends with the link. Threads
+// takes 500 characters. It opens at the reader when the day has such a
+// line ("For when you feel boxed in."), the same line as the first
+// picture of slideshow a. The parts are whole and in order: the act
+// always, the why when there is room (it is about 340 characters, so
+// most days it is left out). A day whose act does not fit gives no
+// text, and the routine posts nothing.
+const THREADS_MAX = 500;
+export function threadsWords(word, c, moment) {
+  const squash = (p) => p.replace(/\s+/g, ' ').trim();
+  const end = `${TARGETS.en.pinTail}\n${appUrl('threads')}`;
+  const room = THREADS_MAX - [...end].length - 2;
+  const opens = moment ? `${/[.!?…]$/.test(moment) ? moment : `${moment}.`} ` : '';
+  const lead = `${opens}A spell for ${word}.`;
+  const act = squash(c.act);
+  let out = `${lead}\n\n${act}`;
+  if ([...out].length > room) return undefined;
+  const why = c.why ? squash(c.why) : '';
+  if (why && [...out].length + 2 + [...why].length <= room) out = `${out}\n\n${why}`;
+  return `${out}\n\n${end}`;
+}
+
 // The piece from the old books goes out at these UTC hours (one whose
 // hour has passed goes out at once), with tags of its own.
 const LORE_AT = { instagram: 15, tiktok: 20 };
@@ -237,6 +265,14 @@ export async function createPost(key, { channelId, text, imageUrls, metadata, du
 }
 
 async function main() {
+  if (process.argv[2] === 'threads') {
+    // The day's Threads post, for the morning routine. Nothing is sent.
+    const reading = todaysAct();
+    const c = reading ? actCopy(reading, SLIDE_LANG) : undefined;
+    const text = c ? threadsWords(qualityWord(c), c, hooksFor(reading).a?.big) : undefined;
+    console.log(text ?? 'NO THREADS POST TODAY');
+    return;
+  }
   const key = process.env.BUFFER_API_KEY?.trim();
   if (!key && process.env.POST_PINS_DRY !== '1') {
     console.log('no BUFFER_API_KEY: nothing is posted');
@@ -375,6 +411,8 @@ async function main() {
     for (const send of sends) {
       console.log(`\n[${send.name}]${record[send.name] ? ' (already sent)' : ''} ${send.dueAt ?? 'now'}\n  ${send.pictures.join('\n  ')}\n  ${JSON.stringify(send.metadata)}\n  ${send.text}`);
     }
+    const threads = slideCopy ? threadsWords(qualityWord(slideCopy), slideCopy, hooks.a?.big) : undefined;
+    console.log(`\n[threads] by hand, the morning routine\n${threads ?? 'NO THREADS POST TODAY'}`);
     return;
   }
 
