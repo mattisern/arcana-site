@@ -1,71 +1,71 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>Natural Magic — the sky, day by day</title>
-  <link href="https://arcana.lightly.io/sky/"/>
-  <link rel="self" href="https://arcana.lightly.io/sky/feed.xml"/>
-  <id>https://arcana.lightly.io/sky/</id>
+  <link href="https://naturalmagic.app/sky/"/>
+  <link rel="self" href="https://naturalmagic.app/sky/feed.xml"/>
+  <id>https://naturalmagic.app/sky/</id>
   <updated>2026-12-06T00:00:00Z</updated>
   <author><name>Natural Magic</name></author>
   <entry>
     <title>Make a shared chore nicer</title>
-    <link href="https://arcana.lightly.io/sky/2026-12-06/"/>
-    <id>https://arcana.lightly.io/sky/2026-12-06/</id>
+    <link href="https://naturalmagic.app/sky/2026-12-06/"/>
+    <id>https://naturalmagic.app/sky/2026-12-06/</id>
     <updated>2026-12-06T00:00:00Z</updated>
     <summary>Waning crescent Moon in Scorpio. Make a chore you share a little more pleasant, without taking on anything extra. If you’re clearing up with someone after a meal, keep each other company while you finish rather than turning it into a proper clean of the kitchen.</summary>
   </entry>
   <entry>
     <title>Finish what can be mended</title>
-    <link href="https://arcana.lightly.io/sky/2026-12-05/"/>
-    <id>https://arcana.lightly.io/sky/2026-12-05/</id>
+    <link href="https://naturalmagic.app/sky/2026-12-05/"/>
+    <id>https://naturalmagic.app/sky/2026-12-05/</id>
     <updated>2026-12-05T00:00:00Z</updated>
     <summary>Waning crescent Moon in Scorpio. Finish a repair you’ve already started, and go easy on promising more than you know you can get done. If you’re fixing something for someone, it’s fine to tell them what you’ve managed without saying when the rest will be ready.</summary>
   </entry>
   <entry>
     <title>Smooth things over, promise nothing big</title>
-    <link href="https://arcana.lightly.io/sky/2026-12-04/"/>
-    <id>https://arcana.lightly.io/sky/2026-12-04/</id>
+    <link href="https://naturalmagic.app/sky/2026-12-04/"/>
+    <id>https://naturalmagic.app/sky/2026-12-04/</id>
     <updated>2026-12-04T00:00:00Z</updated>
     <summary>Waning crescent Moon in Libra. Today is good for evening things out with the people around you — hearing someone out, meeting them halfway. Go easy on saying yes to something bigger than you can carry. If you're tempted to promise a lot to settle a disagreement, keep the promise small.</summary>
   </entry>
   <entry>
     <title>Keep to what you already carry</title>
-    <link href="https://arcana.lightly.io/sky/2026-12-03/"/>
-    <id>https://arcana.lightly.io/sky/2026-12-03/</id>
+    <link href="https://naturalmagic.app/sky/2026-12-03/"/>
+    <id>https://naturalmagic.app/sky/2026-12-03/</id>
     <updated>2026-12-03T00:00:00Z</updated>
     <summary>Waning crescent Moon in Libra. Keep today to what you've already taken on, and do that part well — that's where the day rewards you. Go easy on promising more than you can carry. If someone asks you for something big, tell them you'll give an answer tomorrow.</summary>
   </entry>
   <entry>
     <title>Sort the small practical things</title>
-    <link href="https://arcana.lightly.io/sky/2026-12-02/"/>
-    <id>https://arcana.lightly.io/sky/2026-12-02/</id>
+    <link href="https://naturalmagic.app/sky/2026-12-02/"/>
+    <id>https://naturalmagic.app/sky/2026-12-02/</id>
     <updated>2026-12-02T00:00:00Z</updated>
     <summary>Waning crescent Moon in Virgo. A good day to tidy up the small practical matters you've been stepping over — the repair, the errand, the phone call you keep putting off. Go easy on big plans and grand ideas today; they'll want more than the day can hold. Keep it modest and you'll get a surprising amount done.</summary>
   </entry>
   <entry>
     <title>Finish the small practical thing</title>
-    <link href="https://arcana.lightly.io/sky/2026-12-01/"/>
-    <id>https://arcana.lightly.io/sky/2026-12-01/</id>
+    <link href="https://naturalmagic.app/sky/2026-12-01/"/>
+    <id>https://naturalmagic.app/sky/2026-12-01/</id>
     <updated>2026-12-01T00:00:00Z</updated>
     <summary>Last Quarter Moon in Virgo. Today holds steady for finishing something small and practical you've let sit — a repair, a tidy corner, the bill you keep moving down the list. Go easy on expecting it to move fast; take it at the pace it wants and it will hold.</summary>
   </entry>
   <entry>
     <title>Do it the slow, thorough way</title>
-    <link href="https://arcana.lightly.io/sky/2026-11-30/"/>
-    <id>https://arcana.lightly.io/sky/2026-11-30/</id>
+    <link href="https://naturalmagic.app/sky/2026-11-30/"/>
+    <id>https://naturalmagic.app/sky/2026-11-30/</id>
     <updated>2026-11-30T00:00:00Z</updated>
     <summary>Waning gibbous Moon in Leo. Today rewards doing one thing properly and slowly — the half-finished job at home, the task you've been doing in a rush. Give it the extra hour. Go easy on wanting a quick result or a quick yes; pushing for speed is what spoils it.</summary>
   </entry>
   <entry>
     <title>Finish steady work, skip the big ask</title>
-    <link href="https://arcana.lightly.io/sky/2026-11-29/"/>
-    <id>https://arcana.lightly.io/sky/2026-11-29/</id>
+    <link href="https://naturalmagic.app/sky/2026-11-29/"/>
+    <id>https://naturalmagic.app/sky/2026-11-29/</id>
     <updated>2026-11-29T00:00:00Z</updated>
     <summary>Waning gibbous Moon in Leo. Today holds up well for the steady, patient part of things — carrying on with what's already begun, keeping a promise, putting a bit aside. Go easy on pressing anyone for a big decision; if you're hoping someone will finally commit, let the asking wait a day.</summary>
   </entry>
   <entry>
     <title>Ask a kind favour today</title>
-    <link href="https://arcana.lightly.io/sky/2026-11-28/"/>
-    <id>https://arcana.lightly.io/sky/2026-11-28/</id>
+    <link href="https://naturalmagic.app/sky/2026-11-28/"/>
+    <id>https://naturalmagic.app/sky/2026-11-28/</id>
     <updated>2026-11-28T00:00:00Z</updated>
     <summary>Waning gibbous Moon in Leo. A good day to ask for something pleasant from someone who likes you, and to do the steady work you already know how to do. Go easy on trying to hurry an answer out of anyone, since the day rewards patience more than pressing.</summary>
   </entry>
