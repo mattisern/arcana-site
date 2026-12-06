@@ -119,8 +119,8 @@ export const PIN_LANGS = {
 // The two shapes a picture is drawn in. `act` scales the act's size;
 // the rest are pixels.
 export const SHAPES = {
-  pin: { w: 1000, h: 1500, pad: '150px 104px 120px', act: 1, why: 34, gap: 64, kicker: 72, mark: 84, wordmark: 32 },
-  instagram: { w: 1080, h: 1350, pad: '96px 104px 80px', act: 0.9, why: 32, gap: 44, kicker: 52, mark: 76, wordmark: 30 },
+  pin: { w: 1000, h: 1500, pad: '150px 104px 120px', act: 1, why: 34, gap: 64, kicker: 72, mark: 84 },
+  instagram: { w: 1080, h: 1350, pad: '96px 104px 80px', act: 0.9, why: 32, gap: 44, kicker: 52, mark: 76 },
 };
 // Instagram is one account, so one language.
 export const INSTAGRAM_LANG = 'en';
@@ -208,7 +208,6 @@ function paintingPinHtml({ lang, c, painting }) {
   .why { margin-top: 36px; padding-top: 30px; border-top: 1px solid #211E1B; width: 100%;
          font-size: ${Math.round(33 * tight)}px; line-height: 1.42; color: #A5A099; text-wrap: pretty; }
   .foot { display: grid; justify-items: center; gap: 16px; width: 100%; }
-  .wordmark { font-size: 30px; letter-spacing: 0.32em; text-indent: 0.32em; font-variant-caps: all-small-caps; color: #A5A099; }
   .credit { font-size: 12px; letter-spacing: 0.16em; text-indent: 0.16em; line-height: 1.5; color: #57534E; text-wrap: balance; }
 </style>
 </head>
@@ -221,7 +220,7 @@ function paintingPinHtml({ lang, c, painting }) {
       <div class="why">${esc(c.why)}</div>
     </div>
     <div class="foot">
-      <div class="wordmark">${esc(PIN_LANGS[lang].name)}</div>
+      ${MARK(44)}
       <div class="credit caps">${esc(painting.credit)}</div>
     </div>
   </div>
@@ -234,7 +233,7 @@ function paintingPinHtml({ lang, c, painting }) {
 // top four fifths and fades to the page under it, with the line set
 // low, over the fade. (Filling the whole picture put the lower half of
 // every painting under the words, and many keep their people there.)
-// A shade under the name at the top, so it reads on a bright sky.
+// A shade under the mark at the top, so it shows on a bright sky.
 function paintingHookHtml({ big, small, painting }) {
   return `<!doctype html>
 <html lang="en">
@@ -255,7 +254,7 @@ function paintingHookHtml({ big, small, painting }) {
 <body>
   <div class="art"></div>
   <div class="shade"></div>
-  <div class="brand">${MARK(54)}<div class="caps">${esc(APP_NAME)}</div></div>
+  <div class="brand">${MARK(54)}</div>
   <div class="low">
     <h1>${esc(big)}</h1>
     ${small ? `<div class="small">${esc(small)}</div>` : ''}
@@ -312,9 +311,6 @@ function html({ lang, c, shape = 'pin' }) {
   h1 { font-weight: 400; font-size: ${Math.round(actSize(c.act) * d.act * (tight < 1 ? 0.92 : 1))}px; line-height: 1.16; letter-spacing: 0.005em; text-wrap: balance; }
   .why { margin-top: ${d.gap}px; padding-top: ${d.gap - 8}px; border-top: 1px solid #211E1B; width: 100%;
          font-size: ${Math.round(d.why * tight)}px; line-height: 1.42; color: #A5A099; text-wrap: pretty; }
-  .foot { display: grid; justify-items: center; gap: 30px; width: 100%; }
-  .rule { width: 100%; height: 1px; background: #211E1B; }
-  .wordmark { font-size: ${d.wordmark}px; letter-spacing: 0.32em; text-indent: 0.32em; font-variant-caps: all-small-caps; color: #A5A099; }
 </style>
 </head>
 <body>
@@ -329,10 +325,6 @@ function html({ lang, c, shape = 'pin' }) {
   <div class="middle">
     <h1>${esc(c.act)}</h1>
     <div class="why">${esc(c.why)}</div>
-  </div>
-  <div class="foot">
-    <div class="rule"></div>
-    <div class="wordmark">${esc(PIN_LANGS[lang].name)}</div>
   </div>
 </body>
 </html>
@@ -388,7 +380,7 @@ export function sizeFor(text, steps) {
   return steps[steps.length - 1][1];
 }
 
-function slideHtml({ kicker, big, bigSize, small, smallSize = 34, extraKicker, extra, name = APP_NAME, w = SLIDE.w, h = SLIDE.h }) {
+function slideHtml({ kicker, big, bigSize, small, smallSize = 34, extraKicker, extra, w = SLIDE.w, h = SLIDE.h }) {
   const font = (file) => pathToFileURL(join(FONTS, file)).href;
   return `<!doctype html>
 <html lang="en">
@@ -411,9 +403,6 @@ function slideHtml({ kicker, big, bigSize, small, smallSize = 34, extraKicker, e
   .extra { margin-top: 46px; padding-top: 38px; border-top: 1px solid #211E1B; width: 100%; display: grid; justify-items: center; gap: 18px; }
   .extra .kicker { margin-top: 0; font-size: 20px; }
   .extra .line { font-size: 34px; line-height: 1.36; color: #EDE9E3; text-wrap: balance; }
-  .foot { display: grid; justify-items: center; gap: 28px; width: 100%; }
-  .rule { width: 100%; height: 1px; background: #211E1B; }
-  .wordmark { font-size: ${name.length > 8 ? 32 : 36}px; letter-spacing: 0.32em; text-indent: 0.32em; font-variant-caps: all-small-caps; color: #A5A099; }
 </style>
 </head>
 <body>
@@ -429,10 +418,6 @@ function slideHtml({ kicker, big, bigSize, small, smallSize = 34, extraKicker, e
     <h1>${esc(big)}</h1>
     ${small ? `<div class="small">${esc(small)}</div>` : ''}
     ${extra ? `<div class="extra"><div class="kicker">${esc(extraKicker)}</div><div class="line">${esc(extra)}</div></div>` : ''}
-  </div>
-  <div class="foot">
-    <div class="rule"></div>
-    <div class="wordmark">${esc(name)}</div>
   </div>
 </body>
 </html>
@@ -677,7 +662,6 @@ export function drawLore({ item, dir = LORE_PICS, appDir = SLIDES, chrome = find
         smallSize: sizeFor(item.text, [[190, 28], [120, 31], [0, 34]]),
         extraKicker: `${APP_NAME}’s own act`,
         extra: item.act,
-        name: PIN_LANGS.en.name,
       }),
     },
   ];

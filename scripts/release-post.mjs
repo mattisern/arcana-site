@@ -60,7 +60,7 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { APP_NAME, esc, FACES, findChrome, MARK, PIN_LANGS, shoot, sizeFor, STILL_LISTED, WHAT_ARCANA_IS } from './build-pins.mjs';
+import { esc, FACES, findChrome, MARK, shoot, sizeFor, STILL_LISTED, WHAT_ARCANA_IS } from './build-pins.mjs';
 import {
   appUrl,
   CHANNEL_ID,
@@ -88,8 +88,8 @@ const TEXT_MAX = 480;
 const TEXT_MAX_LONG = 1800;
 
 const SHAPES = {
-  slide: { w: 1080, h: 1350, pad: '84px 96px 70px', mark: 64, card: 780, sizes: [[60, 54], [44, 60], [0, 68]], name: APP_NAME },
-  pin: { w: 1000, h: 1500, pad: '104px 84px 84px', mark: 72, card: 760, sizes: [[60, 56], [44, 62], [0, 70]], name: PIN_LANGS.en.name },
+  slide: { w: 1080, h: 1350, pad: '84px 96px 70px', mark: 64, card: 780, sizes: [[60, 54], [44, 60], [0, 68]] },
+  pin: { w: 1000, h: 1500, pad: '104px 84px 84px', mark: 72, card: 760, sizes: [[60, 56], [44, 62], [0, 70]] },
 };
 
 function releases() {
@@ -145,8 +145,6 @@ function screenHtml({ line, file, from = 0, to = 1, shape }) {
   .fade.top { top: 0; background: linear-gradient(180deg, rgba(11,10,9,1), rgba(11,10,9,0)); }
   .fade.bottom { bottom: 0; background: linear-gradient(0deg, rgba(11,10,9,1), rgba(11,10,9,0)); }
   .foot { display: grid; justify-items: center; gap: 26px; width: 100%; }
-  .rule { width: 100%; height: 1px; background: #211E1B; }
-  .wordmark { font-size: ${d.name.length > 8 ? 32 : 36}px; letter-spacing: 0.32em; text-indent: 0.32em; font-variant-caps: all-small-caps; color: #A5A099; }
 </style>
 </head>
 <body>
@@ -156,10 +154,6 @@ function screenHtml({ line, file, from = 0, to = 1, shape }) {
     <img src="${pathToFileURL(file).href}" alt="">
     ${from > 0 ? '<div class="fade top"></div>' : ''}
     ${to < 1 ? '<div class="fade bottom"></div>' : ''}
-  </div>
-  <div class="foot">
-    <div class="rule"></div>
-    <div class="wordmark">${esc(d.name)}</div>
   </div>
 </body>
 </html>
@@ -182,8 +176,6 @@ function lastHtml() {
   h1 { font-weight: 400; font-size: 60px; line-height: 1.14; letter-spacing: 0.005em; text-wrap: balance; }
   .small { margin-top: 52px; font-size: 38px; line-height: 1.42; color: #A5A099; text-wrap: pretty; }
   .foot { display: grid; justify-items: center; gap: 28px; width: 100%; }
-  .rule { width: 100%; height: 1px; background: #211E1B; }
-  .wordmark { font-size: 32px; letter-spacing: 0.32em; text-indent: 0.32em; font-variant-caps: all-small-caps; color: #A5A099; }
 </style>
 </head>
 <body>
@@ -191,10 +183,6 @@ function lastHtml() {
   <div class="middle">
     <h1>${esc(WHAT_ARCANA_IS)}</h1>
     ${STILL_LISTED ? `<div class="small">${esc(STILL_LISTED)}</div>` : ''}
-  </div>
-  <div class="foot">
-    <div class="rule"></div>
-    <div class="wordmark">${esc(APP_NAME)}</div>
   </div>
 </body>
 </html>
