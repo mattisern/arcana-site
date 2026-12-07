@@ -1,14 +1,17 @@
-// THE DOWNLOAD PAGE'S PREVIEW PICTURE: get/preview.png, 1200 x 630.
+// THE FRONT PAGE'S PREVIEW PICTURE: preview.png, 1200 x 630.
 //
 //   node scripts/get-preview.mjs
 //
-// When a link to /get/ is posted on Threads, in a message or anywhere
-// else that shows a card for a link, this is the picture on the card
-// (Mattis, 2026-12-06: "add a preview picture to the download page").
-// It shows what the page itself shows: the mark, the name, and the
-// page's one line. It does NOT carry the line about the stores' old
-// name: that line ends by itself, and a standing picture would keep
-// it.
+// When a link to the site is posted on Threads, in a message or
+// anywhere else that shows a card for a link, this is the picture on
+// the card (Mattis, 2026-12-06: "add a preview picture to the download
+// page"; since 2026-12-07 the front page is that page, and every link
+// posted outside the app points to it). It shows the mark, the name,
+// and one line that says what a person learns. get/preview.png is the
+// same drawing, kept as a file because cards already made point to
+// it; this script no longer writes it. It does NOT carry the line
+// about the stores' old name: that line ends by itself, and a standing
+// picture would keep it.
 //
 // Drawn once and kept. After changing the name (data/name.json) or the
 // line below, run this again and commit the picture. Places that show
@@ -19,12 +22,11 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { APP_NAME, findChrome, shoot } from './build-pins.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const OUT = join(ROOT, 'get', 'preview.png');
+const OUT = join(ROOT, 'preview.png');
 const W = 1200;
 const H = 630;
-// The same line as the page shows under the name (get/index.html,
-// #line), set on two lines (2026-12-07). At 75px the longer line
-// leaves 128px at each side.
+// Set on two lines (2026-12-07). At 75px the longer line leaves 128px
+// at each side.
 const LINE = ['Learn the craft of resonance,', 'alchemy, dreams, and movement.'];
 const WHERE = 'For iPhone and Android';
 

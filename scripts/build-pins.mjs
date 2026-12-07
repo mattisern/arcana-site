@@ -79,7 +79,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 // everything"). It is read from data/name.json, `name`. After changing
 // it there, draw the standing pictures that carry it again: the three
 // last pictures, each old-books piece's act and pin picture, and
-// get/preview.png.
+// preview.png (scripts/get-preview.mjs).
 // `listedAs` in that file is empty and stays empty (his word,
 // 2026-12-06): no post, picture or page says what a store shows. The
 // code below that reads it does nothing while it is empty.
