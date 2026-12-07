@@ -73,7 +73,7 @@ jobs:
       # is posted.
       - name: Fetch the day's piece from the old books
         run: node scripts/fetch-lore.mjs
-      # Outside the app the name is Natural Magic. Until both stores show
+      # Outside the app the name is Practicing Magic. Until both stores show
       # that name, posts also name the one the stores still list. This
       # looks at the stores and drops that line by itself when they have
       # changed (scripts/store-name.mjs). It never fails the job.

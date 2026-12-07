@@ -74,16 +74,15 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
-// THE APP'S NAME, OUTSIDE THE APP: Natural Magic (Mattis, 2026-12-06:
-// "Its decided", and "focus on the outwards marketing stuff and make
-// all that say Natural Magic"). The app and its two store pages were
-// still named "Arcana: Real Magic" that day, and a person who reads
-// "Natural Magic" on a picture and searches a store would find
-// nothing. So while data/name.json has `listedAs`, a post's last
-// picture and the words under a post name that too. The line goes
-// away by itself: scripts/store-name.mjs empties `listedAs` on the
-// first night both stores show the new name, and the three last
-// pictures are drawn again without it.
+// THE APP'S NAME, OUTSIDE THE APP: Practicing Magic (Mattis,
+// 2026-12-07: "Lets go with Practicing Magic for now", then "Rename
+// everything"). It is read from data/name.json, `name`. After changing
+// it there, draw the standing pictures that carry it again: the three
+// last pictures, each old-books piece's act and pin picture, and
+// get/preview.png.
+// `listedAs` in that file is empty and stays empty (his word,
+// 2026-12-06): no post, picture or page says what a store shows. The
+// code below that reads it does nothing while it is empty.
 const NAMES = JSON.parse(readFileSync(join(ROOT, 'data', 'name.json'), 'utf8'));
 export const APP_NAME = NAMES.name;
 export const LISTED_AS = NAMES.listedAs || '';
@@ -336,7 +335,7 @@ function html({ lang, c, shape = 'pin' }) {
 
 const SLIDE = { w: 1080, h: 1350 };
 // His sentence (2026-12-01), with "the" before App Store. Only the
-// app's name in it changed on 2026-12-06, from "Arcana: Real Magic".
+// app's name in it has changed since; it is read from data/name.json.
 export const WHAT_ARCANA_IS =
   `If you want to learn how to practice the occult, based on the historical tradition, download ${APP_NAME} on the App Store or Google Play.`;
 export const SLIDE_LANG = 'en';

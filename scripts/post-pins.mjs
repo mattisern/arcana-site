@@ -79,11 +79,9 @@ export const CHANNEL_ID = '6b0d338c8541f09ecbf30e98';
 // most people who see a post have never heard of it (Mattis,
 // 2026-12-01; the rules for posts are in the app's repository,
 // docs/posts.md).
-// THE NAME (2026-12-06): Natural Magic. While the stores still list
-// the app under its old name (data/name.json, `listedAs`), the tail
-// says so in the same sentence that names the stores; see the top of
-// build-pins.mjs. With `listedAs` empty the tail ends as it always
-// did.
+// THE NAME: Practicing Magic since 2026-12-07, read from
+// data/name.json; see the top of build-pins.mjs. `listedAs` there is
+// empty and stays empty, so the tail ends as it always did.
 const stores = (plain, long, short) => ({
   long: LISTED_AS ? long.replace('{old}', LISTED_AS) : plain,
   short: LISTED_AS ? short.replace('{old}', LISTED_AS) : plain,
