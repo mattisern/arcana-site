@@ -22,8 +22,10 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'get', 'preview.png');
 const W = 1200;
 const H = 630;
-// The same line as the page's heading (get/index.html, #line).
-const LINE = 'An app for practicing real magic.';
+// The same line as the page shows under the name (get/index.html,
+// #line), set on two lines (2026-12-07). At 75px the longer line
+// leaves 128px at each side.
+const LINE = ['Learn the craft of resonance,', 'alchemy, dreams, and movement.'];
 const WHERE = 'For iPhone and Android';
 
 const font = (file) => pathToFileURL(join(ROOT, 'fonts', file)).href;
@@ -40,7 +42,7 @@ const html = `<!doctype html>
          display: grid; align-content: center; justify-items: center; text-align: center; }
   .wordmark { margin-top: 30px; font-size: 30px; letter-spacing: 0.32em; text-indent: 0.32em;
               font-variant-caps: all-small-caps; color: #A5A099; }
-  h1 { margin-top: 26px; font-weight: 400; font-size: 76px; line-height: 1.1; }
+  h1 { margin-top: 26px; font-weight: 400; font-size: 75px; line-height: 1.1; white-space: nowrap; }
   .where { margin-top: 44px; font-family: Newsreader, Georgia, serif; font-weight: 500; font-size: 19px;
            letter-spacing: 0.26em; text-indent: 0.26em; text-transform: uppercase; color: #D8B778; }
 </style>
@@ -52,7 +54,7 @@ const html = `<!doctype html>
     <rect x="20.8" y="20.8" width="6.4" height="6.4" transform="rotate(45 24 24)"></rect>
   </svg>
   <div class="wordmark">${APP_NAME}</div>
-  <h1>${LINE}</h1>
+  <h1>${LINE.join('<br>')}</h1>
   <div class="where">${WHERE}</div>
 </body>
 </html>`;
