@@ -12,13 +12,16 @@
 <meta property="og:site_name" content="Practicing Magic">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://practicingmagic.app/">
-<meta property="og:image" content="https://practicingmagic.app/icon-1024.png">
-<meta property="og:image:alt" content="Practicing Magic’s gold mark on black">
-<meta name="twitter:card" content="summary">
+<!-- The card a link to this page gets (Threads, messages). The picture is drawn by scripts/get-preview.mjs. -->
+<meta property="og:image" content="https://practicingmagic.app/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Practicing Magic. Learn the craft of resonance, alchemy, dreams, and movement. For iPhone and Android.">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Practicing Magic">
 <meta name="twitter:description" content="Learn the craft of resonance, alchemy, dreams, and movement. An app for iPhone and Android.">
-<meta name="twitter:image" content="https://practicingmagic.app/icon-1024.png">
-<meta name="twitter:image:alt" content="Practicing Magic’s gold mark on black">
+<meta name="twitter:image" content="https://practicingmagic.app/preview.png">
+<meta name="twitter:image:alt" content="Practicing Magic. Learn the craft of resonance, alchemy, dreams, and movement. For iPhone and Android.">
 <link rel="icon" href="/icon-1024.png" type="image/png">
 <!--
   THE TITLE is the name alone (Mattis, 2026-12-07), and the
@@ -41,7 +44,51 @@
   for their font (display=block, never a stand-in face) and the whole
   page fades in once the font is there. With scripts off the page is
   simply shown.
+
+  ONE LINK FOR BOTH STORES (2026-12-07). Everything posted outside the
+  app links to this page with the short name of the place it was
+  posted: /?s=pin-en, /?s=mail, /?s=thread (scripts/post-pins.mjs). A
+  phone that arrives with such a name is sent on to its store: an
+  iPhone or iPad to the App Store, an Android phone to Google Play. A
+  computer, and any visitor with no name in the address, sees this
+  page and is sent nowhere.
+
+  WHERE AN INSTALL CAME FROM. The name is handed on to the store,
+  which counts installs per name: Google Play as the install referrer,
+  the App Store as the campaign (ct). The App Store only counts a
+  campaign when the link also carries the provider number (pt); until
+  PT below is filled in, iPhone installs are not split by place. With
+  a name in the address, the store links on this page carry it too
+  (the script at the end), so a visitor on a computer is counted as
+  well. Nothing about the visitor is kept here: the page has no
+  counter and sets no cookie.
+
+  A PHONE THAT IS SENT ON sees black, not this page. The one style
+  line above the script is there for that. Chrome stops reading the
+  page the moment it is sent on (tried 2026-12-07). For a browser that
+  reads on, the fade waits 2.5 seconds, so the page comes only if the
+  phone is still here.
 -->
+<style>html { background: #070605; }</style>
+<script>
+  var PT = ''; // The App Store provider number, from App Store Connect.
+  var SENT_ON = false;
+  var STORE = (function () {
+    var m = /[?&]s=([a-z0-9-]{1,30})(?:&|$)/.exec(location.search);
+    if (!m) return null;
+    var source = m[1];
+    var urls = {
+      ios: 'https://apps.apple.com/app/id6791719419?mt=8&ct=' + source + (PT ? '&pt=' + PT : ''),
+      android: 'https://play.google.com/store/apps/details?id=io.lightly.arcana&referrer=' +
+        encodeURIComponent('utm_source=' + source + '&utm_medium=social&utm_campaign=arcana')
+    };
+    var ua = navigator.userAgent || '';
+    var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    if (ios) { SENT_ON = true; location.replace(urls.ios); }
+    else if (/Android/.test(ua)) { SENT_ON = true; location.replace(urls.android); }
+    return urls;
+  })();
+</script>
 <script>document.documentElement.className = 'js';</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -288,6 +335,14 @@
     var shown = false;
     function show() { if (!shown) { shown = true; document.documentElement.className = 'js ready'; } }
     setTimeout(show, 2500);
+    if (STORE) {
+      var links = document.querySelectorAll('a.nm-store');
+      for (var i = 0; i < links.length; i++) {
+        if (links[i].href.indexOf('apps.apple.com') > -1) links[i].href = STORE.ios;
+        else if (links[i].href.indexOf('play.google.com') > -1) links[i].href = STORE.android;
+      }
+    }
+    if (SENT_ON) return;
     if (!document.fonts || !document.fonts.load) return show();
     Promise.all([
       document.fonts.load("400 1em 'Cormorant Garamond'"),

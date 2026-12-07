@@ -8,9 +8,10 @@
 // Arcana's Pinterest account is connected to), which publishes it at
 // once to that language's board. The words under the pin are the
 // act and its Why (the piece of magic it teaches), then what the Wizard
-// said of that day's sky. A tap on the pin opens
-// /get/, which sends an iPhone to the App Store and an Android phone
-// to Google Play. The English picture also goes to Arcana's TikTok as a
+// said of that day's sky. A tap on the pin opens the front page with
+// the pin's place in the address (/?s=pin-en), which sends an iPhone
+// to the App Store and an Android phone to Google Play. The English
+// picture also goes to Arcana's TikTok as a
 // photo post, and, in Instagram's own shape, to Arcana's Instagram.
 //
 // ONCE: data/pins-posted/<date>.json records what Buffer accepted, per
@@ -52,15 +53,16 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 // from here, and nobody sees this address.
 export const SITE = 'https://arcana.lightly.io';
 // THE LINK PEOPLE SEE is practicingmagic.app (since 2026-12-07). That
-// address shows this site's download page itself, it does not
-// redirect there: Pinterest can block a pin whose link redirects. The
+// address shows this site's pages itself, it does not redirect to
+// them: Pinterest can block a pin whose link redirects. The
 // small Worker that does it is in the app's repository,
 // relay/naturalmagic-redirect; it shows the same pages under
 // naturalmagic.app too.
 export const LINK_SITE = 'https://practicingmagic.app';
-// One link for both stores; `s` names the place, so the stores can
-// count installs per place (see get/index.html).
-export const appUrl = (source) => `${LINK_SITE}/get/?s=${source}`;
+// One link for both stores: the front page; `s` names the place, so
+// the stores can count installs per place (see the top of index.html).
+// The address /get/?s=… answers too and passes on to this one.
+export const appUrl = (source) => `${LINK_SITE}/?s=${source}`;
 const POSTED = join(ROOT, 'data', 'pins-posted');
 // PAUSED KINDS (data/paused.json). While "spells" is named there, the
 // day's act is sent nowhere: no pins, no slideshows, no Threads text.
