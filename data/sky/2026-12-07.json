@@ -2,7 +2,7 @@
   "version": 2,
   "date": "2026-12-07",
   "snapshotAt": "2026-12-07T12:00:00.000Z",
-  "generatedAt": "2026-12-06T00:06:01.254Z",
+  "generatedAt": "2026-12-07T14:11:51.294Z",
   "model": "openai/gpt-6.2-sol",
   "facts": {
     "date": "2026-12-07",
@@ -158,32 +158,32 @@
   },
   "copy": {
     "en": {
-      "headline": "Help without promising more",
-      "moon": "Waning crescent Moon in Scorpio.",
+      "headline": "Keep your favours manageable",
+      "moon": "We have a shrinking Moon on its last day in Scorpio before Sagittarius. Scorpio is firm and private, better for finishing chores quietly than taking on more.",
       "situation": "The Moon in Scorpio is at odds with Jupiter in Leo. Venus in Scorpio works easily with Mars in Virgo.",
-      "meaning": "Finish the help you’ve already offered before you promise any more. If you’re doing someone a favour and you see another way you could lend a hand, you don’t have to offer that too just because you’ve thought of it.",
-      "practice": "Why: The waning Moon in Scorpio is at odds with Jupiter in Leo, so generosity can overreach. Venus in Scorpio works easily with Mars in Virgo, favouring practical kindness."
+      "meaning": "Offer the help you know you can give, rather than promising to take care of the whole thing. If you’re lending someone a hand, it’s all right to say what you can do and leave it at that.",
+      "practice": "Why: The Scorpio Moon is at odds with Jupiter in Leo, which can stretch a promise. Venus in Scorpio works easily with Mars in Virgo, favouring practical kindness."
     },
     "es": {
-      "headline": "Ayuda sin prometer más",
-      "moon": "Luna menguante en Escorpio.",
-      "situation": "La Luna en Escorpio está en tensión con Júpiter en Leo. Venus en Escorpio se lleva bien con Marte en Virgo.",
-      "meaning": "Termina de prestar la ayuda que ya ofreciste antes de prometer más. Si le estás haciendo un favor a alguien y se te ocurre otra forma de echarle una mano, no tienes por qué ofrecerte también solo porque se te haya ocurrido.",
-      "practice": "Por qué: La Luna menguante en Escorpio choca con Júpiter en Leo: la generosidad puede excederse. Venus en Escorpio se lleva bien con Marte en Virgo y favorece la ayuda práctica."
+      "headline": "Ofrece la ayuda que puedas dar",
+      "moon": "Tenemos la Luna menguante en su último día en Escorpio, antes de pasar a Sagitario. Escorpio es firme y reservado: mejor terminar tareas en silencio que asumir más.",
+      "situation": "La Luna en Escorpio choca con Júpiter en Leo. Venus en Escorpio se entiende bien con Marte en Virgo.",
+      "meaning": "Ofrece la ayuda que sabes que puedes dar, en vez de prometer que te encargarás de todo. Si le estás echando una mano a alguien, está bien decir qué puedes hacer y dejarlo ahí.",
+      "practice": "Por qué: La Luna en Escorpio choca con Júpiter en Leo y puede llevarte a prometer de más. Venus en Escorpio se entiende con Marte en Virgo: ayuda concreta."
     },
     "sv": {
-      "headline": "Hjälp utan att lova mer",
-      "moon": "Avtagande månskära i Skorpionen.",
-      "situation": "Månen i Skorpionen går på tvärs med Jupiter i Lejonet. Venus i Skorpionen samspelar lätt med Mars i Jungfrun.",
-      "meaning": "Gör klart det du redan erbjudit dig att hjälpa till med innan du lovar mer. Om du gör någon en tjänst och kommer på ett annat sätt att hjälpa till, behöver du inte erbjuda dig att göra det också bara för att du kom på det.",
-      "practice": "Varför: Den avtagande månen i Skorpionen går på tvärs med Jupiter i Lejonet, så givmildheten kan gå för långt. Venus i Skorpionen samspelar med Mars i Jungfrun och gynnar praktisk hjälp."
+      "headline": "Erbjud hjälp du hinner ge",
+      "moon": "Vi har avtagande måne på sista dagen i Skorpionen före Skytten. Skorpionen är envis och förtegen, så det passar bättre att göra klart sysslor i fred än att ta på sig mer.",
+      "situation": "Månen i Skorpionen går på tvärs med Jupiter i Lejonet. Venus i Skorpionen samspelar väl med Mars i Jungfrun.",
+      "meaning": "Erbjud den hjälp du vet att du kan ge i stället för att lova att ta hand om alltihop. Om du hjälper någon är det helt okej att säga vad du kan göra och låta det stanna där.",
+      "practice": "Varför: Skorpionens måne går på tvärs med Jupiter i Lejonet, så löften kan bli för stora. Venus i Skorpionen samspelar med Mars i Jungfrun och gynnar praktisk hjälp."
     },
     "pt": {
-      "headline": "Ajude sem prometer mais",
-      "moon": "Lua minguante fina em Escorpião.",
-      "situation": "A Lua em Escorpião está em tensão com Júpiter em Leão. Vênus em Escorpião se dá bem com Marte em Virgem.",
-      "meaning": "Termine de dar a ajuda que você já ofereceu antes de prometer mais. Se você estiver fazendo um favor a alguém e pensar em outro jeito de dar uma mão, não precisa se oferecer para isso também só porque teve a ideia.",
-      "practice": "Por quê: A Lua minguante em Escorpião esbarra em Júpiter em Leão: a generosidade pode ir longe demais. Vênus em Escorpião se dá bem com Marte em Virgem, favorecendo ajuda prática."
+      "headline": "Ofereça a ajuda que puder dar",
+      "moon": "Temos Lua minguante no último dia em Escorpião, antes de passar para Sagitário. Escorpião é firme e reservado: melhor terminar tarefas em sossego do que assumir mais.",
+      "situation": "A Lua em Escorpião bate de frente com Júpiter em Leão. Vênus em Escorpião se dá bem com Marte em Virgem.",
+      "meaning": "Ofereça a ajuda que você sabe que pode dar, em vez de prometer cuidar de tudo. Se você está dando uma mão a alguém, tudo bem dizer até onde pode ajudar e ficar por aí.",
+      "practice": "Por quê: A Lua em Escorpião bate de frente com Júpiter em Leão, levando a prometer demais. Vênus em Escorpião se dá bem com Marte em Virgem, favorecendo ajuda prática."
     }
   }
 }
