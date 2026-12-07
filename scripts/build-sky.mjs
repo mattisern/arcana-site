@@ -22,13 +22,14 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(ROOT, 'data', 'sky');
-// THE SITE'S ADDRESS IS naturalmagic.app (Mattis, 2026-12-06: "Yes,
-// whole site"). The files are still served by GitHub Pages at
-// arcana.lightly.io, and a small Worker in the app's repository
-// (relay/naturalmagic-redirect) shows every page under the new
-// address. Both answer; the pages name this one as their own (the
-// canonical link, the sitemap, the feeds), so search engines keep one.
-const SITE = 'https://naturalmagic.app';
+// THE SITE'S ADDRESS IS practicingmagic.app (since 2026-12-07). The
+// files are served by GitHub Pages at arcana.lightly.io, and a small
+// Worker in the app's repository (relay/naturalmagic-redirect) shows
+// every page under practicingmagic.app and under naturalmagic.app.
+// All three answer; the pages name practicingmagic.app as their own
+// (the canonical link, the sitemap, the feeds), so search engines
+// keep one.
+const SITE = 'https://practicingmagic.app';
 const RELAY = 'https://arcana-relay.lightly-arcana.workers.dev/astrology';
 const APP_ID = '6791719419';
 const APP_URL = `https://apps.apple.com/app/id${APP_ID}`;
