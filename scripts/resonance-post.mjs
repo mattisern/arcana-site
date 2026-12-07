@@ -12,7 +12,7 @@
 //   1.png        the thing, big, and one line of what it stands for
 //   2.png ...    one resonance each: a word, then a short quote from
 //                the old book or one plain sentence of our own
-//   use.png      what to do with it (Natural Magic's own line)
+//   use.png      what to do with it (Practicing Magic's own line)
 //   pin.png      1000 x 1500, stands alone: the same as one list
 // The slideshow ends with slides/app-plain-en.png.
 //

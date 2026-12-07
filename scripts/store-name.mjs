@@ -1,10 +1,11 @@
 // HAVE THE STORES TAKEN THE NEW NAME YET?
 //
-// Outside the app the name is Natural Magic since 2026-12-06 (see the
-// top of build-pins.mjs). The app's two store pages were renamed
-// later, by the app's own work. Until then data/name.json carries
-// `listedAs`, the name the stores still show, and every post says it,
-// so a person who searches a store finds the app.
+// Outside the app the name is Practicing Magic since 2026-12-07 (see
+// the top of build-pins.mjs). The app's two store pages are renamed
+// by the app's own work. `listedAs` in data/name.json is empty and
+// stays empty (his word, 2026-12-06), so this script only prints what
+// the stores show and changes nothing. What follows is what it did
+// while `listedAs` was set.
 //
 // This runs once a night before the pictures are drawn. It reads the
 // app's name from both stores' public pages. On the first night BOTH
