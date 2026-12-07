@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sv">
-  <title>Natural Magic — himlen, dag för dag</title>
+  <title>Practicing Magic — himlen, dag för dag</title>
   <link href="https://naturalmagic.app/sv/himlen/"/>
   <link rel="self" href="https://naturalmagic.app/sv/himlen/feed.xml"/>
   <id>https://naturalmagic.app/sv/himlen/</id>
   <updated>2026-12-07T00:00:00Z</updated>
-  <author><name>Natural Magic</name></author>
+  <author><name>Practicing Magic</name></author>
   <entry>
     <title>Hjälp utan att lova mer</title>
     <link href="https://naturalmagic.app/sv/himlen/2026-12-07/"/>

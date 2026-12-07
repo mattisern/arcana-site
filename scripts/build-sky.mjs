@@ -58,16 +58,16 @@ const LANGS = {
     retrograde: 'retrograde',
     inSign: (sign) => `in ${sign}`,
     app: 'The app',
-    appLine: 'Natural Magic is where you learn to practice real magic: working with mind, symbol, and correspondence to create what you desire — in real life.',
+    appLine: 'Practicing Magic is where you learn to practice real magic: working with mind, symbol, and correspondence to create what you desire — in real life.',
     pageLine: 'This page shows the day’s sky as the app reads it. It is made new every day.',
-    get: 'Get Natural Magic for iPhone',
+    get: 'Get Practicing Magic for iPhone',
     earlier: 'Earlier days',
     newest: 'Newest day',
     prev: 'Previous day',
     next: 'Next day',
     home: 'Home',
     privacy: 'Privacy',
-    feedTitle: 'Natural Magic — the sky, day by day',
+    feedTitle: 'Practicing Magic — the sky, day by day',
     whyLabel: /^Why:\s*/i,
     bodies: BODIES,
     signs: SIGNS,
@@ -85,16 +85,16 @@ const LANGS = {
     retrograde: 'retrógrado',
     inSign: (sign) => `en ${sign}`,
     app: 'La app',
-    appLine: 'Natural Magic es donde aprendes a practicar magia de verdad: trabajar con mente, símbolo y correspondencia para crear lo que deseas — en la vida real.',
+    appLine: 'Practicing Magic es donde aprendes a practicar magia de verdad: trabajar con mente, símbolo y correspondencia para crear lo que deseas — en la vida real.',
     pageLine: 'Esta página muestra el cielo del día tal como lo lee la app. Se hace de nuevo cada día.',
-    get: 'Descarga Natural Magic para iPhone',
+    get: 'Descarga Practicing Magic para iPhone',
     earlier: 'Días anteriores',
     newest: 'El día más reciente',
     prev: 'Día anterior',
     next: 'Día siguiente',
     home: 'Inicio',
     privacy: 'Privacidad',
-    feedTitle: 'Natural Magic — el cielo, día a día',
+    feedTitle: 'Practicing Magic — el cielo, día a día',
     whyLabel: /^Por qué:\s*/i,
     bodies: ['Sol', 'Luna', 'Mercurio', 'Venus', 'Marte', 'Júpiter', 'Saturno', 'Urano', 'Neptuno', 'Plutón'],
     signs: ['Aries', 'Tauro', 'Géminis', 'Cáncer', 'Leo', 'Virgo', 'Libra', 'Escorpio', 'Sagitario', 'Capricornio', 'Acuario', 'Piscis'],
@@ -112,16 +112,16 @@ const LANGS = {
     retrograde: 'retrograd',
     inSign: (sign) => `i ${sign}`,
     app: 'Appen',
-    appLine: 'Natural Magic är där du lär dig att utöva riktig magi: ett hantverk med sinne, symbol och motsvarigheter för att skapa det du önskar — på riktigt, i livet.',
+    appLine: 'Practicing Magic är där du lär dig att utöva riktig magi: ett hantverk med sinne, symbol och motsvarigheter för att skapa det du önskar — på riktigt, i livet.',
     pageLine: 'Den här sidan visar dagens himmel så som appen läser den. Den görs ny varje dag.',
-    get: 'Hämta Natural Magic till iPhone',
+    get: 'Hämta Practicing Magic till iPhone',
     earlier: 'Tidigare dagar',
     newest: 'Senaste dagen',
     prev: 'Föregående dag',
     next: 'Nästa dag',
     home: 'Hem',
     privacy: 'Integritet',
-    feedTitle: 'Natural Magic — himlen, dag för dag',
+    feedTitle: 'Practicing Magic — himlen, dag för dag',
     whyLabel: /^Varför:\s*/i,
     bodies: ['Solen', 'Månen', 'Merkurius', 'Venus', 'Mars', 'Jupiter', 'Saturnus', 'Uranus', 'Neptunus', 'Pluto'],
     signs: ['Väduren', 'Oxen', 'Tvillingarna', 'Kräftan', 'Lejonet', 'Jungfrun', 'Vågen', 'Skorpionen', 'Skytten', 'Stenbocken', 'Vattumannen', 'Fiskarna'],
@@ -139,16 +139,16 @@ const LANGS = {
     retrograde: 'retrógrado',
     inSign: (sign) => `em ${sign}`,
     app: 'O app',
-    appLine: 'Natural Magic é onde você aprende a praticar magia de verdade: trabalhar com mente, símbolo e correspondência para criar o que você deseja — na vida real.',
+    appLine: 'Practicing Magic é onde você aprende a praticar magia de verdade: trabalhar com mente, símbolo e correspondência para criar o que você deseja — na vida real.',
     pageLine: 'Esta página mostra o céu do dia como o app o lê. É feita de novo todos os dias.',
-    get: 'Baixe o Natural Magic para iPhone',
+    get: 'Baixe o Practicing Magic para iPhone',
     earlier: 'Dias anteriores',
     newest: 'O dia mais recente',
     prev: 'Dia anterior',
     next: 'Dia seguinte',
     home: 'Início',
     privacy: 'Privacidade',
-    feedTitle: 'Natural Magic — o céu, dia a dia',
+    feedTitle: 'Practicing Magic — o céu, dia a dia',
     whyLabel: /^Por qu[eê]:\s*/i,
     bodies: ['Sol', 'Lua', 'Mercúrio', 'Vênus', 'Marte', 'Júpiter', 'Saturno', 'Urano', 'Netuno', 'Plutão'],
     signs: ['Áries', 'Touro', 'Gêmeos', 'Câncer', 'Leão', 'Virgem', 'Libra', 'Escorpião', 'Sagitário', 'Capricórnio', 'Aquário', 'Peixes'],
@@ -314,7 +314,7 @@ function page({ reading, lang, front, readings }) {
   const date = reading.date;
   const when = longDate(date, lang);
   const url = front ? langUrl(lang) : dayUrl(lang, date);
-  const title = `${c.headline} — ${L.skyOn(when)} | Natural Magic`;
+  const title = `${c.headline} — ${L.skyOn(when)} | Practicing Magic`;
   const description = `${c.moon} ${c.meaning}`.replace(/\s+/g, ' ').slice(0, 300);
   const whyText = (c.practice ?? '').replace(L.whyLabel, '').trim();
   const whyParts = [c.situation, whyText].filter(Boolean);
@@ -338,8 +338,8 @@ function page({ reading, lang, front, readings }) {
     dateModified: date,
     mainEntityOfPage: url,
     image: `${SITE}/icon-1024.png`,
-    author: { '@type': 'Organization', name: 'Natural Magic', url: `${SITE}/` },
-    publisher: { '@type': 'Organization', name: 'Natural Magic', url: `${SITE}/`, logo: { '@type': 'ImageObject', url: `${SITE}/icon-1024.png` } },
+    author: { '@type': 'Organization', name: 'Practicing Magic', url: `${SITE}/` },
+    publisher: { '@type': 'Organization', name: 'Practicing Magic', url: `${SITE}/`, logo: { '@type': 'ImageObject', url: `${SITE}/icon-1024.png` } },
   };
 
   const earlier = front
@@ -387,7 +387,7 @@ ${alternates}
 <link rel="alternate" type="application/atom+xml" title="${esc(L.feedTitle)}" href="/${L.path}/feed.xml">
 <meta property="og:title" content="${esc(c.headline)}">
 <meta property="og:description" content="${esc(description)}">
-<meta property="og:site_name" content="Natural Magic">
+<meta property="og:site_name" content="Practicing Magic">
 <meta property="og:type" content="article">
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${SITE}/icon-1024.png">
@@ -406,7 +406,7 @@ ${STYLE}
 
   <div class="hero">
     ${MARK('arcana-mark', 40, '#D8B778', 1)}
-    <div class="wordmark"><a href="/">Natural Magic</a></div>
+    <div class="wordmark"><a href="/">Practicing Magic</a></div>
     <div class="kicker"><time datetime="${date}">${esc(when)}</time></div>
     <h1>${esc(c.headline)}</h1>
     <div class="tagline">${esc(c.moon)}</div>
@@ -449,7 +449,7 @@ ${between}
   <div class="foot">
     ${MARK('arcana-mark-foot', 26, '#57534E', 1.4)}
     <div class="footer-meta">${otherLangs}</div>
-    <div class="footer-meta"><span>Natural Magic · MMXXVI</span><a href="/">${esc(L.home)}</a><a href="/privacy/">${esc(L.privacy)}</a><a href="https://lightly.io" target="_blank" rel="noopener">By Lightly</a></div>
+    <div class="footer-meta"><span>Practicing Magic · MMXXVI</span><a href="/">${esc(L.home)}</a><a href="/privacy/">${esc(L.privacy)}</a><a href="https://lightly.io" target="_blank" rel="noopener">By Lightly</a></div>
   </div>
 
 </div>
@@ -481,7 +481,7 @@ function feed(lang, readings) {
   <link rel="self" href="${langUrl(lang)}feed.xml"/>
   <id>${langUrl(lang)}</id>
   <updated>${inLang[0].date}T00:00:00Z</updated>
-  <author><name>Natural Magic</name></author>
+  <author><name>Practicing Magic</name></author>
 ${entries}
 </feed>
 `;
