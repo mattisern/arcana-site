@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-07",
+  "quality": "Peace",
+  "source": "wizard",
+  "category": "Soften",
+  "copy": {
+    "en": {
+      "for": "For peace",
+      "act": "Tap your thigh twice with a fingertip, making the second tap softer than the first. Make a third tap so lightly that it makes no sound.",
+      "why": "A beat carries its measure into the one that follows it. When each stroke is gentler than the last, the rhythm spends its force by degrees instead of breaking off. The third stroke still belongs to the measure, though it is felt rather than heard. That final touch seals the rhythm without raising another sound: peace takes the place where another beat could have rung.",
+      "sky": "On the Moon’s day, the waning crescent in Scorpio lends its diminishing light to the diminishing strokes, carrying the last beat out of hearing.",
+      "share": "Mist over reeds"
+    },
+    "es": {
+      "for": "Para la paz",
+      "act": "De pie, da un paso corto de lado y junta los pies sin golpear el suelo. Repite el movimiento hacia el otro lado, de modo que termines donde empezaste.",
+      "why": "Un paso abre una distancia; su vuelta le da término. Cuando ambas pisadas reciben el peso sin golpe, ninguna reclama más fuerza que la otra. Así se asienta la paz en el lugar: no por impedir el movimiento, sino por darle una ida y un regreso que no dejen disputa entre sus huellas.",
+      "sky": "En su propio día, la Luna menguante en Escorpio favorece que ceda lo que se aferra; Sagitario presta al paso su impulso de salida, y el regreso le pone medida.",
+      "share": "Remanso entre juncos"
+    },
+    "sv": {
+      "for": "För frid",
+      "act": "Rita två våglinjer med pekfingret i luften framför dig, från varsin sida in mot mitten. Låt dem mötas i ett gemensamt, vågrätt streck.",
+      "why": "Ett tecken ritat i luften får sin kraft av vägen fingret tar, inte av ett märke som blir kvar. De båda våglinjerna kommer från olika håll, men ingen behöver strykas ut för att den andra ska få plats. Där de möts fortsätter de i samma streck. Så får freden en form: det som kom från varsitt håll kan fortsätta tillsammans utan att tränga undan vartannat.",
+      "sky": "Månens dag ger tecknet en mjuk prägel. Den avtagande skäran i Skorpionen hör till det som får tappa sin skärpa utan att förnekas.",
+      "share": "Spegelblank skogstjärn"
+    },
+    "pt": {
+      "for": "Para a paz",
+      "act": "Abra a torneira num fio de água e, aos poucos, feche-a até cair a última gota. Escute o silêncio que fica.",
+      "why": "A água corrente dá voz ao movimento. Quando o fio vira gotejo, cada gota deixa um intervalo maior atrás de si. Fechar a torneira aos poucos é dar ao sossego uma forma que se pode ouvir: ele chega entre os sons antes de tomar o lugar deles. A última gota sela essa passagem sem golpe nem disputa.",
+      "sky": "No dia da Lua, a minguante em Escorpião favorece o que se aquieta por baixo da superfície. Na estação de Sagitário, o movimento encontra repouso sem perder espaço.",
+      "share": "Enseada sem ondas"
+    }
+  }
+}
