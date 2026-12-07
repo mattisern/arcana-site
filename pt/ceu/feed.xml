@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="pt-BR">
-  <title>Natural Magic — o céu, dia a dia</title>
+  <title>Practicing Magic — o céu, dia a dia</title>
   <link href="https://naturalmagic.app/pt/ceu/"/>
   <link rel="self" href="https://naturalmagic.app/pt/ceu/feed.xml"/>
   <id>https://naturalmagic.app/pt/ceu/</id>
   <updated>2026-12-07T00:00:00Z</updated>
-  <author><name>Natural Magic</name></author>
+  <author><name>Practicing Magic</name></author>
   <entry>
     <title>Ajude sem prometer mais</title>
     <link href="https://naturalmagic.app/pt/ceu/2026-12-07/"/>

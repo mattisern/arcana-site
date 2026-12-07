@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
-  <title>Natural Magic — the sky, day by day</title>
+  <title>Practicing Magic — the sky, day by day</title>
   <link href="https://naturalmagic.app/sky/"/>
   <link rel="self" href="https://naturalmagic.app/sky/feed.xml"/>
   <id>https://naturalmagic.app/sky/</id>
   <updated>2026-12-07T00:00:00Z</updated>
-  <author><name>Natural Magic</name></author>
+  <author><name>Practicing Magic</name></author>
   <entry>
     <title>Help without promising more</title>
     <link href="https://naturalmagic.app/sky/2026-12-07/"/>
