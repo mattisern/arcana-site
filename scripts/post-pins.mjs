@@ -51,12 +51,13 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 // Where the site lives. The pictures a post is made of are fetched
 // from here, and nobody sees this address.
 export const SITE = 'https://arcana.lightly.io';
-// THE LINK PEOPLE SEE is naturalmagic.app (Mattis, 2026-12-06: "point
-// the links to naturalmagic.app too"). That address shows this site's
-// download page itself, it does not redirect there: Pinterest can
-// block a pin whose link redirects. The small Worker that does it is
-// in the app's repository, relay/naturalmagic-redirect.
-export const LINK_SITE = 'https://naturalmagic.app';
+// THE LINK PEOPLE SEE is practicingmagic.app (since 2026-12-07). That
+// address shows this site's download page itself, it does not
+// redirect there: Pinterest can block a pin whose link redirects. The
+// small Worker that does it is in the app's repository,
+// relay/naturalmagic-redirect; it shows the same pages under
+// naturalmagic.app too.
+export const LINK_SITE = 'https://practicingmagic.app';
 // One link for both stores; `s` names the place, so the stores can
 // count installs per place (see get/index.html).
 export const appUrl = (source) => `${LINK_SITE}/get/?s=${source}`;
@@ -155,7 +156,7 @@ export const TIKTOK = {
   at: { a: undefined, b: 17, c: 23 },
 };
 
-// Arcana's Instagram account in Buffer (@naturalmagic.app, a business
+// Arcana's Instagram account in Buffer (@practicingmagic.app, a business
 // account, connected 2026-11-30 with Instagram alone, no Facebook
 // Page). It gets ONE slideshow a day: three near-identical posts a day
 // would fill the profile's grid with the same act. The first picture's
@@ -175,7 +176,7 @@ export const INSTAGRAM = {
 };
 export const instagramWords = (line, tags) => `${/[.!?…”"]$/.test(line) ? line : `${line}.`}\n\n${tags}`;
 
-// THREADS (@naturalmagic.app) IS NOT SENT FROM HERE. Buffer's free plan
+// THREADS (@practicingmagic.app) IS NOT SENT FROM HERE. Buffer's free plan
 // holds three accounts and all three are used, so the morning routine
 // on Mattis's Mac writes ONE post a day on Threads by hand, in the
 // Claude app's browser (his choice, 2026-12-06). It gets its words
