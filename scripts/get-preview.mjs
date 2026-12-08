@@ -25,9 +25,9 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'preview.png');
 const W = 1200;
 const H = 630;
-// Set on two lines (2026-12-07). At 75px the longer line leaves 128px
-// at each side.
-const LINE = ['Learn the craft of resonance,', 'alchemy, dreams, and movement.'];
+// Set on two lines (2026-12-07). His line since 2026-12-08, the same as
+// under the name on the front page ("Yes, same line").
+const LINE = ['Learn the craft of alchemy,', 'correspondence, and dreams.'];
 const WHERE = 'For iPhone and Android';
 
 const font = (file) => pathToFileURL(join(ROOT, 'fonts', file)).href;
