@@ -45,7 +45,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { esc, FACES, findChrome, MARK, shoot, sizeFor } from './build-pins.mjs';
-import { isDay } from './rotation.mjs';
+import { allPaused, isDay } from './rotation.mjs';
 import { appUrl, CHANNEL_ID, createPost, fit, INSTAGRAM, instagramWords, isPublic, SITE, TARGETS, TIKTOK } from './post-pins.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -227,6 +227,10 @@ async function send() {
   const today = new Date().toISOString().slice(0, 10);
   if (dry === 'all') {
     for (const o of all) for (const s of sendsFor(o, today)) show(o, s);
+    return;
+  }
+  if (allPaused()) {
+    console.log('every post is paused (data/paused.json): nothing is sent');
     return;
   }
   // ONE KIND A DAY (data/rotation.json): an object goes out on the

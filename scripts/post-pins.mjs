@@ -46,7 +46,7 @@ import {
   todaysAct,
   todaysLore,
 } from './build-pins.mjs';
-import { isDay } from './rotation.mjs';
+import { allPaused, isDay } from './rotation.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 // Where the site lives. The pictures a post is made of are fetched
@@ -256,6 +256,8 @@ export async function isPublic(url, tries = 30) {
 }
 
 export async function createPost(key, { channelId, text, imageUrls, metadata, dueAt }) {
+  // The last guard: every script hands its posts to Buffer here.
+  if (allPaused()) throw new Error('every post is paused (data/paused.json): nothing is handed to Buffer');
   const query = `mutation($input: CreatePostInput!) {
     createPost(input: $input) {
       ... on PostActionSuccess { post { id status } }
@@ -306,6 +308,10 @@ function threadsLore() {
 }
 
 async function main() {
+  if (allPaused()) {
+    console.log(process.argv[2] === 'threads' ? 'NO THREADS POST TODAY' : 'every post is paused (data/paused.json): nothing is sent');
+    return;
+  }
   if (process.argv[2] === 'threads' && isDay('books')) {
     const piece = threadsLore();
     console.log(piece ? `DAY ${piece.date}\n${piece.text}` : 'NO THREADS POST TODAY');

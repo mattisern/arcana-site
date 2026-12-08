@@ -1,5 +1,10 @@
 {
-  "about": "Kinds of post that are paused. A kind named here is not sent by the nightly job (scripts/post-pins.mjs reads this). The day's act is still fetched and its pictures are still drawn, so taking the entry away starts the posts again the same night. To pause or start a kind, change this file; nothing else.",
+  "about": "Kinds of post that are paused. A kind named here is not sent by the nightly job. \"all\" stops every kind in every place (scripts/rotation.mjs reads it; see the note there); \"spells\" stops the day's act alone (scripts/post-pins.mjs reads it). The pictures are still drawn, so taking an entry away starts those posts again the same night. To pause or start, change this file; nothing else.",
+  "all": {
+    "since": "2026-12-08",
+    "why": "Mattis, 2026-12-08: \"FYI the instagram post was flagged as spam, so pause posts for now\". Instagram refused that day's post (the red resonance): \"We restrict certain activity to protect our community.\"",
+    "what": "Every kind in every place: Pinterest, Instagram and TikTok through Buffer, and the words on Threads. No new piece is fetched from the old books meanwhile. Only Mattis starts the posts again."
+  },
   "spells": {
     "since": "2026-12-06",
     "why": "Mattis, 2026-12-06: \"I'm not sure about the daily spells, we can pause them for now.\"",

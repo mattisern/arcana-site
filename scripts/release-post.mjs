@@ -75,6 +75,7 @@ import {
   TARGETS,
   TIKTOK,
 } from './post-pins.mjs';
+import { allPaused } from './rotation.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const RELEASES = join(ROOT, 'data', 'releases');
@@ -238,6 +239,10 @@ async function send() {
   const key = process.env.BUFFER_API_KEY?.trim();
   if (!key && !dry) {
     console.log('no BUFFER_API_KEY: nothing is posted');
+    return;
+  }
+  if (allPaused() && !dry) {
+    console.log('every post is paused (data/paused.json): nothing is sent');
     return;
   }
   const all = releases();
