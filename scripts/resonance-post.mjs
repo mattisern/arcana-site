@@ -44,7 +44,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { esc, FACES, findChrome, shoot } from './build-pins.mjs';
 import { appUrl, CHANNEL_ID, createPost, fit, INSTAGRAM, instagramWords, isPublic, SITE, TARGETS, TIKTOK } from './post-pins.mjs';
-import { isDay } from './rotation.mjs';
+import { allPaused, isDay } from './rotation.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const LIST = join(ROOT, 'data', 'resonances.json');
@@ -303,6 +303,10 @@ async function send() {
   const today = new Date().toISOString().slice(0, 10);
   if (dry === 'all') {
     for (const r of all) for (const s of sendsFor(r, today)) show(r, s);
+    return;
+  }
+  if (allPaused()) {
+    console.log('every post is paused (data/paused.json): nothing is sent');
     return;
   }
   if (!isDay('resonance')) {
