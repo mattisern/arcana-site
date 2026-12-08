@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://practicingmagic.app/</loc></url>
   <url><loc>https://practicingmagic.app/privacy/</loc></url>
-  <url><loc>https://practicingmagic.app/sky/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://practicingmagic.app/sky/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://practicingmagic.app/sky/2026-11-28/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://practicingmagic.app/sky/2026-11-29/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://practicingmagic.app/sky/2026-11-30/</loc><lastmod>2026-11-30</lastmod></url>
@@ -13,7 +13,8 @@
   <url><loc>https://practicingmagic.app/sky/2026-12-05/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://practicingmagic.app/sky/2026-12-06/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://practicingmagic.app/sky/2026-12-07/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://practicingmagic.app/es/cielo/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://practicingmagic.app/sky/2026-12-08/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://practicingmagic.app/es/cielo/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://practicingmagic.app/es/cielo/2026-11-28/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://practicingmagic.app/es/cielo/2026-11-29/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://practicingmagic.app/es/cielo/2026-11-30/</loc><lastmod>2026-11-30</lastmod></url>
@@ -24,7 +25,8 @@
   <url><loc>https://practicingmagic.app/es/cielo/2026-12-05/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://practicingmagic.app/es/cielo/2026-12-06/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://practicingmagic.app/es/cielo/2026-12-07/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://practicingmagic.app/sv/himlen/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://practicingmagic.app/es/cielo/2026-12-08/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://practicingmagic.app/sv/himlen/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://practicingmagic.app/sv/himlen/2026-11-28/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://practicingmagic.app/sv/himlen/2026-11-29/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://practicingmagic.app/sv/himlen/2026-11-30/</loc><lastmod>2026-11-30</lastmod></url>
@@ -35,7 +37,8 @@
   <url><loc>https://practicingmagic.app/sv/himlen/2026-12-05/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://practicingmagic.app/sv/himlen/2026-12-06/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://practicingmagic.app/sv/himlen/2026-12-07/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://practicingmagic.app/pt/ceu/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://practicingmagic.app/sv/himlen/2026-12-08/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://practicingmagic.app/pt/ceu/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://practicingmagic.app/pt/ceu/2026-11-28/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://practicingmagic.app/pt/ceu/2026-11-29/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://practicingmagic.app/pt/ceu/2026-11-30/</loc><lastmod>2026-11-30</lastmod></url>
@@ -46,4 +49,5 @@
   <url><loc>https://practicingmagic.app/pt/ceu/2026-12-05/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://practicingmagic.app/pt/ceu/2026-12-06/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://practicingmagic.app/pt/ceu/2026-12-07/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://practicingmagic.app/pt/ceu/2026-12-08/</loc><lastmod>2026-12-08</lastmod></url>
 </urlset>

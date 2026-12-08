@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-08",
+  "quality": "Courage",
+  "source": "wizard",
+  "category": "Act",
+  "copy": {
+    "en": {
+      "for": "For courage",
+      "act": "Stand on one side of an indoor threshold and lift a heel. Set it down across the sill, then bring your other foot through without looking back.",
+      "why": "A threshold divides one place from another without shutting either away. The raised heel holds the crossing unfinished; setting it beyond the sill gives courage a place to land. Bringing the second foot through seals the act, so that no part of the crossing is left in suspense. The forward gaze keeps the seal from being read backward as a return.",
+      "sky": "Mars lends force to the first move. Sagittarius gives it a forward bearing, while the waning crescent favors leaving the crossed boundary behind.",
+      "share": "Salmon cresting rapids"
+    },
+    "es": {
+      "for": "Para la valentía",
+      "act": "Junto a una puerta abierta, da dos golpecitos con los nudillos en el marco. Deja pasar un latido y da el tercero desde el otro lado.",
+      "why": "El umbral es el lugar donde un paso deja de ser posible y se vuelve efectivo. Los dos primeros golpes llaman al valor y lo reúnen en el borde; el tercero, dado al cruzar, le da asiento al otro lado. La pausa no rompe la llamada: deja sitio para que el valor atraviese contigo, sin tener que esperar a que se retire el miedo.",
+      "sky": "Marte presta brío al golpe, y Sagitario, donde están el Sol y la Luna, lo encamina hacia delante. La menguante favorece que el miedo pierda dominio.",
+      "share": "Salmón remontando rápidos"
+    },
+    "sv": {
+      "for": "För mod",
+      "act": "Knacka tre gånger med knogarna på insidan av din ytterdörr. Håll slagen lätta men låt det sista höras tydligast.",
+      "why": "En knackning är ett sätt att ge sig till känna vid en gräns. När du knackar från insidan är det inte någon på andra sidan som ska svara: du ger modet tillträde där du själv står. Tre slag ger tecknet början, fortsättning och slut. Det sista får ljuda klarast, inte hårdast, för modets kännetecken här är att det inte behöver ta i för att göra sig hört.",
+      "sky": "Mars ger kraft åt knackningen. Skytten ger den riktning över tröskeln, medan den avtagande månskäran låter överflödigt dån falla bort.",
+      "share": "Säl mot bränningen"
+    },
+    "pt": {
+      "for": "Para a coragem",
+      "act": "Dobre o polegar sobre a palma e feche os outros dedos por cima, sem apertar. Abra a mão de uma vez, com a palma voltada para a frente.",
+      "why": "O polegar recolhido guarda o fogo da coragem como uma concha guarda a brasa. Os dedos o cobrem sem apertar porque o gesto é de resguardo, não de combate. Quando a mão se abre de uma vez, o fogo deixa de ficar voltado para dentro e ganha direção. A palma exposta dá forma à coragem: avançar sem se armar.",
+      "sky": "Marte dá vigor à abertura, e Sagitário, tanto na Lua quanto na estação, dá alcance ao gesto. O minguante ajuda a soltar o que prende esse fogo.",
+      "share": "Salmão contra corrente"
+    }
+  }
+}
