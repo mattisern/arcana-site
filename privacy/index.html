@@ -84,13 +84,20 @@
   </div>
 
   <div class="sections">
+    <!--
+      THE TEXT FOLLOWS THE APP'S OWN PRIVACY TEXT (2026-12-08): the
+      `clarity.privacy…` sentences in the app repo's lib/i18n/en.ts,
+      kind for kind. When one of those sentences changes, change it
+      here too and set the date at the foot. Only two parts are this
+      page's own: the relay sentence under "One exception" and the
+      words about the page a friend's link opens.
+    -->
 
     <section>
       <h2>Everything stays on your phone</h2>
       <p>Everything you write in Practicing Magic stays on your phone. There is no
       account and no cloud. Nobody can read what you write &mdash; not even we who
-      built the app. We run no servers that store your data, no analytics,
-      no trackers, and no advertising.</p>
+      built the app. There are no trackers and no advertising.</p>
     </section>
 
     <section>
@@ -100,14 +107,26 @@
       colour, feeling and category names, today's public sky, and short
       excerpts of the wizard's own earlier advice so it does not repeat
       itself. If you have turned the stars on, your placements ride along as
-      names (&ldquo;Sun in Cancer&rdquo;); never your birth date, time, or
-      place. Never your own words. Vibrational tuning is the one room where
-      what you type does travel, because a conversation is that room's whole
-      purpose; it is sent for the reply and kept nowhere.</p>
+      names (&ldquo;Sun in Cancer&rdquo;); never your birth date or time &mdash;
+      and your birth place only if you ask your phone's own map service to
+      find a town our list lacks. Never your own words. Vibrational tuning is
+      the one room where what you type does travel, because a conversation is
+      that room's whole purpose; it is sent for the reply and kept nowhere.</p>
       <p>These requests pass through our relay, which stores nothing about
       you, to a language-model provider; no account identifier, name, or
-      device identifier travels with them. Offline, the wizard speaks from the
-      built-in library.</p>
+      device identifier travels with them. Offline, daily counsel speaks from
+      the built-in library and Astrology uses today's cached reading when one
+      exists.</p>
+    </section>
+
+    <section>
+      <h2>Astrology</h2>
+      <p>Advanced Astrology is separate: once per UTC day, the relay
+      calculates the public planetary positions and asks for one reading in
+      all four languages. That call contains no user, device, birth or app
+      data &mdash; only date-derived sky facts and Practicing Magic's
+      classical source notes &mdash; and the same reading is stored for
+      everyone.</p>
     </section>
 
     <section>
@@ -115,6 +134,45 @@
       <p>Guild members send one anonymous store identifier when fetching
       courses, so the server can confirm the membership and return the
       member material. It carries no name, no writing, and nothing else.</p>
+    </section>
+
+    <section>
+      <h2>Failures and counts</h2>
+      <p>When something in the app fails, the phone sends one small report so
+      it can be fixed: what went wrong, as a fixed word from a list, how long
+      it waited, the app build, the platform, the language, and whether it
+      was a development build. For the wizard's advice, the report also
+      carries technical facts about the answer &mdash; which model answered,
+      how long the request and the answer were, and whether the answer was
+      accepted &mdash; and which morning of the practice it is, as a
+      number.</p>
+      <p>Once a day and once a week, the phone reports only that the app
+      opened, so the people using it can be counted without any identity. The
+      phone also sends anonymous counts of how the app is used, as fixed
+      words from a list: that something was opened, tapped, done or finished,
+      in any part of the app.</p>
+      <p>None of this carries what you wrote, the advice, dates, places,
+      names or who is in your Circle, and never which phone it came from.</p>
+    </section>
+
+    <section>
+      <h2>The Circle</h2>
+      <p>The Circle room asks the relay for one number &mdash; how many
+      different phones opened the app today, on your clock &mdash; and shows
+      it. That request carries the hour your day began and nothing about you;
+      your phone is counted by one line it sends the first time it opens each
+      day, saying only that a phone opened and which day of use it is for
+      that phone &mdash; its first, its seventh, past its thirtieth &mdash;
+      never which phone.</p>
+      <p>If you add a friend, your phone makes one random ID and a key, and,
+      once a day, tells the relay that this ID was used, so the friends you
+      added can see whether you have been active. When two phones add each
+      other, the relay passes their two IDs and public keys between them
+      once. If you work toward a full moon with friends, the relay holds that
+      group's record encrypted on your phones, so only the members can read
+      it: the date, the quality, and who joined. The town you pick for the
+      moonrise stays on your phone. The relay never holds a name, and the ID
+      says nothing about who you are.</p>
     </section>
 
     <section>
@@ -133,25 +191,6 @@
       relay keeps the sealed ask until a week after the next full moon. When
       one of them taps Done, that comes back sealed too, so you see their
       name.</p>
-    </section>
-
-    <section>
-      <h2>Fixing failures</h2>
-      <p>Whenever the app does not do what it should &mdash; a call that fails,
-      to the wizard, the sky reading, the shelves, the Guild's store, your
-      photos or the phone's own storage, or a step you could not get through,
-      like the birth date and place &mdash; the phone sends one small technical
-      report so we can fix it: what went wrong, in a fixed word from a list,
-      how long it waited, the app build, the platform and the language. For
-      daily counsel, it also carries which fixed wizard model answered, the
-      candidate lane, request and response character counts and structure,
-      response status, the fallback or seal decision, and which mechanical
-      gate refused the reply.</p>
-      <p>The report carries nothing about you. Not your name, not your IP
-      address, not your birth date, time or place, not the desires you are
-      working with, not a word you have written or the wizard has answered,
-      and no identifier for you or your phone. It cannot be traced back to
-      you, and we could not trace it if we tried.</p>
     </section>
 
     <section>
@@ -175,7 +214,7 @@
       <g mask="url(#arcana-mark-foot)"><line x1="24" y1="0" x2="24" y2="48"></line><line x1="0" y1="24" x2="48" y2="24"></line><line x1="12.1" y1="12.1" x2="35.9" y2="35.9"></line><line x1="12.1" y1="35.9" x2="35.9" y2="12.1"></line></g>
       <rect x="20.8" y="20.8" width="6.4" height="6.4" transform="rotate(45 24 24)"></rect>
     </svg>
-    <div class="updated">Last updated November 30, 2026</div>
+    <div class="updated">Last updated December 8, 2026</div>
     <div class="footer-meta"><span>Practicing Magic · MMXXVI</span><a href="/">Home</a><a href="https://lightly.io" target="_blank" rel="noopener">By Lightly</a></div>
   </div>
 
