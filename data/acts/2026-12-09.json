@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-09",
+  "quality": "Clarity",
+  "source": "wizard",
+  "category": "Clarify",
+  "copy": {
+    "en": {
+      "for": "For clarity",
+      "act": "Hold your thumb close enough to blur, with one eye closed. Slowly move it away until its outline comes clear, and hold it there for a moment.",
+      "why": "A thing can keep its shape even when its edges are lost to sight. The spell changes the distance without changing the thing, so the edge that appears is the one that was always there. Keeping the thumb still at that first point of sharpness seals the spell: once the boundary is plain, nothing needs to be added.",
+      "sky": "Mercury lends precision to the smallest adjustment. The New Moon gives that first clear edge the force of a beginning, while Sagittarius gives the gaze a straight course.",
+      "share": "Pebbles beneath still water"
+    },
+    "es": {
+      "for": "Para la claridad",
+      "act": "Mira por una ventana y, con las manos ahuecadas a los lados de los ojos, deja a la vista solo un punto. Baja las manos sin apartar la mirada de ese punto.",
+      "why": "Las manos hacen de marco: dejan pasar la luz por el centro y velan lo que llega de los lados. En este gesto, la claridad no se invoca borrando lo que rodea al punto, sino dándole un lugar distinto. Al quitar el marco sin mover la mirada, el centro conserva su sitio aun cuando el resto vuelve a verse.",
+      "sky": "Mercurio rige la distinción; la luna nueva da al gesto la fuerza de un comienzo. Sagitario, donde están el Sol y la Luna, le presta la puntería del arquero.",
+      "share": "Guijarros bajo agua transparente"
+    },
+    "sv": {
+      "for": "För klarhet",
+      "act": "Se genom en fönsterruta och fäst först blicken på själva glasytan. Flytta sedan skärpan till något utanför rutan och låt blicken vila där ett ögonblick.",
+      "why": "En genomskinlig yta kan både synas och släppa fram det som finns bakom den. När blicken får fäste först på ytan och sedan bortom den blir skillnaden mellan de två synlig utan att något behöver flyttas undan. Så får klarheten en verksam form: samma ljus bär båda bilderna, men de träder fram var för sig i stället för att ligga över varandra.",
+      "sky": "Merkurius dag ger själva åtskillnaden kraft. Nymånen i Skytten låter den första tydliga bilden bli en början, och Skyttens årstid ger siktlinjen räckvidd.",
+      "share": "Flodbotten i solljus"
+    },
+    "pt": {
+      "for": "Para a clareza",
+      "act": "Com a ponta do indicador, desenhe um círculo na outra palma. Toque uma vez bem no meio dele.",
+      "why": "O círculo dá contorno ao que ainda não tem forma nítida. Traçado na palma, ele toma a própria mão por lugar do rito: a pele recebe o sinal sem precisar guardar tinta. O toque no centro faz a segunda parte do trabalho. O contorno separa o dentro do fora; o ponto distingue, dentro do contorno, aquilo que serve de referência.",
+      "sky": "No dia de Mercúrio, esse ponto ganha força de sinal. A Lua nova em Sagitário, na estação do mesmo signo, dá ao gesto a direção de uma flecha recém-apontada.",
+      "share": "Seixos sob água cristalina"
+    }
+  }
+}
