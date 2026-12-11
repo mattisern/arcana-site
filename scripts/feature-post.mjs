@@ -32,7 +32,10 @@
 // AFTER A CHANGE: raise "v" in post.json and put the same number in
 // the page's picture addresses (?v=N). The site keeps a picture for
 // four hours under one address, so without it the page shows the
-// old picture.
+// old picture. And never ask the site for the new address
+// before the deploy is done: it then keeps the OLD file under the new
+// address for four hours (2026-12-11, twice). Check a deploy with a
+// throwaway query (?x=123), not with ?v=N.
 
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
