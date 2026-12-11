@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-11",
+  "quality": "Warmth",
+  "source": "wizard",
+  "category": "Ignite",
+  "copy": {
+    "en": {
+      "for": "For warmth",
+      "act": "Tuck one hand beneath your opposite arm until it warms. Then open that hand, palm upward, and let the warmth slip into the room.",
+      "why": "Warmth gathered in a fold of the body is like heat banked under ash: sheltered, but still alive. The hand takes up what the fold has kept. Turn the palm upward and it becomes a little hearth with no lid, giving off its store without having to spend it all at once. The spell takes its form from that gentle giving.",
+      "sky": "Venus lends sweetness to the offering. The waxing crescent in Capricorn gives a small store room to grow, while Sagittarius lends its fire to the warmth as it spreads.",
+      "share": "Sunlit sandstone"
+    },
+    "es": {
+      "for": "Para la calidez",
+      "act": "Frota las palmas hasta sentir un poco de calor. Apóyalas juntas sobre el pecho, una encima de la otra, durante tres latidos.",
+      "why": "Para llamar a la calidez se empieza por una brasa pequeña: el roce la despierta en la piel sin necesidad de fuego. Al poner una mano sobre la otra, haces del calor recogido una ofrenda y de la mano exterior su abrigo. Los tres latidos son la medida del sello: lo que nació del movimiento encuentra dónde quedarse.",
+      "sky": "Venus da dulzura al calor; la Luna creciente en Capricornio le presta asiento para crecer poco a poco. Sagitario añade el temple de un fuego que se comparte.",
+      "share": "Polluelos bajo alas"
+    },
+    "sv": {
+      "for": "För värme",
+      "act": "Gnid handflatorna mot varandra tills de blir ljumma. Lägg dem sedan kupade över bröstbenet, den ena ovanpå den andra, och håll kvar ett ögonblick.",
+      "why": "Det som alstras i en del av kroppen kan föras till en annan genom beröring. När handflatorna gnids mot varandra bär de på verklig värme, och det är den värmen som ger verket kraft. Den kupade formen gör händerna till en skål, och den yttre handen blir dess lock. Mot bröstbenet får värmen ett ställe att samlas på i stället för att genast skingras.",
+      "sky": "Venus ger värmen mildhet. Den växande månskäran i Stenbocken gynnar en liten början med stadigt fäste, och Skyttens tid ger glöden rymd.",
+      "share": "Solvarm granit"
+    },
+    "pt": {
+      "for": "Para o acolhimento",
+      "act": "Esfregue as palmas devagar até sentir um calor leve. Pouse uma sobre a outra no peito e deixe o calor passar para a pele.",
+      "why": "O atrito dá ao calor do corpo uma forma que as mãos podem levar de um lugar a outro. A mão de baixo entrega esse calor ao peito; a de cima o cobre para que não se disperse de uma vez. Assim o rito distingue o calor que acolhe daquele que arde: um passa por contato manso, o outro se impõe.",
+      "sky": "Vênus favorece a ternura desse contato. A Lua crescente em Capricórnio dá ao calor uma forma contida, enquanto a estação de Sagitário lhe empresta vivacidade.",
+      "share": "Ninho aquecido"
+    }
+  }
+}

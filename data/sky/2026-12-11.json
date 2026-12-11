@@ -1,0 +1,177 @@
+{
+  "version": 2,
+  "date": "2026-12-11",
+  "snapshotAt": "2026-12-11T12:00:00.000Z",
+  "generatedAt": "2026-12-10T00:06:04.501Z",
+  "model": "openai/gpt-6.2-sol",
+  "facts": {
+    "date": "2026-12-11",
+    "snapshotAt": "2026-12-11T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waxing Crescent",
+      "angle": 26.7
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Sagittarius",
+        "degree": 19.5,
+        "longitude": 259.5,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Capricorn",
+        "degree": 16.2,
+        "longitude": 286.2,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Sagittarius",
+        "degree": 7.8,
+        "longitude": 247.8,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Scorpio",
+        "degree": 5.1,
+        "longitude": 215.1,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 5.5,
+        "longitude": 155.5,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 27,
+        "longitude": 147,
+        "retrograde": false
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 7.9,
+        "longitude": 7.9,
+        "retrograde": false
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 3,
+        "longitude": 63,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.6,
+        "longitude": 1.6,
+        "retrograde": true
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 3.8,
+        "longitude": 303.8,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Mercury",
+        "second": "Saturn",
+        "kind": "trine",
+        "orb": 0.1
+      },
+      {
+        "first": "Venus",
+        "second": "Mars",
+        "kind": "sextile",
+        "orb": 0.4
+      },
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 0.8
+      },
+      {
+        "first": "Venus",
+        "second": "Pluto",
+        "kind": "square",
+        "orb": 1.3
+      },
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 1.4
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2.2
+      },
+      {
+        "first": "Mercury",
+        "second": "Mars",
+        "kind": "square",
+        "orb": 2.3
+      },
+      {
+        "first": "Mars",
+        "second": "Uranus",
+        "kind": "square",
+        "orb": 2.5
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Keep explanations plain and practical",
+      "moon": "We have a growing Moon in Capricorn. Capricorn is practical and likes a steady pace, so this Moon suits starting repairs and building routines better than rushing for results.",
+      "situation": "Mercury in Sagittarius works easily with Saturn in Aries.",
+      "meaning": "Keep explanations down to the practical details, and go easy on trying to cover every angle. If you’re showing someone how something works, start with the part they’ll actually use rather than giving them the whole story.",
+      "practice": "Why: Mercury in Sagittarius works easily with Saturn in Aries, which helps give a broad idea enough shape for someone else to use it."
+    },
+    "es": {
+      "headline": "Da explicaciones claras y prácticas",
+      "moon": "Tenemos una Luna creciente en Capricornio. Capricornio es práctico y va a paso firme: esta Luna favorece empezar arreglos y crear rutinas más que apresurarse por ver resultados.",
+      "situation": "Mercurio en Sagitario se entiende bien con Saturno en Aries.",
+      "meaning": "Quédate con los detalles prácticos al explicar algo, sin empeñarte en cubrir todos los casos. Si le estás enseñando a alguien cómo funciona algo, empieza por la parte que va a usar, en vez de contarle todo de entrada.",
+      "practice": "Por qué: Mercurio en Sagitario se entiende bien con Saturno en Aries, lo que ayuda a darle forma a una idea general para que otra persona pueda usarla."
+    },
+    "sv": {
+      "headline": "Förklara enkelt och praktiskt",
+      "moon": "Vi har en växande måne i Stenbocken. Stenbocken är praktisk och gillar jämn takt, så månen passar bättre för att börja laga saker och bygga upp rutiner än för snabba resultat.",
+      "situation": "Merkurius i Skytten samspelar lätt med Saturnus i Väduren.",
+      "meaning": "Håll dig till det praktiska när du förklarar något, utan att försöka täcka in allt. Om du visar någon hur något fungerar, börja med den del som personen faktiskt kommer att använda i stället för att dra hela historien.",
+      "practice": "Varför: Merkurius i Skytten samspelar lätt med Saturnus i Väduren, vilket gör det lättare att ge en övergripande idé en form som andra kan använda."
+    },
+    "pt": {
+      "headline": "Dê explicações simples e práticas",
+      "moon": "Temos uma Lua crescente em Capricórnio. Capricórnio é prático e gosta de um ritmo constante: essa Lua favorece começar consertos e criar rotinas, sem pressa por resultados.",
+      "situation": "Mercúrio em Sagitário se entende bem com Saturno em Áries.",
+      "meaning": "Fique nos detalhes práticos na hora de explicar algo, sem tentar cobrir todos os casos. Se você estiver mostrando a alguém como uma coisa funciona, comece pela parte que a pessoa vai usar, em vez de contar tudo de uma vez.",
+      "practice": "Por quê: Mercúrio em Sagitário se entende bem com Saturno em Áries, o que ajuda a dar forma a uma ideia geral para que outra pessoa possa usá-la."
+    }
+  }
+}
