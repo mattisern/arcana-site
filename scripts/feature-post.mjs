@@ -17,6 +17,13 @@
 //               black; the app screen stands whole in a phone, low
 //               on one `side`, so the painting's figures stay in
 //               view; `big` and `small` stand beside the phone.
+//   "centre"    the last picture: a painting fills the whole picture,
+//               dimmed; the phone stands whole in the middle, larger;
+//               `big` stands over it. `zoom` (percent of the
+//               picture's width) and `at` place the painting.
+//
+// No picture names its painting: his word, 2026-12-11, "too much text
+// for humans".
 //
 // The captures are 1320 x 2868 simulator screenshots in
 // <folder>/shots. In the lines, a no-break space keeps two words on
@@ -47,7 +54,7 @@ const BASE = `
 function painting(id) {
   const p = JSON.parse(readFileSync(join(ROOT, 'data', 'paintings.json'), 'utf8')).paintings.find((x) => x.id === id);
   if (!p) throw new Error(`no painting "${id}" in data/paintings.json`);
-  return { url: pathToFileURL(join(ROOT, 'paintings', `${id}.jpg`)).href, credit: `${p.title} · ${p.artist}, ${p.circa}` };
+  return { url: pathToFileURL(join(ROOT, 'paintings', `${id}.jpg`)).href };
 }
 
 function screenHtml(folder, { shot, top = 0, line, size = 84 }) {
@@ -70,18 +77,35 @@ function paintingHtml(folder, { painting: id, at = 'center 40%', box = 840, shot
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><style>${BASE}
   .art { position: absolute; left: 0; top: 0; width: ${W}px; height: ${box}px; background: url('${p.url}') ${at} / cover no-repeat; }
   .fade { position: absolute; left: 0; right: 0; top: ${box - 330}px; height: 332px; background: linear-gradient(180deg, rgba(7,6,5,0) 0%, rgba(7,6,5,0.72) 55%, #070605 100%); }
-  .words { position: absolute; left: ${colLeft}px; width: ${colWidth}px; top: ${box - 110}px; bottom: 104px; display: grid; align-content: center; text-align: left; font-family: 'CG'; }
+  .words { position: absolute; left: ${colLeft}px; width: ${colWidth}px; top: ${box - 110}px; bottom: 64px; display: grid; align-content: center; text-align: left; font-family: 'CG'; }
   h1 { font-weight: 300; font-style: italic; font-size: ${size}px; line-height: ${size < 60 ? 1.14 : 1.05}; letter-spacing: 0.005em; color: #EFE7D9; }
   h2 { margin-top: 22px; font-weight: 300; font-style: italic; font-size: 44px; line-height: 1.14; color: #C8B39C; }
   .phone { position: absolute; left: ${phoneLeft}px; bottom: 64px; width: ${phone}px; height: ${phoneH}px; padding: 9px; border-radius: 56px; background: #1C1916; box-shadow: inset 0 0 0 1.5px #6B6257, 0 0 0 1px #2E2A25, 0 30px 80px rgba(0,0,0,0.8), 0 0 50px rgba(0,0,0,0.55); }
   .screen { width: 100%; height: 100%; border-radius: 48px; overflow: hidden; background: #000; }
   .screen img { display: block; width: 100%; }
   .island { position: absolute; left: 50%; top: 19px; width: ${Math.round(phone * 0.27)}px; height: ${Math.round(phone * 0.078)}px; margin-left: -${Math.round(phone * 0.135)}px; border-radius: 40px; background: #000; }
-  .credit { position: absolute; left: ${colLeft}px; width: ${colWidth}px; bottom: 64px; font-family: 'CG'; font-weight: 400; font-size: 21px; letter-spacing: 0.05em; color: #6F6254; }
 </style></head><body><div class="art"></div><div class="fade"></div>
   <div class="words"><h1>${esc(big)}</h1>${small ? `<h2>${esc(small)}</h2>` : ''}</div>
   <div class="phone"><div class="screen"><img src="${pathToFileURL(join(folder, shot)).href}" alt=""></div><div class="island"></div></div>
-  <div class="credit">${esc(p.credit)}</div></body></html>`;
+</body></html>`;
+}
+
+function centreHtml(folder, { painting: id, at = 'center', zoom, shot, big, size = 47, dim = 0.5, phone = 430 }) {
+  const p = painting(id);
+  const phoneH = Math.round((phone - 22) * 2868 / 1320) + 22;
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><style>${BASE}
+  .art { position: absolute; inset: 0; background: url('${p.url}') ${at} / ${zoom ? `${zoom}% auto` : 'cover'} no-repeat; }
+  .dim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,6,5,${Math.min(0.92, dim + 0.3)}) 0%, rgba(7,6,5,${dim + 0.12}) 30%, rgba(7,6,5,${dim}) 60%, rgba(7,6,5,${dim + 0.2}) 100%); }
+  .words { position: absolute; left: 80px; right: 80px; top: 44px; height: ${H - phoneH - 44 - 62 - 30}px; display: grid; align-content: center; justify-items: center; text-align: center; font-family: 'CG'; text-shadow: 0 2px 22px rgba(7,6,5,0.9), 0 0 4px rgba(7,6,5,0.6); }
+  h1 { font-weight: 300; font-style: italic; font-size: ${size}px; line-height: ${size < 60 ? 1.13 : 1.05}; letter-spacing: 0.005em; color: #F4EDE0; text-wrap: balance; }
+  .phone { position: absolute; left: ${(W - phone) / 2}px; bottom: 62px; width: ${phone}px; height: ${phoneH}px; padding: 11px; border-radius: 66px; background: #1C1916; box-shadow: inset 0 0 0 1.5px #6B6257, 0 0 0 1px #2E2A25, 0 30px 90px rgba(0,0,0,0.75), 0 0 60px rgba(0,0,0,0.5); }
+  .screen { width: 100%; height: 100%; border-radius: 56px; overflow: hidden; background: #000; }
+  .screen img { display: block; width: 100%; }
+  .island { position: absolute; left: 50%; top: 22px; width: ${Math.round(phone * 0.27)}px; height: ${Math.round(phone * 0.078)}px; margin-left: -${Math.round(phone * 0.135)}px; border-radius: 40px; background: #000; }
+</style></head><body><div class="art"></div><div class="dim"></div>
+  <div class="words"><h1>${esc(big)}</h1></div>
+  <div class="phone"><div class="screen"><img src="${pathToFileURL(join(folder, shot)).href}" alt=""></div><div class="island"></div></div>
+</body></html>`;
 }
 
 function findChrome() {
@@ -111,7 +135,7 @@ const folder = resolve(ROOT, name);
 const post = JSON.parse(readFileSync(join(folder, 'post.json'), 'utf8'));
 const chrome = findChrome();
 for (const picture of post.pictures) {
-  const html = picture.kind === 'screen' ? screenHtml(folder, picture) : paintingHtml(folder, picture);
+  const html = ({ screen: screenHtml, painting: paintingHtml, centre: centreHtml })[picture.kind](folder, picture);
   shoot(chrome, html, join(folder, picture.file));
   console.log(`drawn ${name}/${picture.file}`);
 }
