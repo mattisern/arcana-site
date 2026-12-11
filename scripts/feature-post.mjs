@@ -1,0 +1,118 @@
+#!/usr/bin/env node
+// A post about one feature of the app, for Mattis to post by hand
+// (docs/posts.md in the app's repo, rule 23). Draws the pictures a
+// folder's post.json describes into that folder; sends nothing.
+//
+//   node scripts/feature-post.mjs hearth-post
+//
+// Two kinds of picture, both 1080 x 1350, both set in the APP'S
+// typeface (Cormorant Garamond), because a line in the site's
+// typeface over an app screen looked wrong to him:
+//
+//   "screen"    the first picture: one app screen fills the picture
+//               from `top` (in the capture's own pixels, so the
+//               screen's header can be cut away), under one `line`.
+//   "painting"  every picture after it: a painting from the app's
+//               archive fills the top `box` pixels and fades to
+//               black; the app screen stands whole in a phone, low
+//               on one `side`, so the painting's figures stay in
+//               view; `big` and `small` stand beside the phone.
+//
+// The captures are 1320 x 2868 simulator screenshots in
+// <folder>/shots. In the lines, a no-break space keeps two words on
+// one line.
+//
+// AFTER A CHANGE: raise "v" in post.json and put the same number in
+// the page's picture addresses (?v=N). The site keeps a picture for
+// four hours under one address, so without it the page shows the
+// old picture.
+
+import { execFileSync } from 'node:child_process';
+import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const W = 1080;
+const H = 1350;
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/ /g, '&nbsp;');
+const font = (file) => pathToFileURL(join(ROOT, 'fonts', file)).href;
+const BASE = `
+  @font-face { font-family: 'CG'; font-weight: 300; font-style: italic; src: url('${font('CormorantGaramond_300Light_Italic.ttf')}'); }
+  @font-face { font-family: 'CG'; font-weight: 400; font-style: normal; src: url('${font('CormorantGaramond_400Regular.ttf')}'); }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: ${W}px; height: ${H}px; overflow: hidden; background: #070605; }`;
+
+function painting(id) {
+  const p = JSON.parse(readFileSync(join(ROOT, 'data', 'paintings.json'), 'utf8')).paintings.find((x) => x.id === id);
+  if (!p) throw new Error(`no painting "${id}" in data/paintings.json`);
+  return { url: pathToFileURL(join(ROOT, 'paintings', `${id}.jpg`)).href, credit: `${p.title} · ${p.artist}, ${p.circa}` };
+}
+
+function screenHtml(folder, { shot, top = 0, line, size = 84 }) {
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><style>${BASE}
+  h1 { font-family: 'CG'; font-weight: 300; font-style: italic; color: #EFE7D9; text-align: center; text-wrap: balance; line-height: 1.06; letter-spacing: 0.005em; }
+  img { position: absolute; left: 0; top: ${-Math.round(top * W / 1320)}px; width: ${W}px; }
+  .foot { position: absolute; left: 0; right: 0; bottom: 0; height: 240px; background: linear-gradient(0deg, #070605 0%, rgba(7,6,5,0) 100%); }
+  h1 { position: absolute; left: 100px; right: 100px; top: 56px; height: 300px; display: grid; place-items: center; font-size: ${size}px; }
+</style></head><body><img src="${pathToFileURL(join(folder, shot)).href}" alt=""><div class="foot"></div><h1><span>${esc(line)}</span></h1></body></html>`;
+}
+
+function paintingHtml(folder, { painting: id, at = 'center 40%', box = 840, shot, side = 'right', big, small, size = 76, phone = 350 }) {
+  const p = painting(id);
+  const phoneH = Math.round((phone - 22) * 2868 / 1320) + 22;
+  const edge = 56;
+  const gap = 44;
+  const phoneLeft = side === 'right' ? W - edge - phone : edge;
+  const colLeft = side === 'right' ? 76 : edge + phone + gap;
+  const colWidth = W - 76 - edge - phone - gap;
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><style>${BASE}
+  .art { position: absolute; left: 0; top: 0; width: ${W}px; height: ${box}px; background: url('${p.url}') ${at} / cover no-repeat; }
+  .fade { position: absolute; left: 0; right: 0; top: ${box - 330}px; height: 332px; background: linear-gradient(180deg, rgba(7,6,5,0) 0%, rgba(7,6,5,0.72) 55%, #070605 100%); }
+  .words { position: absolute; left: ${colLeft}px; width: ${colWidth}px; top: ${box - 110}px; bottom: 104px; display: grid; align-content: center; text-align: left; font-family: 'CG'; }
+  h1 { font-weight: 300; font-style: italic; font-size: ${size}px; line-height: ${size < 60 ? 1.14 : 1.05}; letter-spacing: 0.005em; color: #EFE7D9; }
+  h2 { margin-top: 22px; font-weight: 300; font-style: italic; font-size: 44px; line-height: 1.14; color: #C8B39C; }
+  .phone { position: absolute; left: ${phoneLeft}px; bottom: 64px; width: ${phone}px; height: ${phoneH}px; padding: 9px; border-radius: 56px; background: #1C1916; box-shadow: inset 0 0 0 1.5px #6B6257, 0 0 0 1px #2E2A25, 0 30px 80px rgba(0,0,0,0.8), 0 0 50px rgba(0,0,0,0.55); }
+  .screen { width: 100%; height: 100%; border-radius: 48px; overflow: hidden; background: #000; }
+  .screen img { display: block; width: 100%; }
+  .island { position: absolute; left: 50%; top: 19px; width: ${Math.round(phone * 0.27)}px; height: ${Math.round(phone * 0.078)}px; margin-left: -${Math.round(phone * 0.135)}px; border-radius: 40px; background: #000; }
+  .credit { position: absolute; left: ${colLeft}px; width: ${colWidth}px; bottom: 64px; font-family: 'CG'; font-weight: 400; font-size: 21px; letter-spacing: 0.05em; color: #6F6254; }
+</style></head><body><div class="art"></div><div class="fade"></div>
+  <div class="words"><h1>${esc(big)}</h1>${small ? `<h2>${esc(small)}</h2>` : ''}</div>
+  <div class="phone"><div class="screen"><img src="${pathToFileURL(join(folder, shot)).href}" alt=""></div><div class="island"></div></div>
+  <div class="credit">${esc(p.credit)}</div></body></html>`;
+}
+
+function findChrome() {
+  const places = [process.env.CHROME, '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '/usr/bin/google-chrome', '/usr/bin/chromium-browser', '/usr/bin/chromium'];
+  const found = places.find((p) => p && existsSync(p));
+  if (!found) throw new Error('no Chrome found; set CHROME to its path');
+  return found;
+}
+
+// Headless Chrome sometimes writes no file on the first try.
+function shoot(chrome, html, out) {
+  rmSync(out, { force: true });
+  for (let i = 0; i < 4 && !existsSync(out); i += 1) {
+    const work = mkdtempSync(join(tmpdir(), 'feature-post-'));
+    try {
+      const file = join(work, 'p.html');
+      writeFileSync(file, html);
+      execFileSync(chrome, ['--headless=new', '--no-sandbox', '--disable-gpu', '--hide-scrollbars', '--force-device-scale-factor=1', `--window-size=${W},${H}`, '--allow-file-access-from-files', '--virtual-time-budget=3000', `--user-data-dir=${join(work, 'profile')}`, `--screenshot=${out}`, pathToFileURL(file).href], { stdio: 'ignore' });
+    } catch { /* try again */ } finally { rmSync(work, { recursive: true, force: true }); }
+  }
+  if (!existsSync(out)) throw new Error(`not drawn: ${out}`);
+}
+
+const name = process.argv[2];
+if (!name) throw new Error('usage: node scripts/feature-post.mjs <folder>');
+const folder = resolve(ROOT, name);
+const post = JSON.parse(readFileSync(join(folder, 'post.json'), 'utf8'));
+const chrome = findChrome();
+for (const picture of post.pictures) {
+  const html = picture.kind === 'screen' ? screenHtml(folder, picture) : paintingHtml(folder, picture);
+  shoot(chrome, html, join(folder, picture.file));
+  console.log(`drawn ${name}/${picture.file}`);
+}
+console.log(`\nThe page's picture addresses must end in ?v=${post.v}.`);

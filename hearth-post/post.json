@@ -1,0 +1,48 @@
+{
+  "about": "The Hearth: the post Mattis put on Instagram by hand on 2026-12-11. docs/posts.md (in the app's repo), rule 23. Drawn by scripts/feature-post.mjs.",
+  "v": 6,
+  "words": "For the friends you practice with. On iPhone and Android.\n\n#occult #witchcraft #magic",
+  "pictures": [
+    {
+      "file": "1-good-vibes.png",
+      "kind": "screen",
+      "shot": "shots/hearth-10.png",
+      "top": 312,
+      "size": 84,
+      "line": "Don’t ask your friends for good vibes. Ask them for magic."
+    },
+    {
+      "file": "2-gather.png",
+      "kind": "painting",
+      "painting": "magic-circle-waterhouse",
+      "at": "center 78%",
+      "box": 900,
+      "shot": "shots/hearth-20.png",
+      "side": "right",
+      "big": "Gather your friends around one wish.",
+      "small": "Each one adds their light."
+    },
+    {
+      "file": "3-full-moon.png",
+      "kind": "painting",
+      "painting": "moonlight-marine-friedrich",
+      "at": "center 40%",
+      "box": 840,
+      "shot": "shots/moon.png",
+      "side": "right",
+      "size": 70,
+      "big": "On the full moon, everyone practices on the same night."
+    },
+    {
+      "file": "4-last.png",
+      "kind": "painting",
+      "painting": "astronomer-vermeer",
+      "at": "center 30%",
+      "box": 800,
+      "shot": "shots/1-magic-is.png",
+      "side": "left",
+      "size": 50,
+      "big": "If you want to learn how to practice the occult, based on the historical tradition, download Practicing Magic on the App Store or Google Play."
+    }
+  ]
+}
