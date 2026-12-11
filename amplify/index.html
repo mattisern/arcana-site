@@ -8,7 +8,7 @@
 <!-- Opened only from a link a person sends. Not a page to find by search. -->
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#0B0A09">
+<meta name="theme-color" content="#070605">
 <meta property="og:title" content="Amplify a friend">
 <meta property="og:description" content="One colour, one word, one breath.">
 <meta property="og:site_name" content="Practicing Magic">
@@ -16,7 +16,7 @@
 <link rel="icon" href="/icon-1024.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,500;1,6..72,300&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,300;1,400&display=block" rel="stylesheet">
 <!--
   THE AMPLIFY PAGE (arcana [F233], 2026-11-30). A person using Arcana
   sends this link to a friend. The friend does not need the app.
@@ -36,99 +36,137 @@
   checked as six hex digits before it is used, so a hand-made link can
   put nothing on this page but text and a colour.
 -->
+<!--
+  THE LOOK (2026-12-11) is the app's own page for a friend's ask
+  (arcana app/amplify.tsx; docs/design/hearth-vela.md, "A friend's
+  ask"), number for number: the ground #070605, Cormorant Garamond, no
+  ball of colour but one round light in the friend's colour with their
+  words standing in it, "Done" as a plain word, and nothing moving at
+  Done. The app's frame is 402 wide; a narrower phone draws the light
+  in with its width. What differs from the app: the site's name stands
+  where the app has "Amplification" and a ✕, and the small link stands
+  under the place of "Done".
+-->
 <style>
   * { box-sizing: border-box; }
-  html, body { margin: 0; padding: 0; background: #0B0A09; min-height: 100%; }
-  body { color: #EDE9E3; font-family: 'EB Garamond', Garamond, Georgia, serif;
+  html, body { margin: 0; padding: 0; background: #070605; min-height: 100%; }
+  body { color: #EFE7D9; font-family: 'Cormorant Garamond', Garamond, Georgia, serif;
          -webkit-font-smoothing: antialiased; }
-  a { color: #EDE9E3; text-decoration: none; }
-  a:hover { color: #D8B778; }
+  a { text-decoration: none; }
 
-  .page { min-height: 100svh; display: grid; justify-items: center; align-content: start;
-          padding: 26px 28px calc(40px + env(safe-area-inset-bottom)); text-align: center; }
-  .wordmark { font-size: 19px; letter-spacing: 0.32em; text-indent: 0.32em;
-              font-variant-caps: all-small-caps; font-feature-settings: 'c2sc' 1, 'smcp' 1; }
-  .wordmark a { color: #A5A099; }
-  .wordmark a:hover { color: #D8B778; }
-  .mark { margin-bottom: 18px; overflow: visible; }
+  /* One column, the app's frame: 402 wide, and as tall as the window
+     up to the frame's 874. The lights may reach past the column; the
+     page cuts them at the window. */
+  .page { position: relative; overflow: hidden; min-height: 100svh; display: grid; justify-items: center; }
+  .frame { position: relative; width: 100%; max-width: 402px; min-height: min(100svh, 874px);
+           display: flex; flex-direction: column; align-items: center; text-align: center;
+           padding: calc(18px + env(safe-area-inset-top)) 0 calc(14px + env(safe-area-inset-bottom)); }
+  .frame > * { position: relative; }
 
-  .kicker { margin-top: 22px; font-family: Newsreader, Georgia, serif; font-size: 11px; font-weight: 500;
-            letter-spacing: 0.32em; text-indent: 0.32em; text-transform: uppercase; color: #D8B778; }
-  h1 { margin: 10px 0 0; font-weight: 400; font-size: clamp(26px, 7vw, 36px); line-height: 1.1;
-       text-wrap: balance; }
+  /* The header's row, 44 high: the name in the header's letters. */
+  .name { height: 44px; display: flex; align-items: center; }
+  .name a { color: #C8B39C; font-size: 13px; font-weight: 500; line-height: 1;
+            letter-spacing: 0.42em; padding-left: 0.42em; text-transform: uppercase; }
+  .name a:hover, .name a:active { color: #FAB36D; }
 
-  /* The colour: one soft light on the dark, nothing drawn over it. */
-  .light { --c: #D8B778; margin-top: 20px; width: min(150px, 42vw); aspect-ratio: 1; border-radius: 50%;
-           background: radial-gradient(circle at 50% 50%, var(--c) 0%, var(--c) 34%, transparent 70%);
-           opacity: 0.92; animation: breathe 7s ease-in-out infinite; }
-  @keyframes breathe { 0%, 100% { transform: scale(0.94); opacity: 0.78; } 50% { transform: scale(1); opacity: 0.96; } }
-  @media (prefers-reduced-motion: reduce) { .light { animation: none; } }
+  /* The first line's place: at least 60 high, 40 under the header. */
+  .lead { margin-top: 40px; min-height: 60px; padding: 0 24px; display: grid; justify-items: center; align-content: start; }
+  .kicker { font-size: 11.5px; font-weight: 500; line-height: 14px; letter-spacing: 0.34em;
+            padding-left: 0.34em; text-transform: uppercase; color: #E99E5E; margin-bottom: 8px; }
+  .lead h1, .lead p { margin: 0; max-width: 330px; font-style: italic; font-weight: 400; font-size: 22px;
+                      line-height: 30px; color: #EFE7D9; text-wrap: balance; }
 
-  .word { margin-top: 8px; font-size: clamp(30px, 9vw, 44px); line-height: 1.12; font-style: italic;
-          overflow-wrap: anywhere; max-width: 100%; }
+  /* The friend's words, in the middle of what is left, at least 30
+     clear above and under. */
+  .middle { flex: 1; align-self: stretch; min-height: 116px; padding: 30px 26px;
+            display: flex; align-items: center; justify-content: center; }
+  .word { position: relative; max-width: 350px; font-style: italic; font-weight: 300; font-size: 46px;
+          line-height: 56px; color: #EFE7D9; overflow-wrap: anywhere; text-wrap: balance; }
 
-  .how { margin: 18px 0 0; max-width: 330px; font-size: 20px; line-height: 1.5; text-wrap: pretty; }
+  /* THE FRIEND'S LIGHT: 540 round on a 402 frame, its centre 30 under
+     the middle of the words, the colour at 58 % in the centre, 24 % at
+     48 % of the way out, nothing at the rim. */
+  .light { --c: #E99E5E; position: absolute; left: 50%; top: calc(50% + 30px);
+           width: min(540px, 134.33vw); aspect-ratio: 1; transform: translate(-50%, -50%);
+           border-radius: 50%; pointer-events: none;
+           background: radial-gradient(circle closest-side,
+             color-mix(in srgb, var(--c) 58%, transparent) 0%,
+             color-mix(in srgb, var(--c) 24%, transparent) 48%,
+             color-mix(in srgb, var(--c) 0%, transparent) 100%); }
 
-  button.done { margin-top: 22px; appearance: none; background: transparent; cursor: pointer;
-                border: 1px solid #D8B778; color: #D8B778; border-radius: 2px;
-                padding: 17px 44px 16px; font-family: Newsreader, Georgia, serif; font-size: 12px;
-                font-weight: 500; letter-spacing: 0.32em; text-indent: 0.32em; text-transform: uppercase; }
-  button.done:active { background: #D8B778; color: #0B0A09; }
+  /* THE CANDLE, where there is no colour to show: the app's glow, its
+     centre 40 above the foot. */
+  .candle { position: absolute !important; left: -120px; right: -120px; bottom: -300px; height: 680px;
+            border-radius: 50%; pointer-events: none;
+            background: radial-gradient(ellipse closest-side, rgba(156, 83, 19, 0.45) 0%,
+              rgba(83, 35, 10, 0.2) 55%, rgba(83, 35, 10, 0) 100%); }
 
-  .after { margin-top: 36px; display: grid; justify-items: center; }
-  .after p { margin: 0; max-width: 330px; font-size: 20px; line-height: 1.5; text-wrap: pretty; }
+  /* The instruction's place, 72 high; "Done", 46 high, 40 under it.
+     After Done both places stay, empty: nothing moves. */
+  .how { height: 72px; padding: 0 24px; display: flex; align-items: center; justify-content: center; }
+  .how p { margin: 0; max-width: 300px; font-style: italic; font-weight: 400; font-size: 17px;
+           line-height: 24px; color: #C8B39C; text-wrap: balance; }
+  .donebox { margin-top: 40px; height: 46px; }
+  button.done { appearance: none; -webkit-appearance: none; margin: 0; padding: 0; border: 0; background: none;
+                cursor: pointer; width: 220px; height: 46px; color: #EFE7D9; font-family: inherit;
+                font-size: 25px; font-weight: 400; line-height: 46px; letter-spacing: 0.02em;
+                -webkit-tap-highlight-color: transparent; }
+  button.done:hover, button.done:active { color: #FAB36D; }
+  button.done:focus-visible, .get:focus-visible, .name a:focus-visible { outline: 1px solid #FAB36D; outline-offset: 2px; border-radius: 2px; }
+
   /* A SMALL LINK, AFTER, FOR WHOEVER WANTS IT (his word, 2026-11-30:
      "a small link afterwards when they are done if THEY want to install
      Arcana"). No sentence selling the app, no store banner on top. */
-  .about { margin-top: 44px; display: grid; justify-items: center; }
-  .get { font-family: Newsreader, Georgia, serif; font-size: 11px; font-weight: 500;
-         letter-spacing: 0.28em; text-indent: 0.28em; text-transform: uppercase; color: #A5A099;
-         border-bottom: 1px solid #3C3833; padding-bottom: 4px; }
-  .get:hover { color: #D8B778; border-color: #D8B778; }
+  .about { height: 44px; display: flex; align-items: center; }
+  .get { color: #D9B696; font-size: 11.5px; font-weight: 500; line-height: 14px;
+         letter-spacing: 0.34em; padding-left: 0.34em; text-transform: uppercase; }
+  .get:hover, .get:active { color: #EFE7D9; }
+
+  /* The light comes up over 600 ms and the words over its last 300,
+     as in the app. Nothing fades for someone who asked for less motion. */
+  @keyframes up { from { opacity: 0; } to { opacity: 1; } }
+  .light { animation: up 600ms linear both; }
+  .word { animation: up 300ms linear 300ms both; }
+  @media (prefers-reduced-motion: reduce) { .light, .word { animation: none; } }
 
   [hidden] { display: none !important; }
+  .gone { visibility: hidden; }
 </style>
 </head>
 <body>
 <div class="page">
+<div class="frame">
 
-  <svg class="mark" viewBox="0 0 48 48" width="30" height="30" fill="none" stroke="#D8B778" stroke-width="1" aria-hidden="true">
-    <mask id="arcana-mark"><rect x="-2" y="-2" width="52" height="52" fill="white"></rect><rect x="19.9" y="19.9" width="8.2" height="8.2" transform="rotate(45 24 24)" fill="black" stroke="none"></rect></mask>
-    <g mask="url(#arcana-mark)"><line x1="24" y1="0" x2="24" y2="48"></line><line x1="0" y1="24" x2="48" y2="24"></line><line x1="12.1" y1="12.1" x2="35.9" y2="35.9"></line><line x1="12.1" y1="35.9" x2="35.9" y2="12.1"></line></g>
-    <rect x="20.8" y="20.8" width="6.4" height="6.4" transform="rotate(45 24 24)"></rect>
-  </svg>
-  <div class="wordmark"><a href="https://arcana.lightly.io/">Practicing Magic</a></div>
+  <div class="candle" id="candle" aria-hidden="true" hidden></div>
 
-  <!-- The ask: shown when the link is whole. -->
-  <div id="ask" hidden>
-    <div class="kicker" data-t="kicker"></div>
-    <h1 data-t="lead"></h1>
-    <div style="display:grid;justify-items:center">
-      <div class="light" id="light" role="img"></div>
-      <!-- No name under the colour and no line under the instruction
-           (his word, 2026-12-01: remove "nobody has to say what it is
-           for" and the description of the colour). The name is still
-           read out for someone who cannot see the colour. -->
-      <div class="word" id="word"></div>
-    </div>
-    <div id="before" style="display:grid;justify-items:center">
-      <p class="how" data-t="how"></p>
-      <button class="done" id="done" type="button" data-t="done"></button>
-    </div>
-    <div class="after" id="after" hidden>
-      <p data-t="after"></p>
-    </div>
+  <div class="name"><a href="https://arcana.lightly.io/">Practicing Magic</a></div>
+
+  <!-- The first line's place: the ask, what Done leaves, or a link
+       with a part missing. -->
+  <div class="lead">
+    <div class="kicker" id="kicker" data-t="kicker" hidden></div>
+    <h1 id="lead" data-t="lead" hidden></h1>
+    <p id="after" data-t="after" hidden></p>
+    <p id="broken" data-t="broken" hidden></p>
   </div>
 
-  <!-- A link with a part missing. -->
-  <div id="broken" hidden>
-    <p class="how" data-t="broken"></p>
+  <div class="middle">
+    <!-- No name under the colour and no line under the instruction
+         (his word, 2026-12-01: remove "nobody has to say what it is
+         for" and the description of the colour). The name is still
+         read out for someone who cannot see the colour. -->
+    <div class="light" id="light" role="img" hidden></div>
+    <div class="word" id="word" hidden></div>
   </div>
 
-  <div class="about" id="about" hidden>
-    <a class="get" href="https://practicingmagic.app/?s=amplify" rel="noopener noreferrer" data-t="get"></a>
+  <div class="how"><p id="how" data-t="how" hidden></p></div>
+  <div class="donebox"><button class="done" id="done" type="button" data-t="done" hidden></button></div>
+
+  <div class="about">
+    <a class="get" id="about" href="https://practicingmagic.app/?s=amplify" rel="noopener noreferrer" data-t="get" hidden></a>
   </div>
 
+</div>
 </div>
 <script>
 (function () {
@@ -185,6 +223,42 @@
     try { localStorage.setItem('amplified:' + id, '1'); } catch (e) { /* a private window forgets */ }
   }
 
+  // THE LIGHT FOR A COLOUR TOO DARK TO SEE, the app's rule (arcana
+  // lib/askLight.ts): a colour darker than oklch lightness 0.62 is
+  // lifted to 0.62, keeping its hue and as much of its chroma as the
+  // screen can show; nothing is made darker; Strength's deep black has
+  // the designer's own value. Only what this page draws.
+  function askLight(hex) {
+    if (hex.toLowerCase() === '#3a3a45') return '#8E8EA6';
+    var lin = function (c) { return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); };
+    var n = parseInt(hex.slice(1), 16);
+    var r = lin(((n >> 16) & 255) / 255), g = lin(((n >> 8) & 255) / 255), b = lin((n & 255) / 255);
+    var l = Math.cbrt(0.4122214708 * r + 0.5363325363 * g + 0.0514459929 * b);
+    var m = Math.cbrt(0.2119034982 * r + 0.6806995451 * g + 0.1073969566 * b);
+    var s = Math.cbrt(0.0883024619 * r + 0.2817188376 * g + 0.6299787005 * b);
+    var L = 0.2104542553 * l + 0.793617785 * m - 0.0040720468 * s;
+    var A = 1.9779984951 * l - 2.428592205 * m + 0.4505937099 * s;
+    var B = 0.0259040371 * l + 0.7827717662 * m - 0.808675766 * s;
+    if (L >= 0.62) return hex;
+    var rgbAt = function (keep) {
+      var a = A * keep, bb = B * keep;
+      var l3 = Math.pow(0.62 + 0.3963377774 * a + 0.2158037573 * bb, 3);
+      var m3 = Math.pow(0.62 - 0.1055613458 * a - 0.0638541728 * bb, 3);
+      var s3 = Math.pow(0.62 - 0.0894841775 * a - 1.291485548 * bb, 3);
+      return [4.0767416621 * l3 - 3.3077115913 * m3 + 0.2309699292 * s3,
+              -1.2684380046 * l3 + 2.6097574011 * m3 - 0.3413193965 * s3,
+              -0.0041960863 * l3 - 0.7034186147 * m3 + 1.707614701 * s3];
+    };
+    var shown = function (rgb) { return rgb.every(function (c) { return c >= -0.0005 && c <= 1.0005; }); };
+    var keep = 1, rgb = rgbAt(1);
+    for (var step = 0; step < 24 && !shown(rgb); step++) { keep -= 1 / 24; rgb = rgbAt(keep); }
+    return '#' + rgb.map(function (c) {
+      c = Math.min(1, Math.max(0, c));
+      c = c <= 0.0031308 ? 12.92 * c : 1.055 * Math.pow(c, 1 / 2.4) - 0.055;
+      return ('0' + Math.round(Math.min(1, Math.max(0, c)) * 255).toString(16)).slice(-2);
+    }).join('');
+  }
+
   function render() {
     var p = new URLSearchParams(location.hash.replace(/^#/, ''));
     var lang = (p.get('l') || navigator.language || 'en').slice(0, 2).toLowerCase();
@@ -201,24 +275,40 @@
     var word = (p.get('w') || '').trim().slice(0, 40);
     var whole = !!(hex && word);
 
-    show('ask', whole);
+    // A link with a part missing: its one line over the candle, and
+    // the small link.
     show('broken', !whole);
+    show('candle', !whole);
+    show('light', whole);
+    show('word', whole);
+    show('kicker', false);
+    show('lead', false);
+    show('after', false);
+    show('how', false);
+    show('done', false);
     show('about', !whole);
     if (!whole) return;
 
     var light = document.getElementById('light');
-    light.style.setProperty('--c', hex);
+    light.style.setProperty('--c', askLight(hex));
     light.setAttribute('aria-label', name);
     document.getElementById('word').textContent = word;
 
+    // After Done the first line changes and the small link comes. The
+    // places of the instruction and of "Done" stay, empty.
     function finished() {
-      show('before', false);
+      show('kicker', false);
+      show('lead', false);
+      show('how', false);
+      show('done', false);
       show('after', true);
       show('about', true);
     }
     if (id && remembered(id)) { finished(); return; }
-    show('before', true);
-    show('after', false);
+    show('kicker', true);
+    show('lead', true);
+    show('how', true);
+    show('done', true);
 
     document.getElementById('done').onclick = function () {
       finished();
