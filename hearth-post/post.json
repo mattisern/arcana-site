@@ -1,6 +1,6 @@
 {
   "about": "The Hearth: made on 2026-12-11 for Mattis to post on Instagram by hand. docs/posts.md (in the app's repo), rule 23. Drawn by scripts/feature-post.mjs.",
-  "v": 6,
+  "v": 7,
   "words": "For the friends you practice with. On iPhone and Android.\n\n#occult #witchcraft #magic",
   "pictures": [
     {
@@ -35,13 +35,13 @@
     },
     {
       "file": "4-last.png",
-      "kind": "painting",
+      "kind": "centre",
       "painting": "astronomer-vermeer",
-      "at": "center 30%",
-      "box": 800,
+      "at": "30% 20%",
+      "zoom": 170,
+      "dim": 0.42,
       "shot": "shots/1-magic-is.png",
-      "side": "left",
-      "size": 50,
+      "size": 47,
       "big": "If you want to learn how to practice the occult, based on the historical tradition, download Practicing Magic on the App Store or Google Play."
     }
   ]
