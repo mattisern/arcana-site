@@ -1,0 +1,79 @@
+{
+  "about": "The hoodie post: made on 2026-12-11 for Mattis to post on Instagram by hand. docs/posts.md (in the app's repo), rule 24. Drawn by scripts/law-post.mjs. His yes to picture 3 (the knot): 2026-12-12. Not posted when this was written; he posts it when he wants to.",
+  "v": 2,
+  "words": "The scholar who wrote that law down called it a mistake. You kept the hoodie anyway.\n\n#occult #witchcraft #magic",
+  "pictures": [
+    {
+      "file": "1-hoodie.png",
+      "kind": "first",
+      "painting": "flaming-june-leighton",
+      "box": 1080,
+      "fade": 430,
+      "big": "You still sleep\nin their hoodie.",
+      "small": "Magic has a law for that."
+    },
+    {
+      "file": "2-law.png",
+      "kind": "law",
+      "painting": "flaming-june-leighton",
+      "at": "42% 27%",
+      "lead": "You feel it is still tied to them.\nThe *Law of Contact* says it is:",
+      "quote": "things which have once been in contact with each other continue to act on each other at a distance after the physical contact has been severed.",
+      "source": "frazer-golden-bough/chapter-03-1.txt",
+      "credit": "James George Frazer\nThe Golden Bough, 1922"
+    },
+    {
+      "file": "3-act.png",
+      "kind": "rite",
+      "painting": "flaming-june-leighton",
+      "at": "60% 66%",
+      "big": "Tonight, do not put it on.",
+      "steps": [
+        "Tie the sleeves in one knot.",
+        "Say their name into the knot.",
+        "Leave it by your bed.",
+        "At first light, untie it and say: *it is undone.*",
+        "Then it leaves the house."
+      ],
+      "for": "An act for letting someone go."
+    },
+    {
+      "file": "4-last.png",
+      "kind": "copy",
+      "from": "hearth-post/4-last.png"
+    }
+  ],
+  "more": [
+    {
+      "file": "more/first-kept.png",
+      "kind": "first",
+      "painting": "soul-of-the-rose-waterhouse",
+      "at": "center 12%",
+      "fade": 620,
+      "big": "You kept something\nof theirs.",
+      "small": "Magic has a law for that."
+    },
+    {
+      "file": "more/next-fake-it.png",
+      "kind": "first",
+      "painting": "napoleon-alps-david",
+      "at": "center 10%",
+      "fade": 560,
+      "big": "“Fake it till\nyou make it.”",
+      "small": "That is the first law of magic."
+    },
+    {
+      "file": "more/next-same-time.png",
+      "kind": "first",
+      "painting": "two-sisters-on-terrace-renoir",
+      "at": "center 72%",
+      "box": 1010,
+      "fade": 250,
+      "size": 78,
+      "smallSize": 50,
+      "foot": 64,
+      "big": "You and your best friend said the same thing at the same time.",
+      "small": "Magic has a doctrine for that."
+    }
+  ]
+}
