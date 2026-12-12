@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-12",
+  "quality": "Groundedness",
+  "source": "wizard",
+  "category": "Attune",
+  "copy": {
+    "en": {
+      "for": "For groundedness",
+      "act": "Lay a folded towel on the floor and set an upturned palm beside it. Lift the towel onto your palm, feel its weight settle, then lower it to the same spot.",
+      "why": "A folded cloth gathers its weight into a small space. Take that weight from the floor and the hand becomes its footing for a moment. Set the cloth back where it lay and the spell closes at the place it began. The weight has passed through the body without losing its place: that is how the rite gives groundedness a hold.",
+      "sky": "Saturn’s day lends weight to the return. The waxing crescent in Capricorn favors building from a firm base, even as Sagittarius season draws the eye farther afield.",
+      "share": "Granite beneath moss"
+    },
+    "es": {
+      "for": "Para el arraigo",
+      "act": "Pon un cojín en el suelo y hunde despacio el centro con la palma abierta. Retira la mano, pero deja el cojín donde está hasta el anochecer.",
+      "why": "Un cojín cede bajo la palma sin perder el apoyo que tiene debajo. Al hundirlo contra el suelo, le das al peso un lugar donde asentarse sin que tenga que endurecerse. La tela recupera su forma, pero el cojín sigue en contacto con el lugar que recibió la presión. Dejarlo ahí prolonga el gesto después de retirar la mano.",
+      "sky": "Saturno, que rige el día y gobierna Capricornio, da firmeza al asiento. La luna creciente lo va afianzando bajo el impulso viajero de Sagitario.",
+      "share": "Raíces entre rocas"
+    },
+    "sv": {
+      "for": "För förankring",
+      "act": "Vik en handduk på mitten två gånger och lägg den plant på golvet med den vikta kanten vänd mot dig.",
+      "why": "En vikning samlar det som breder ut sig utan att något behöver skäras bort. Varje gång tyget viks får det fler lager som vilar på samma yta. När du lägger handduken plant får de samlade lagren stöd underifrån. Den vikta kanten mot dig låter verkets fäste vara vänt åt ditt håll: det är där tyget håller samman även när du har släppt det.",
+      "sky": "Saturnus ger tyngd åt det som lagts till rätta. Den växande månskäran i Stenbocken låter den lilla vikningen bli början på ett stadigare fäste.",
+      "share": "Tallrot kring granit"
+    },
+    "pt": {
+      "for": "Para a firmeza",
+      "act": "Deite uma toalha dobrada no chão e desdobre uma aba de cada vez, sem erguer a parte já pousada. Deixe-a aberta por um instante.",
+      "why": "O pano dobrado guarda em pouco espaço uma superfície maior. Quando uma parte se abre sem levantar a que já repousa, a firmeza do apoio passa à dobra seguinte. É assim que o rito firma: não prendendo as pontas, mas dando a cada porção do pano onde assentar. No fim, o peso se reparte por toda a superfície.",
+      "sky": "Saturno rege o apoio que dura, e a Lua em Capricórnio reforça esse parentesco com a terra. Na fase crescente, cada dobra aberta amplia o que já tem base.",
+      "share": "Carvalho bem enraizado"
+    }
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "version": 2,
+  "date": "2026-12-12",
+  "snapshotAt": "2026-12-12T12:00:00.000Z",
+  "generatedAt": "2026-12-11T00:06:03.600Z",
+  "model": "openai/gpt-6.2-sol",
+  "facts": {
+    "date": "2026-12-12",
+    "snapshotAt": "2026-12-12T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waxing Crescent",
+      "angle": 37.5
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Sagittarius",
+        "degree": 20.5,
+        "longitude": 260.5,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Capricorn",
+        "degree": 28,
+        "longitude": 298,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Sagittarius",
+        "degree": 9.4,
+        "longitude": 249.4,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Scorpio",
+        "degree": 5.8,
+        "longitude": 215.8,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 5.8,
+        "longitude": 155.8,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 27,
+        "longitude": 147,
+        "retrograde": false
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 7.9,
+        "longitude": 7.9,
+        "retrograde": false
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 3,
+        "longitude": 63,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.6,
+        "longitude": 1.6,
+        "retrograde": true
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 3.8,
+        "longitude": 303.8,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Venus",
+        "second": "Mars",
+        "kind": "sextile",
+        "orb": 0
+      },
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 0.8
+      },
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 1.4
+      },
+      {
+        "first": "Mercury",
+        "second": "Saturn",
+        "kind": "trine",
+        "orb": 1.5
+      },
+      {
+        "first": "Venus",
+        "second": "Pluto",
+        "kind": "square",
+        "orb": 2
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2.2
+      },
+      {
+        "first": "Mars",
+        "second": "Uranus",
+        "kind": "square",
+        "orb": 2.8
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Say what you can do",
+      "moon": "We have a growing Moon on its last day in Capricorn before Aquarius. Capricorn likes steady work, so it suits starting chores and making repairs, not rushing them.",
+      "situation": "Mercury in Sagittarius works easily with Saturn in Aries.",
+      "meaning": "Say what you can do, and go easy on promising more than that. If you’re offering to help, it’s worth being clear about how much you can take on, even if it sounds less generous than you’d like.",
+      "practice": "Why: Mercury in Sagittarius works easily with Saturn in Aries, which helps us put into words what we can actually follow through on."
+    },
+    "es": {
+      "headline": "Di lo que puedes hacer",
+      "moon": "Tenemos una Luna creciente en su último día en Capricornio antes de pasar a Acuario. Capricornio favorece el trabajo constante: va bien para empezar tareas y hacer arreglos sin prisas.",
+      "situation": "Mercurio en Sagitario se entiende bien con Saturno en Aries.",
+      "meaning": "Di lo que puedes hacer y procura no prometer más de la cuenta. Si te ofreces a ayudar, vale la pena aclarar de cuánto puedes encargarte, aunque tu oferta suene menos generosa de lo que te gustaría.",
+      "practice": "Por qué: Mercurio en Sagitario se entiende bien con Saturno en Aries, y eso nos ayuda a decir con claridad qué podemos cumplir de verdad."
+    },
+    "sv": {
+      "headline": "Säg vad du kan göra",
+      "moon": "Vi har en växande måne på sin sista dag i Stenbocken innan den går in i Vattumannen. Stenbocken gillar stadigt arbete: börja med sysslor och laga saker utan att hasta.",
+      "situation": "Merkurius i Skytten samspelar lätt med Saturnus i Väduren.",
+      "meaning": "Säg vad du kan göra och lova helst inte mer än så. Om du erbjuder dig att hjälpa till är det bra att säga hur mycket du kan ta på dig, även om det låter mindre generöst än du skulle vilja.",
+      "practice": "Varför: Merkurius i Skytten samspelar lätt med Saturnus i Väduren, och det hjälper oss att sätta ord på vad vi faktiskt kan fullfölja."
+    },
+    "pt": {
+      "headline": "Diga o que você pode fazer",
+      "moon": "Temos uma Lua crescente no último dia em Capricórnio antes de passar para Aquário. Capricórnio gosta de trabalho constante: é bom para começar tarefas e fazer consertos, sem pressa.",
+      "situation": "Mercúrio em Sagitário se entende bem com Saturno em Áries.",
+      "meaning": "Diga o que você pode fazer e evite prometer mais do que isso. Se você estiver se oferecendo para ajudar, vale dizer até onde pode ir, mesmo que a oferta pareça menos generosa do que você gostaria.",
+      "practice": "Por quê: Mercúrio em Sagitário se entende bem com Saturno em Áries, e isso ajuda a gente a dizer com clareza o que pode mesmo cumprir."
+    }
+  }
+}
