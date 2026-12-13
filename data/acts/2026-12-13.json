@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-13",
+  "quality": "Freedom",
+  "source": "wizard",
+  "category": "Release",
+  "copy": {
+    "en": {
+      "for": "For freedom",
+      "act": "Undo one knot in a shoelace, then draw the lace out straight on the floor.",
+      "why": "A knot holds because the cord bears against itself: pull on both ends and the turns grip harder. Work one turn loose instead and the next has room to yield. In a spell for freedom, the cord gives a binding a shape that can be undone. Laying it straight finishes the work without cutting away any of its length.",
+      "sky": "The Sun brings its power of freedom to the unbinding. The waxing crescent in Aquarius favors widening the first opening, and Sagittarius lends the freed length room to run.",
+      "share": "Kestrel over grasslands"
+    },
+    "es": {
+      "for": "Para la libertad",
+      "act": "Haz un nudo flojo en una esquina de una toalla. Deshazlo despacio y deja la tela extendida.",
+      "why": "Un nudo obliga a la tela a volver sobre sí misma y la retiene con su propia vuelta. Al deshacerlo, no le quitas nada: le devuelves la extensión que tenía recogida. Ahí prende el conjuro de libertad. La misma tela que guardó la atadura queda tendida como señal de que lo ligado puede quedar suelto sin romperse.",
+      "sky": "El Sol da fuerza al desate; la Luna creciente en Acuario favorece lo que se abre, y Sagitario le presta horizonte a lo que ya no está sujeto.",
+      "share": "Albatros mar adentro"
+    },
+    "sv": {
+      "for": "För frihet",
+      "act": "Lägg två strumpor så att de nuddar varandra. Dra dem sedan åt varsitt håll tills det finns en handbredd mellan dem.",
+      "why": "När två ting ligger intill varandra kan de i ett verk stå för det som hålls samman utan knut. När du skiljer dem åt utan att ta bort något av dem, är det själva mellanrummet som blir verksamt. Handbredden ger öppningen ett mått hämtat från din egen kropp. Så får friheten en form: utrymme att röra sig utan att något måste gå sönder.",
+      "sky": "Solen ger öppningen glans. Den växande månskäran i Vattumannen gynnar det fria mellanrummet, och Skyttens årstid ger det vidd.",
+      "share": "Svalor över öppet hav"
+    },
+    "pt": {
+      "for": "Para a liberdade",
+      "act": "Ponha uma meia limpa do avesso. Sem desvirá-la, calce-a por um instante, com a costura para fora.",
+      "why": "Virar uma peça do avesso troca o lugar do que ela esconde e do que ela mostra. A costura continua inteira: o encanto não desfaz a união do tecido, só muda a face que ele oferece ao mundo. Calçar a meia assim leva essa mudança ao pé, que rege a partida. Com a costura do lado de fora, o pé toma por veste uma forma que não obedece ao uso de sempre.",
+      "sky": "O Sol dá força ao gesto; a Lua crescente em Aquário favorece o que começa fora do costume.",
+      "share": "Albatroz sobre o oceano"
+    }
+  }
+}

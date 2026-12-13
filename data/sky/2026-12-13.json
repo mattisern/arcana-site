@@ -1,0 +1,177 @@
+{
+  "version": 2,
+  "date": "2026-12-13",
+  "snapshotAt": "2026-12-13T12:00:00.000Z",
+  "generatedAt": "2026-12-12T00:06:01.485Z",
+  "model": "openai/gpt-6.2-sol",
+  "facts": {
+    "date": "2026-12-13",
+    "snapshotAt": "2026-12-13T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waxing Crescent",
+      "angle": 48.3
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Sagittarius",
+        "degree": 21.5,
+        "longitude": 261.5,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Aquarius",
+        "degree": 9.8,
+        "longitude": 309.8,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Sagittarius",
+        "degree": 10.9,
+        "longitude": 250.9,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Scorpio",
+        "degree": 6.6,
+        "longitude": 216.6,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 6.1,
+        "longitude": 156.1,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 27,
+        "longitude": 147,
+        "retrograde": true
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 7.9,
+        "longitude": 7.9,
+        "retrograde": false
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 3,
+        "longitude": 63,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.6,
+        "longitude": 1.6,
+        "retrograde": false
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 3.8,
+        "longitude": 303.8,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Venus",
+        "second": "Mars",
+        "kind": "sextile",
+        "orb": 0.5
+      },
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 0.8
+      },
+      {
+        "first": "Moon",
+        "second": "Mercury",
+        "kind": "sextile",
+        "orb": 1.1
+      },
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 1.4
+      },
+      {
+        "first": "Moon",
+        "second": "Saturn",
+        "kind": "sextile",
+        "orb": 1.9
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2.2
+      },
+      {
+        "first": "Venus",
+        "second": "Pluto",
+        "kind": "square",
+        "orb": 2.8
+      },
+      {
+        "first": "Mercury",
+        "second": "Saturn",
+        "kind": "trine",
+        "orb": 3
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Talk through the practical details",
+      "moon": "We have a growing Moon just arrived in Aquarius. Aquarius is steady and deliberate, so a growing Moon here suits making plans and building routines better than improvising.",
+      "situation": "The Moon in Aquarius works easily with Mercury in Sagittarius.",
+      "meaning": "Talk through the practical details of something you’re arranging with someone, without trying to settle the whole thing at once. If you’re making plans together, it may be enough to get clear on what each of you can do.",
+      "practice": "Why: The growing Moon in Aquarius works easily with Mercury in Sagittarius, which helps you put plans into words without having to settle every detail."
+    },
+    "es": {
+      "headline": "Habla de los detalles prácticos",
+      "moon": "Tenemos una Luna creciente recién llegada a Acuario. Acuario es constante y reflexivo, así que esta Luna favorece hacer planes y establecer rutinas más que improvisar.",
+      "situation": "La Luna en Acuario se entiende bien con Mercurio en Sagitario.",
+      "meaning": "Habla de los detalles prácticos de lo que estés organizando con alguien, sin intentar resolverlo todo de una vez. Si estás haciendo planes con otra persona, quizá baste con aclarar qué puede hacer cada quien.",
+      "practice": "Por qué: La Luna creciente en Acuario se entiende bien con Mercurio en Sagitario, lo que ayuda a explicar tus planes sin tener que cerrar cada detalle."
+    },
+    "sv": {
+      "headline": "Prata igenom det praktiska",
+      "moon": "Vi har en växande måne som just kommit in i Vattumannen. Vattumannen är stadig och eftertänksam, så månen här passar bättre för att planera och bygga upp rutiner än för att improvisera.",
+      "situation": "Månen i Vattumannen samspelar lätt med Merkurius i Skytten.",
+      "meaning": "Prata igenom det praktiska i något du ordnar tillsammans med någon, utan att försöka få allt bestämt på en gång. Om du planerar något tillsammans med en annan person kan det räcka att reda ut vad var och en kan göra.",
+      "practice": "Varför: Den växande månen i Vattumannen samspelar lätt med Merkurius i Skytten, så det blir lättare att sätta ord på planerna utan att bestämma varje detalj."
+    },
+    "pt": {
+      "headline": "Converse sobre os detalhes práticos",
+      "moon": "Temos uma Lua crescente recém-chegada a Aquário. Aquário é constante e ponderado, então essa Lua favorece mais fazer planos e criar rotinas do que improvisar.",
+      "situation": "A Lua em Aquário se entende bem com Mercúrio em Sagitário.",
+      "meaning": "Converse sobre os detalhes práticos do que você está organizando com alguém, sem tentar resolver tudo de uma vez. Se você estiver fazendo planos com outra pessoa, talvez baste esclarecer o que cada um pode fazer.",
+      "practice": "Por quê: A Lua crescente em Aquário se entende bem com Mercúrio em Sagitário, o que ajuda a colocar os planos em palavras sem definir cada detalhe."
+    }
+  }
+}
