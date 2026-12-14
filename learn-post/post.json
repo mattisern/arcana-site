@@ -1,6 +1,6 @@
 {
-  "about": "Learning from the old books: made on 2026-12-14 for Mattis to post on Instagram by hand. Same look as hearth-post, in his order for a feature whose screens are lists: 1 a painting with the phone, 2 a painting with the phone, 3 a screen with more text, 4 the last picture (he switched 2 and 3 the same day). docs/posts.md (in the app's repo), rule 23. Drawn by scripts/feature-post.mjs.",
-  "v": 5,
+  "about": "Learning from the old books: made on 2026-12-14 for Mattis to post on Instagram by hand. Same look as hearth-post, in his order for a feature whose screens are lists: 1 a painting with the phone, 2 a painting with the phone, 3 a screen with more text, 4 the last picture (he switched 2 and 3 the same day). docs/posts.md (in the app's repo), rule 23. Drawn by scripts/feature-post.mjs. shots/courses.png is the course list with the two rows for courses still being prepared (Witchcraft, Reality Creation) taken out of the capture, on his word \"dont show the courses that are not available\"; the app itself shows them.",
+  "v": 6,
   "words": "You can study magic the way it was taught for centuries: from real books, the oldest written about 2350 BC. The basics first, one lesson a day.\n\nFree to start, on iPhone and Android.\n\n#occult #witchcraft #magic",
   "pictures": [
     {
@@ -14,12 +14,12 @@
       "big": "Don’t just manifest. Learn how magic works."
     },
     {
-      "file": "2-courses.png",
+      "file": "2-lesson.png",
       "kind": "painting",
       "painting": "school-of-athens-raphael",
       "at": "center 60%",
       "box": 840,
-      "shot": "shots/courses.png",
+      "shot": "shots/lesson.png",
       "side": "right",
       "big": "Begin with the basics. Go as deep as you like.",
       "small": "One lesson a day."
@@ -39,7 +39,7 @@
       "painting": "wanderer-above-sea-fog",
       "at": "center 30%",
       "box": 860,
-      "shot": "shots/lesson.png",
+      "shot": "shots/courses.png",
       "side": "left",
       "size": 66,
       "big": "Then follow what calls you.",
