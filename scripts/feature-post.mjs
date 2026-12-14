@@ -20,6 +20,7 @@
 //               black; the app screen stands whole in a phone, low
 //               on one `side`, so the painting's figures stay in
 //               view; `big` and `small` stand beside the phone.
+//               `list` adds short lines under them, one name each.
 //   "centre"    the last picture: a painting fills the whole picture,
 //               dimmed; the phone stands whole in the middle, larger;
 //               `big` stands over it. `zoom` (percent of the
@@ -73,7 +74,7 @@ function screenHtml(folder, { shot, top = 0, line, size = 84, hide = 0, ground =
 </style></head><body><img src="${pathToFileURL(join(folder, shot)).href}" alt=""><div class="foot"></div>${hide ? '<div class="head"></div>' : ''}<h1><span>${esc(line)}</span></h1></body></html>`;
 }
 
-function paintingHtml(folder, { painting: id, at = 'center 40%', box = 840, shot, side = 'right', big, small, size = 76, phone = 350 }) {
+function paintingHtml(folder, { painting: id, at = 'center 40%', box = 840, shot, side = 'right', big, small, list, size = 76, phone = 350 }) {
   const p = painting(id);
   const phoneH = Math.round((phone - 22) * 2868 / 1320) + 22;
   const edge = 56;
@@ -87,12 +88,13 @@ function paintingHtml(folder, { painting: id, at = 'center 40%', box = 840, shot
   .words { position: absolute; left: ${colLeft}px; width: ${colWidth}px; top: ${box - 110}px; bottom: 64px; display: grid; align-content: center; text-align: left; font-family: 'CG'; }
   h1 { font-weight: 300; font-style: italic; font-size: ${size}px; line-height: ${size < 60 ? 1.14 : 1.05}; letter-spacing: 0.005em; color: #EFE7D9; }
   h2 { margin-top: 22px; font-weight: 300; font-style: italic; font-size: 44px; line-height: 1.14; color: #C8B39C; }
+  ul { margin-top: 30px; list-style: none; } li { font-weight: 300; font-style: italic; font-size: 43px; line-height: 1.12; color: #C8B39C; margin-top: 16px; }
   .phone { position: absolute; left: ${phoneLeft}px; bottom: 64px; width: ${phone}px; height: ${phoneH}px; padding: 9px; border-radius: 56px; background: #1C1916; box-shadow: inset 0 0 0 1.5px #6B6257, 0 0 0 1px #2E2A25, 0 30px 80px rgba(0,0,0,0.8), 0 0 50px rgba(0,0,0,0.55); }
   .screen { width: 100%; height: 100%; border-radius: 48px; overflow: hidden; background: #000; }
   .screen img { display: block; width: 100%; }
   .island { position: absolute; left: 50%; top: 19px; width: ${Math.round(phone * 0.27)}px; height: ${Math.round(phone * 0.078)}px; margin-left: -${Math.round(phone * 0.135)}px; border-radius: 40px; background: #000; }
 </style></head><body><div class="art"></div><div class="fade"></div>
-  <div class="words"><h1>${esc(big)}</h1>${small ? `<h2>${esc(small)}</h2>` : ''}</div>
+  <div class="words"><h1>${esc(big)}</h1>${small ? `<h2>${esc(small)}</h2>` : ''}${list ? `<ul>${list.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}</div>
   <div class="phone"><div class="screen"><img src="${pathToFileURL(join(folder, shot)).href}" alt=""></div><div class="island"></div></div>
 </body></html>`;
 }

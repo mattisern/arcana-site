@@ -1,7 +1,7 @@
 {
   "about": "Learning from the old books: made on 2026-12-14 for Mattis to post on Instagram by hand. Same look as hearth-post, in his order for a feature whose screens are lists: 1 a painting with the phone, 2 a painting with the phone, 3 a screen with more text, 4 the last picture (he switched 2 and 3 the same day). docs/posts.md (in the app's repo), rule 23. Drawn by scripts/feature-post.mjs.",
-  "v": 4,
-  "words": "You can study magic the way it was taught for centuries: from the books, in order. The basics first, one lesson a day.\n\nFree to start, on iPhone and Android.\n\n#occult #witchcraft #magic",
+  "v": 5,
+  "words": "You can study magic the way it was taught for centuries: from real books, the oldest written about 2350 BC. The basics first, one lesson a day.\n\nFree to start, on iPhone and Android.\n\n#occult #witchcraft #magic",
   "pictures": [
     {
       "file": "1-manifest.png",
@@ -34,7 +34,24 @@
       "line": "Every lesson comes from a real book."
     },
     {
-      "file": "4-last.png",
+      "file": "4-courses-by-name.png",
+      "kind": "painting",
+      "painting": "wanderer-above-sea-fog",
+      "at": "center 30%",
+      "box": 860,
+      "shot": "shots/lesson.png",
+      "side": "left",
+      "size": 66,
+      "big": "Then follow what calls you.",
+      "list": [
+        "Magic & Psychology",
+        "True Will, Chaos & Thelema",
+        "The Art of Resonance",
+        "Worldly Magic"
+      ]
+    },
+    {
+      "file": "5-last.png",
       "kind": "centre",
       "painting": "astronomer-vermeer",
       "at": "30% 20%",
