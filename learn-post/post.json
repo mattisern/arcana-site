@@ -1,6 +1,6 @@
 {
-  "about": "Learning from the old books: made on 2026-12-14 for Mattis to post on Instagram by hand. Same look as hearth-post, in his order for a feature whose screens are lists: 1 a painting with the phone, 2 a screen with more text, 3 a painting with the phone, 4 the last picture. docs/posts.md (in the app's repo), rule 23. Drawn by scripts/feature-post.mjs.",
-  "v": 3,
+  "about": "Learning from the old books: made on 2026-12-14 for Mattis to post on Instagram by hand. Same look as hearth-post, in his order for a feature whose screens are lists: 1 a painting with the phone, 2 a painting with the phone, 3 a screen with more text, 4 the last picture (he switched 2 and 3 the same day). docs/posts.md (in the app's repo), rule 23. Drawn by scripts/feature-post.mjs.",
+  "v": 4,
   "words": "You can study magic the way it was taught for centuries: from the books, in order. The basics first, one lesson a day.\n\nFree to start, on iPhone and Android.\n\n#occult #witchcraft #magic",
   "pictures": [
     {
@@ -14,16 +14,7 @@
       "big": "Don’t just manifest. Learn how magic works."
     },
     {
-      "file": "2-books.png",
-      "kind": "screen",
-      "shot": "shots/books.png",
-      "top": 221,
-      "hide": 350,
-      "size": 84,
-      "line": "Every lesson comes from a real book."
-    },
-    {
-      "file": "3-courses.png",
+      "file": "2-courses.png",
       "kind": "painting",
       "painting": "school-of-athens-raphael",
       "at": "center 60%",
@@ -32,6 +23,15 @@
       "side": "right",
       "big": "Begin with the basics. Go as deep as you like.",
       "small": "One lesson a day."
+    },
+    {
+      "file": "3-books.png",
+      "kind": "screen",
+      "shot": "shots/books.png",
+      "top": 221,
+      "hide": 350,
+      "size": 84,
+      "line": "Every lesson comes from a real book."
     },
     {
       "file": "4-last.png",
