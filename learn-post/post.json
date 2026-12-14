@@ -1,27 +1,26 @@
 {
-  "about": "Learning from the old books: made on 2026-12-14 for Mattis to post on Instagram by hand. Same format as hearth-post. docs/posts.md (in the app's repo), rule 23. Drawn by scripts/feature-post.mjs.",
-  "v": 1,
+  "about": "Learning from the old books: made on 2026-12-14 for Mattis to post on Instagram by hand. Same look as hearth-post, in his order for a feature whose screens are lists: 1 a painting with the phone, 2 a screen with more text, 3 a painting with the phone, 4 the last picture. docs/posts.md (in the app's repo), rule 23. Drawn by scripts/feature-post.mjs.",
+  "v": 2,
   "words": "You can study magic the way it was taught for centuries: from the books, in order. The basics first, one lesson a day.\n\nFree to start, on iPhone and Android.\n\n#occult #witchcraft #magic",
   "pictures": [
     {
-      "file": "1-lesson-one.png",
-      "kind": "screen",
+      "file": "1-spell.png",
+      "kind": "painting",
+      "painting": "beguiling-merlin-burne-jones",
+      "at": "center 12%",
+      "box": 900,
       "shot": "shots/lessons.png",
-      "top": 288,
-      "hide": 350,
-      "size": 84,
-      "line": "Nobody taught you magic at school. Start with lesson one."
+      "side": "right",
+      "big": "Don’t save another spell. Learn how magic works."
     },
     {
       "file": "2-books.png",
-      "kind": "painting",
-      "painting": "st-jerome-study-durer",
-      "at": "center 55%",
-      "box": 900,
+      "kind": "screen",
       "shot": "shots/books.png",
-      "side": "left",
-      "big": "Every lesson comes from a real book.",
-      "small": "The oldest is from about 2350 BC."
+      "top": 221,
+      "hide": 350,
+      "size": 84,
+      "line": "Every lesson comes from a real book."
     },
     {
       "file": "3-courses.png",
