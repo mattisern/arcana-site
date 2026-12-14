@@ -1,17 +1,17 @@
 {
   "about": "Learning from the old books: made on 2026-12-14 for Mattis to post on Instagram by hand. Same look as hearth-post, in his order for a feature whose screens are lists: 1 a painting with the phone, 2 a screen with more text, 3 a painting with the phone, 4 the last picture. docs/posts.md (in the app's repo), rule 23. Drawn by scripts/feature-post.mjs.",
-  "v": 2,
+  "v": 3,
   "words": "You can study magic the way it was taught for centuries: from the books, in order. The basics first, one lesson a day.\n\nFree to start, on iPhone and Android.\n\n#occult #witchcraft #magic",
   "pictures": [
     {
-      "file": "1-spell.png",
+      "file": "1-manifest.png",
       "kind": "painting",
       "painting": "beguiling-merlin-burne-jones",
       "at": "center 12%",
       "box": 900,
       "shot": "shots/lessons.png",
       "side": "right",
-      "big": "Don’t save another spell. Learn how magic works."
+      "big": "Don’t just manifest. Learn how magic works."
     },
     {
       "file": "2-books.png",
