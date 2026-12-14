@@ -12,6 +12,8 @@
 //   "screen"    the first picture: one app screen fills the picture
 //               from `top` (in the capture's own pixels, so the
 //               screen's header can be cut away), under one `line`.
+//               `hide` (picture pixels) covers a title that
+//               stands under the line, in the app's own ground.
 //   "painting"  every picture after it: a painting from the app's
 //               archive fills the top `box` pixels and fades to
 //               black; the app screen stands whole in a phone, low
@@ -60,13 +62,14 @@ function painting(id) {
   return { url: pathToFileURL(join(ROOT, 'paintings', `${id}.jpg`)).href };
 }
 
-function screenHtml(folder, { shot, top = 0, line, size = 84 }) {
+function screenHtml(folder, { shot, top = 0, line, size = 84, hide = 0 }) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><style>${BASE}
   h1 { font-family: 'CG'; font-weight: 300; font-style: italic; color: #EFE7D9; text-align: center; text-wrap: balance; line-height: 1.06; letter-spacing: 0.005em; }
   img { position: absolute; left: 0; top: ${-Math.round(top * W / 1320)}px; width: ${W}px; }
   .foot { position: absolute; left: 0; right: 0; bottom: 0; height: 240px; background: linear-gradient(0deg, #070605 0%, rgba(7,6,5,0) 100%); }
   h1 { position: absolute; left: 100px; right: 100px; top: 56px; height: 300px; display: grid; place-items: center; font-size: ${size}px; }
-</style></head><body><img src="${pathToFileURL(join(folder, shot)).href}" alt=""><div class="foot"></div><h1><span>${esc(line)}</span></h1></body></html>`;
+  .head { position: absolute; left: 0; right: 0; top: 0; height: ${hide}px; background: linear-gradient(180deg, #0B0A09 0%, #0B0A09 86%, rgba(11,10,9,0) 100%); }
+</style></head><body><img src="${pathToFileURL(join(folder, shot)).href}" alt=""><div class="foot"></div>${hide ? '<div class="head"></div>' : ''}<h1><span>${esc(line)}</span></h1></body></html>`;
 }
 
 function paintingHtml(folder, { painting: id, at = 'center 40%', box = 840, shot, side = 'right', big, small, size = 76, phone = 350 }) {

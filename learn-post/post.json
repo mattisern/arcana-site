@@ -1,0 +1,49 @@
+{
+  "about": "Learning from the old books: made on 2026-12-14 for Mattis to post on Instagram by hand. Same format as hearth-post. docs/posts.md (in the app's repo), rule 23. Drawn by scripts/feature-post.mjs.",
+  "v": 1,
+  "words": "You can study magic the way it was taught for centuries: from the books, in order. The basics first, one lesson a day.\n\nFree to start, on iPhone and Android.\n\n#occult #witchcraft #magic",
+  "pictures": [
+    {
+      "file": "1-lesson-one.png",
+      "kind": "screen",
+      "shot": "shots/lessons.png",
+      "top": 288,
+      "hide": 350,
+      "size": 84,
+      "line": "Nobody taught you magic at school. Start with lesson one."
+    },
+    {
+      "file": "2-books.png",
+      "kind": "painting",
+      "painting": "st-jerome-study-durer",
+      "at": "center 55%",
+      "box": 900,
+      "shot": "shots/books.png",
+      "side": "left",
+      "big": "Every lesson comes from a real book.",
+      "small": "The oldest is from about 2350 BC."
+    },
+    {
+      "file": "3-courses.png",
+      "kind": "painting",
+      "painting": "school-of-athens-raphael",
+      "at": "center 60%",
+      "box": 840,
+      "shot": "shots/courses.png",
+      "side": "right",
+      "big": "Begin with the basics. Go as deep as you like.",
+      "small": "One lesson a day."
+    },
+    {
+      "file": "4-last.png",
+      "kind": "centre",
+      "painting": "astronomer-vermeer",
+      "at": "30% 20%",
+      "zoom": 170,
+      "dim": 0.42,
+      "shot": "shots/1-magic-is.png",
+      "size": 47,
+      "big": "If you want to learn how to practice the occult, based on the historical tradition, download Practicing Magic on the App Store or Google Play."
+    }
+  ]
+}
