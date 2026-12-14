@@ -58,8 +58,9 @@
   WHERE AN INSTALL CAME FROM. The name is handed on to the store,
   which counts installs per name: Google Play as the install referrer,
   the App Store as the campaign (ct). The App Store only counts a
-  campaign when the link also carries the provider number (pt); until
-  PT below is filled in, iPhone installs are not split by place. With
+  campaign when the link also carries the provider number (pt), set
+  as PT below since 2026-12-14. Apple shows a campaign only once five
+  people have installed through it. With
   a name in the address, the store links on this page carry it too
   (the script at the end), so a visitor on a computer is counted as
   well. Nothing about the visitor is kept here: the page has no
@@ -73,14 +74,14 @@
 -->
 <style>html { background: #070605; }</style>
 <script>
-  var PT = ''; // The App Store provider number, from App Store Connect.
+  var PT = '129181871'; // The App Store provider number, from App Store Connect.
   var SENT_ON = false;
   var STORE = (function () {
     var m = /[?&]s=([a-z0-9-]{1,30})(?:&|$)/.exec(location.search);
     if (!m) return null;
     var source = m[1];
     var urls = {
-      ios: 'https://apps.apple.com/app/id6791719419?mt=8&ct=' + source + (PT ? '&pt=' + PT : ''),
+      ios: 'https://apps.apple.com/app/apple-store/id6791719419?' + (PT ? 'pt=' + PT + '&' : '') + 'ct=' + source + '&mt=8',
       android: 'https://play.google.com/store/apps/details?id=io.lightly.arcana&referrer=' +
         encodeURIComponent('utm_source=' + source + '&utm_medium=social&utm_campaign=arcana')
     };
