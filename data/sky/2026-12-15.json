@@ -1,0 +1,165 @@
+{
+  "version": 2,
+  "date": "2026-12-15",
+  "snapshotAt": "2026-12-15T12:00:00.000Z",
+  "generatedAt": "2026-12-14T00:06:03.051Z",
+  "model": "openai/gpt-6.2-sol",
+  "facts": {
+    "date": "2026-12-15",
+    "snapshotAt": "2026-12-15T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waxing Crescent",
+      "angle": 70.2
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Sagittarius",
+        "degree": 23.5,
+        "longitude": 263.5,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Pisces",
+        "degree": 3.7,
+        "longitude": 333.7,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Sagittarius",
+        "degree": 14,
+        "longitude": 254,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Scorpio",
+        "degree": 8.3,
+        "longitude": 218.3,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 6.6,
+        "longitude": 156.6,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 27,
+        "longitude": 147,
+        "retrograde": true
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 7.9,
+        "longitude": 7.9,
+        "retrograde": false
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 2.9,
+        "longitude": 62.9,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.6,
+        "longitude": 1.6,
+        "retrograde": false
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 3.9,
+        "longitude": 303.9,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Moon",
+        "second": "Uranus",
+        "kind": "square",
+        "orb": 0.8
+      },
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 1
+      },
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 1.3
+      },
+      {
+        "first": "Venus",
+        "second": "Mars",
+        "kind": "sextile",
+        "orb": 1.7
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2.3
+      },
+      {
+        "first": "Moon",
+        "second": "Mars",
+        "kind": "opposition",
+        "orb": 2.9
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Make the effort, don't push",
+      "moon": "We have a growing Moon just arrived in Pisces. It's a gentle, adaptable Moon, better for starting something creative or lending a hand than for setting strict rules.",
+      "situation": "The Moon in Pisces is directly across from Mars in Virgo. Venus in Scorpio works easily with Mars.",
+      "meaning": "Make a little effort to spend time with someone you like, without pushing to make it happen. If you’re asking them to come along, a friendly invitation does more good than trying to talk them into it.",
+      "practice": "Why: Venus in Scorpio works easily with Mars in Virgo, favouring a friendly overture. The Moon in Pisces is directly across from Mars, making insistence less welcome."
+    },
+    "es": {
+      "headline": "Haz el esfuerzo, sin insistir",
+      "moon": "Tenemos una Luna creciente recién llegada a Piscis. Es suave y adaptable: favorece empezar algo creativo o echar una mano más que poner reglas estrictas.",
+      "situation": "La Luna en Piscis está justo enfrente de Marte en Virgo. Venus en Escorpio se lleva bien con Marte.",
+      "meaning": "Haz un pequeño esfuerzo por pasar tiempo con alguien que te cae bien, sin forzar las cosas. Si le propones que te acompañe, una invitación amable vale más que intentar convencerle.",
+      "practice": "Por qué: Venus en Escorpio se lleva bien con Marte en Virgo y favorece un acercamiento amable. La Luna en Piscis, justo enfrente de Marte, resta gracia a la insistencia."
+    },
+    "sv": {
+      "headline": "Gör ett försök utan att tjata",
+      "moon": "Vi har en växande måne som just kommit in i Fiskarna. Den är mild och följsam och passar bättre för att börja skapa eller hjälpa till än för strikta regler.",
+      "situation": "Månen i Fiskarna står mitt emot Mars i Jungfrun. Venus i Skorpionen samspelar lätt med Mars.",
+      "meaning": "Gör en liten ansträngning för att få tid med någon du tycker om, utan att ligga på för att få det att hända. Om du frågar om personen vill följa med, gör en vänlig inbjudan mer nytta än övertalning.",
+      "practice": "Varför: Venus i Skorpionen samspelar lätt med Mars i Jungfrun, vilket gynnar en vänlig invit. Månen i Fiskarna står mitt emot Mars, så envishet gör sig sämre."
+    },
+    "pt": {
+      "headline": "Faça um esforço, sem insistir",
+      "moon": "Temos uma Lua crescente que acabou de entrar em Peixes. É suave e flexível, melhor para começar algo criativo ou dar uma mão do que para impor regras rígidas.",
+      "situation": "A Lua em Peixes está bem de frente para Marte em Virgem. Vênus em Escorpião se entende bem com Marte.",
+      "meaning": "Faça um pequeno esforço para passar um tempo com alguém de quem você gosta, sem forçar a barra. Se você chamar a pessoa para ir junto, um convite feito com carinho vale mais do que tentar convencê-la.",
+      "practice": "Por quê: Vênus em Escorpião se entende bem com Marte em Virgem, favorecendo uma aproximação amigável. A Lua em Peixes, bem de frente para Marte, faz a insistência cair mal."
+    }
+  }
+}

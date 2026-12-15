@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-15",
+  "quality": "Courage",
+  "source": "wizard",
+  "category": "Act",
+  "copy": {
+    "en": {
+      "for": "For courage",
+      "act": "Tap twice on a tabletop with one knuckle, leaving a pause between the taps. Give a third tap in its turn, a little firmer than the first two.",
+      "why": "A tap gives force a measure: it strikes, then stops. The first two taps set that measure, and the pause leaves it open for the third. The firmer stroke puts more force into the same span without breaking the rhythm. That is the mark of courage in this spell: force arriving at its appointed moment, neither rushing ahead nor hanging back.",
+      "sky": "Mars lends the stroke its edge. The waxing crescent in Pisces favours a small increase, and Sagittarius gives that increase a forward bearing.",
+      "share": "Wren mobbing hawk"
+    },
+    "es": {
+      "for": "Para la valentía",
+      "act": "Traza con el índice una flecha en el aire, a la altura del pecho. Dibuja primero el asta de abajo arriba y añade después los dos trazos de la punta.",
+      "why": "Un signo trazado en el aire no necesita dejar marca para tomar forma. El asta le da al valor una dirección; los dos trazos de la punta reúnen en un solo extremo lo que podría dispersarse hacia los lados. Al dibujar la flecha frente al pecho, le das rumbo al valor sin tener que lanzarlo contra nada.",
+      "sky": "Marte da brío al trazo y Sagitario le presta su emblema. La luna creciente en Piscis favorece que ese brío gane cuerpo sin perder fluidez.",
+      "share": "Golondrina contra vendaval"
+    },
+    "sv": {
+      "for": "För mod",
+      "act": "Rita en båge i luften med pekfingret. För sedan fingret i ett rakt streck från bågens mitt och ut genom öppningen.",
+      "why": "Ett tecken som ritas i luften får sin kraft av rörelsens ordning. Bågen omsluter först ett rum utan att stänga det. När strecket sedan går från mitten genom öppningen, bär det med sig kraften som bågen samlat. Så får modet sin riktning i tecknet: det går ut ur skyddet utan att behöva bryta sönder det.",
+      "sky": "Mars ger strecket skärpa, medan den växande månskäran i Fiskarna låter kraften tillta utan hårdhet. Skyttens årstid ger själva utgången tyngd: bågen är början, inte målet.",
+      "share": "Lax mot forsen"
+    },
+    "pt": {
+      "for": "Para a coragem",
+      "act": "Dê três batidas leves na mesa com a ponta dos dedos: duas juntas e, depois de uma pausa, a terceira.",
+      "why": "As duas batidas próximas abrem o compasso, mas não o fecham. No intervalo, o som já se foi e o compasso ainda pede seu fim. A última batida atravessa esse silêncio sem precisar soar mais forte que as outras. É nesse retorno que o rito dá forma à coragem: o impulso cessa, mas o gesto ainda pode prosseguir.",
+      "sky": "Marte dá vigor ao toque. Em Peixes, a Lua crescente favorece o que ganha força sem dureza. Sagitário dá rumo à batida que sai do silêncio.",
+      "share": "Andorinha contra vendaval"
+    }
+  }
+}
