@@ -1,0 +1,165 @@
+{
+  "version": 2,
+  "date": "2026-12-16",
+  "snapshotAt": "2026-12-16T12:00:00.000Z",
+  "generatedAt": "2026-12-15T00:06:04.757Z",
+  "model": "openai/gpt-6.2-sol",
+  "facts": {
+    "date": "2026-12-16",
+    "snapshotAt": "2026-12-16T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waxing Crescent",
+      "angle": 81.5
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Sagittarius",
+        "degree": 24.5,
+        "longitude": 264.5,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Pisces",
+        "degree": 16,
+        "longitude": 346,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Sagittarius",
+        "degree": 15.5,
+        "longitude": 255.5,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Scorpio",
+        "degree": 9.1,
+        "longitude": 219.1,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 6.9,
+        "longitude": 156.9,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 27,
+        "longitude": 147,
+        "retrograde": true
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 8,
+        "longitude": 8,
+        "retrograde": false
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 2.8,
+        "longitude": 62.8,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.6,
+        "longitude": 1.6,
+        "retrograde": false
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 3.9,
+        "longitude": 303.9,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Moon",
+        "second": "Mercury",
+        "kind": "square",
+        "orb": 0.5
+      },
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 1.1
+      },
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 1.2
+      },
+      {
+        "first": "Venus",
+        "second": "Mars",
+        "kind": "sextile",
+        "orb": 2.2
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2.3
+      },
+      {
+        "first": "Sun",
+        "second": "Jupiter",
+        "kind": "trine",
+        "orb": 2.5
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Show care by helping",
+      "moon": "We have a growing Moon in Pisces. Pisces is yielding and changeable, so while the Moon grows, it suits starting flexible tasks better than setting firm plans.",
+      "situation": "The Moon in Pisces is at odds with Mercury in Sagittarius. Venus in Scorpio works easily with Mars in Virgo.",
+      "meaning": "Show someone you care by lending a hand, and go easy on trying to find exactly the right words. If you’re wondering how to thank someone who’s helped you, offering to take a turn yourself may say it better.",
+      "practice": "Why: The Moon in Pisces is at odds with Mercury in Sagittarius, so words may miss the mark; Venus in Scorpio works easily with Mars in Virgo, favouring practical kindness."
+    },
+    "es": {
+      "headline": "Muestra cariño echando una mano",
+      "moon": "Tenemos la Luna creciente en Piscis. Piscis es flexible y cambiante, así que esta Luna favorece empezar tareas que admiten ajustes más que fijar planes firmes.",
+      "situation": "La Luna en Piscis choca con Mercurio en Sagitario. Venus en Escorpio se entiende bien con Marte en Virgo.",
+      "meaning": "Échale una mano a alguien para mostrarle que te importa, sin empeñarte en dar con las palabras exactas. Si no sabes cómo agradecerle a alguien que te ha ayudado, ofrecerte a tomar el relevo quizá lo diga mejor.",
+      "practice": "Por qué: La Luna en Piscis choca con Mercurio en Sagitario y las palabras pueden fallar; Venus en Escorpio se entiende con Marte en Virgo y favorece los gestos útiles."
+    },
+    "sv": {
+      "headline": "Visa omtanke genom att hjälpa",
+      "moon": "Vi har en växande måne i Fiskarna. Fiskarna är följsamma och ombytliga, så månen passar bättre för att börja med sådant som går att anpassa än för att spika planer.",
+      "situation": "Månen i Fiskarna går på tvärs med Merkurius i Skytten. Venus i Skorpionen samspelar bra med Mars i Jungfrun.",
+      "meaning": "Visa att du bryr dig genom att hjälpa till, utan att lägga så mycket möda på att hitta exakt rätt ord. Om du undrar hur du ska tacka någon som hjälpt dig, kan ett erbjudande om att ta över säga mer.",
+      "practice": "Varför: Månen i Fiskarna går på tvärs med Merkurius i Skytten, så orden kan hamna fel. Venus i Skorpionen samspelar med Mars i Jungfrun och gynnar praktisk omtanke."
+    },
+    "pt": {
+      "headline": "Mostre carinho dando uma mão",
+      "moon": "Temos uma Lua crescente em Peixes. Peixes é flexível e muda com facilidade, então essa Lua favorece começar tarefas que aceitam ajustes, mais do que fechar planos.",
+      "situation": "A Lua em Peixes bate de frente com Mercúrio em Sagitário. Vênus em Escorpião se dá bem com Marte em Virgem.",
+      "meaning": "Mostre que você se importa dando uma mão, sem se esforçar tanto para achar as palavras certas. Se você está pensando em como agradecer a alguém que já ajudou você, se oferecer para assumir a tarefa pode dizer mais.",
+      "practice": "Por quê: A Lua em Peixes bate de frente com Mercúrio em Sagitário, e as palavras podem falhar. Vênus em Escorpião se dá bem com Marte em Virgem, favorecendo ajuda prática."
+    }
+  }
+}

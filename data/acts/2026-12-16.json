@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-16",
+  "quality": "Clarity",
+  "source": "wizard",
+  "category": "Clarify",
+  "copy": {
+    "en": {
+      "for": "For clarity",
+      "act": "Lay a sheet of paper flat and fold one corner over to meet its neighbour along the same edge. Press the crease with your fingertip, then open the sheet again.",
+      "why": "A crease is a line made without ink: it belongs to the sheet rather than resting on its surface. When two corners meet exactly, the fold takes its place from their meeting. Opening the sheet leaves that line plain, with nothing drawn over it. This is how the fold serves clarity: it gives what was hidden in the whole a definite edge.",
+      "sky": "Mercury’s day lends precision to the meeting. The waxing crescent in Pisces favours a first distinction within a blur, while Sagittarius gives that distinction a direction.",
+      "share": "Stars after rain"
+    },
+    "es": {
+      "for": "Para la claridad",
+      "act": "Da tres golpecitos con el nudillo en una puerta de madera, dejando que cada uno se apague antes de dar el siguiente. Después del tercero, abre la puerta.",
+      "why": "La madera presta cuerpo a un sonido que no deja huella. Si dejas que se extinga antes de dar el siguiente golpe, cada toque conserva su propio borde: ninguno se confunde con el anterior. El tercero sella esa separación, y al abrir la puerta le das a la claridad un umbral por donde pasar.",
+      "sky": "Mercurio afina la distinción entre los toques. La luna creciente en Piscis favorece lo que empieza a perfilarse entre contornos difusos, y Sagitario da alcance a la abertura.",
+      "share": "Cumbres sin bruma"
+    },
+    "sv": {
+      "for": "För klarhet",
+      "act": "Doppa fingertoppen i vatten och sätt en enda droppe på ett fat. Låt droppen torka utan att stryka ut den.",
+      "why": "I en ensam droppe får det rinnande en tydlig gräns. Vattnet hålls samman av sin egen yta, inte av en fåra eller en kant på fatet. Därför får droppen stå för klarhet som håller sin form också när den tar liten plats. När vattnet dunstar lämnar det verket utan att någon hand suddar ut dess gräns.",
+      "sky": "Merkurius ger den lilla formen skärpa, medan månen i Fiskarna ger vattnet tyngd i verket. Månens tilltagande skära låter det lilla vara en början, och Skyttens tid ger början riktning.",
+      "share": "Fjällkam mot gryningen"
+    },
+    "pt": {
+      "for": "Para a clareza",
+      "act": "Entreabra a cortina até deixar passar uma faixa estreita de luz. Mantenha a abertura assim por um instante.",
+      "why": "A cortina dá bordas à luz sem mudar sua natureza. Quando ela passa por uma fresta, ilumina uma parte do cômodo sem apagar a sombra ao redor. A claridade toma forma nessa diferença: o que aparece ganha contorno sem que tudo precise vir à vista. A abertura estreita dá ao encanto a medida exata dessa distinção.",
+      "sky": "No dia de Mercúrio, essa distinção ganha o dom de tornar legíveis os sinais. A Lua em Peixes, ainda no começo da crescente, acrescenta uma luz delicada ao que mal começa a se mostrar.",
+      "share": "Estrelas sem neblina"
+    }
+  }
+}
