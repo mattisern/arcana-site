@@ -1,0 +1,171 @@
+{
+  "version": 2,
+  "date": "2026-12-17",
+  "snapshotAt": "2026-12-17T12:00:00.000Z",
+  "generatedAt": "2026-12-16T00:06:03.441Z",
+  "model": "openai/gpt-6.2-sol",
+  "facts": {
+    "date": "2026-12-17",
+    "snapshotAt": "2026-12-17T12:00:00.000Z",
+    "moonPhase": {
+      "name": "First Quarter",
+      "angle": 90
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Sagittarius",
+        "degree": 25.6,
+        "longitude": 265.6,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Pisces",
+        "degree": 28.6,
+        "longitude": 358.6,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Sagittarius",
+        "degree": 17.1,
+        "longitude": 257.1,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Scorpio",
+        "degree": 9.9,
+        "longitude": 219.9,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 7.1,
+        "longitude": 157.1,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 27,
+        "longitude": 147,
+        "retrograde": true
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 8,
+        "longitude": 8,
+        "retrograde": false
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 2.8,
+        "longitude": 62.8,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.6,
+        "longitude": 1.6,
+        "retrograde": false
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 3.9,
+        "longitude": 303.9,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 1.1
+      },
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 1.2
+      },
+      {
+        "first": "Sun",
+        "second": "Jupiter",
+        "kind": "trine",
+        "orb": 1.4
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2.3
+      },
+      {
+        "first": "Venus",
+        "second": "Mars",
+        "kind": "sextile",
+        "orb": 2.8
+      },
+      {
+        "first": "Sun",
+        "second": "Moon",
+        "kind": "square",
+        "orb": 3
+      },
+      {
+        "first": "Moon",
+        "second": "Neptune",
+        "kind": "conjunction",
+        "orb": 3
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Offer help you can give",
+      "moon": "We have a growing Moon on its last day in Pisces before Aries. Pisces is gentle and adaptable, so this growing Moon suits lending a hand better than setting rigid plans.",
+      "situation": "The Sun in Sagittarius works easily with Jupiter in Leo. The Moon in Pisces is at odds with the Sun.",
+      "meaning": "Offer the help you can manage without promising more than you can give. If you’re asked to lend a hand, say what you can take on rather than leaving it up to the other person to guess.",
+      "practice": "Why: The Sun in Sagittarius works easily with Jupiter in Leo, favouring generosity. The Moon in Pisces is at odds with the Sun, making follow-through less straightforward."
+    },
+    "es": {
+      "headline": "Ofrece la ayuda que puedas",
+      "moon": "Tenemos una Luna creciente en su último día en Piscis antes de pasar a Aries. Piscis es amable y flexible: esta Luna favorece echar una mano más que hacer planes rígidos.",
+      "situation": "El Sol en Sagitario se entiende bien con Júpiter en Leo. La Luna en Piscis choca con el Sol.",
+      "meaning": "Ofrece la ayuda que puedas dar sin prometer más de lo que está a tu alcance. Si te piden que eches una mano, di de qué puedes encargarte en vez de dejar que la otra persona tenga que adivinarlo.",
+      "practice": "Por qué: El Sol en Sagitario se entiende bien con Júpiter en Leo, lo que favorece la generosidad. La Luna en Piscis choca con el Sol y cuesta más cumplir."
+    },
+    "sv": {
+      "headline": "Erbjud den hjälp du kan",
+      "moon": "Vi har en växande måne i Fiskarna för sista dagen innan den går in i Väduren. Fiskarna är milda och följsamma, så månen passar bättre för att hjälpa till än för att spika planer.",
+      "situation": "Solen i Skytten samspelar lätt med Jupiter i Lejonet. Månen i Fiskarna går på tvärs med solen.",
+      "meaning": "Erbjud den hjälp du kan ge utan att lova mer än du klarar av. Om någon ber dig om hjälp, säg vad du kan ta på dig i stället för att låta den andra personen gissa.",
+      "practice": "Varför: Solen i Skytten samspelar lätt med Jupiter i Lejonet, vilket gynnar givmildhet. Månen i Fiskarna går på tvärs med solen, så löften kan bli svårare att hålla."
+    },
+    "pt": {
+      "headline": "Ofereça a ajuda que puder",
+      "moon": "Temos uma Lua crescente no último dia em Peixes antes de entrar em Áries. Peixes é gentil e flexível: esta Lua favorece dar uma mão mais do que fazer planos rígidos.",
+      "situation": "O Sol em Sagitário se dá bem com Júpiter em Leão. A Lua em Peixes bate de frente com o Sol.",
+      "meaning": "Ofereça a ajuda que você puder dar sem prometer mais do que consegue cumprir. Se alguém pedir uma mão, diga com o que você pode ajudar em vez de deixar a outra pessoa ter que adivinhar.",
+      "practice": "Por quê: O Sol em Sagitário se dá bem com Júpiter em Leão, favorecendo a generosidade. A Lua em Peixes bate de frente com o Sol, dificultando cumprir promessas."
+    }
+  }
+}

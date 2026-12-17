@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-17",
+  "quality": "Overflow",
+  "source": "wizard",
+  "category": "Receive",
+  "copy": {
+    "en": {
+      "for": "For overflow",
+      "act": "With both index fingers, draw a small spiral in the air, starting at its centre. As your fingers circle outward, let them travel farther apart with each turn.",
+      "why": "A spiral returns to the same direction without returning to the same place. Each turn takes in what the last one enclosed and makes room beyond it. When two fingers draw it together, the widening gap gives the surplus a shape of its own. The centre stays whole; what grows around it need not displace what was there first.",
+      "sky": "Jupiter’s day and the Sagittarius season favour the widening. The First Quarter Moon in Pisces gives it the push of water rising past a familiar mark.",
+      "share": "Flooded spring meadows"
+    },
+    "es": {
+      "for": "Para la abundancia",
+      "act": "Junta las manos bajo el grifo como si fueran un cuenco. Abre un hilo de agua y ciérralo cuando el agua empiece a rebosar entre los pulgares.",
+      "why": "Las manos juntas hacen de vasija, y la vasija da al agua una medida. Mientras el agua sube, el gesto llama a la plenitud; cuando cruza el borde, llama a algo más que estar lleno. Ese primer derrame es el sello del conjuro: lo que llega no se agota en llenar su recipiente, sino que alcanza lo que queda fuera.",
+      "sky": "Júpiter, dueño del día, favorece lo que excede su medida. La Luna en Piscis presta cauce a ese exceso, y el cuarto creciente da empuje al paso del borde.",
+      "share": "Río desbordado"
+    },
+    "sv": {
+      "for": "För överflöd",
+      "act": "Lägg en tröja på en stol så att ena ärmen hänger över sitsens kant. Fäll sedan ut den andra ärmen så att också den hänger fritt.",
+      "why": "En stol kan tjäna som mått i ett verk: sitsen anger hur mycket som ryms, och det som faller utanför blir ett överskott. Tyget behöver inte töjas eller delas för att nå dit. När också den andra ärmen får falla, blir överflödet dubbelsidigt. Det som redan vilar på sitsen ligger kvar, medan det som inte längre ryms får breda ut sig utan att gå förlorat.",
+      "sky": "Jupiters dag gynnar det som växer utöver sitt mått. Månen i Fiskarna ger verket flöde, och första kvarteret ger eftertryck åt den andra fällningen.",
+      "share": "Svällande vårflod"
+    },
+    "pt": {
+      "for": "Para a abundância",
+      "act": "Sobre a pia, encha um copo de plástico com água até ela correr pela borda. Deixe o fio cair por um instante antes de fechar a torneira.",
+      "why": "A borda do copo marca a medida do que ele pode guardar. Enquanto a água sobe, ela ainda pertence a essa medida; quando passa por cima, o que já encheu o copo não precisa sair para dar lugar ao que chega. O encanto se faz nesse passo a mais: a água continua vindo quando já não falta nada.",
+      "sky": "Júpiter dá força ao que excede a medida, e Sagitário lhe dá curso para além da borda. Em Peixes, a Lua no quarto crescente favorece a passagem da água acumulada ao fio que corre.",
+      "share": "Maré invadindo dunas"
+    }
+  }
+}
