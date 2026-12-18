@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/sky/"/>
   <link rel="self" href="https://practicingmagic.app/sky/feed.xml"/>
   <id>https://practicingmagic.app/sky/</id>
-  <updated>2026-12-17T00:00:00Z</updated>
+  <updated>2026-12-18T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Give where it helps</title>
+    <link href="https://practicingmagic.app/sky/2026-12-18/"/>
+    <id>https://practicingmagic.app/sky/2026-12-18/</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>We have a growing Moon that’s just moved into Aries. Aries is quick and keen, so it suits getting tasks underway and picking up pace, less so patient, fiddly work. Offer what you can readily spare, without promising more than you can give. If you’re helping someone with a job, it’s fine to say what part you can take on rather than offering to see the whole thing through.</summary>
+  </entry>
   <entry>
     <title>Offer help you can give</title>
     <link href="https://practicingmagic.app/sky/2026-12-17/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/sky/2026-11-29/</id>
     <updated>2026-11-29T00:00:00Z</updated>
     <summary>Waning gibbous Moon in Leo. Today holds up well for the steady, patient part of things — carrying on with what's already begun, keeping a promise, putting a bit aside. Go easy on pressing anyone for a big decision; if you're hoping someone will finally commit, let the asking wait a day.</summary>
-  </entry>
-  <entry>
-    <title>Ask a kind favour today</title>
-    <link href="https://practicingmagic.app/sky/2026-11-28/"/>
-    <id>https://practicingmagic.app/sky/2026-11-28/</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>Waning gibbous Moon in Leo. A good day to ask for something pleasant from someone who likes you, and to do the steady work you already know how to do. Go easy on trying to hurry an answer out of anyone, since the day rewards patience more than pressing.</summary>
   </entry>
 </feed>

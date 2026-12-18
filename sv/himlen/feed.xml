@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/sv/himlen/"/>
   <link rel="self" href="https://practicingmagic.app/sv/himlen/feed.xml"/>
   <id>https://practicingmagic.app/sv/himlen/</id>
-  <updated>2026-12-17T00:00:00Z</updated>
+  <updated>2026-12-18T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Ge där det gör nytta</title>
+    <link href="https://practicingmagic.app/sv/himlen/2026-12-18/"/>
+    <id>https://practicingmagic.app/sv/himlen/2026-12-18/</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>Vi har en växande måne som just gått in i Väduren. Väduren är snabb och ivrig: det passar att sätta igång och få upp farten, mindre bra för pilligt arbete. Erbjud det du har råd att avvara utan att lova mer än du kan ge. Om du hjälper någon med ett jobb går det bra att säga vilken del du kan ta, i stället för att erbjuda dig att sköta alltihop.</summary>
+  </entry>
   <entry>
     <title>Erbjud den hjälp du kan</title>
     <link href="https://practicingmagic.app/sv/himlen/2026-12-17/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/sv/himlen/2026-11-29/</id>
     <updated>2026-11-29T00:00:00Z</updated>
     <summary>Avtagande nästan full måne i Lejonet. Dagen bär det tålmodiga och stadiga: att fortsätta med det du redan börjat, hålla ett löfte, lägga undan lite pengar. Ta det försiktigt med att pressa någon till ett stort beslut; väntar du på att någon äntligen ska bestämma sig, låt frågan vila ett dygn.</summary>
-  </entry>
-  <entry>
-    <title>Be om en vänlig tjänst</title>
-    <link href="https://practicingmagic.app/sv/himlen/2026-11-28/"/>
-    <id>https://practicingmagic.app/sv/himlen/2026-11-28/</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>Avtagande, nästan full måne i Lejonet. En bra dag att be om något trevligt av någon som tycker om dig, och att göra det stadiga arbete du redan kan. Ta det lugnt med att pressa fram ett svar ur någon, för dagen belönar tålamod mer än påtryckning.</summary>
   </entry>
 </feed>

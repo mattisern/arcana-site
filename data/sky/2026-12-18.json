@@ -1,0 +1,153 @@
+{
+  "version": 2,
+  "date": "2026-12-18",
+  "snapshotAt": "2026-12-18T12:00:00.000Z",
+  "generatedAt": "2026-12-17T00:06:03.443Z",
+  "model": "openai/gpt-6.2-sol",
+  "facts": {
+    "date": "2026-12-18",
+    "snapshotAt": "2026-12-18T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waxing Gibbous",
+      "angle": 105.1
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Sagittarius",
+        "degree": 26.6,
+        "longitude": 266.6,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Aries",
+        "degree": 11.6,
+        "longitude": 11.6,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Sagittarius",
+        "degree": 18.6,
+        "longitude": 258.6,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Scorpio",
+        "degree": 10.8,
+        "longitude": 220.8,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 7.4,
+        "longitude": 157.4,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 27,
+        "longitude": 147,
+        "retrograde": true
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 8,
+        "longitude": 8,
+        "retrograde": false
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 2.8,
+        "longitude": 62.8,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.6,
+        "longitude": 1.6,
+        "retrograde": false
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 4,
+        "longitude": 304,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Sun",
+        "second": "Jupiter",
+        "kind": "trine",
+        "orb": 0.4
+      },
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 1.2
+      },
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 1.2
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2.4
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Give where it helps",
+      "moon": "We have a growing Moon that’s just moved into Aries. Aries is quick and keen, so it suits getting tasks underway and picking up pace, less so patient, fiddly work.",
+      "situation": "The Sun in Sagittarius works easily with Jupiter in Leo.",
+      "meaning": "Offer what you can readily spare, without promising more than you can give. If you’re helping someone with a job, it’s fine to say what part you can take on rather than offering to see the whole thing through.",
+      "practice": "Why: The Sun in Sagittarius works easily with Jupiter in Leo, which brings out the generous side of taking the lead."
+    },
+    "es": {
+      "headline": "Da donde sirva de ayuda",
+      "moon": "Tenemos una Luna creciente que acaba de entrar en Aries. Aries es rápido y resuelto: favorece ponerse manos a la obra y coger ritmo, más que las tareas minuciosas.",
+      "situation": "El Sol en Sagitario se entiende bien con Júpiter en Leo.",
+      "meaning": "Ofrece lo que puedas dar sin apuros, sin prometer más de lo que puedes cumplir. Si estás ayudando a alguien con una tarea, está bien decir de qué parte puedes encargarte en vez de ofrecerte a llevarla hasta el final.",
+      "practice": "Por qué: El Sol en Sagitario se entiende bien con Júpiter en Leo, y eso saca el lado generoso de tomar la iniciativa."
+    },
+    "sv": {
+      "headline": "Ge där det gör nytta",
+      "moon": "Vi har en växande måne som just gått in i Väduren. Väduren är snabb och ivrig: det passar att sätta igång och få upp farten, mindre bra för pilligt arbete.",
+      "situation": "Solen i Skytten samspelar lätt med Jupiter i Lejonet.",
+      "meaning": "Erbjud det du har råd att avvara utan att lova mer än du kan ge. Om du hjälper någon med ett jobb går det bra att säga vilken del du kan ta, i stället för att erbjuda dig att sköta alltihop.",
+      "practice": "Varför: Solen i Skytten samspelar lätt med Jupiter i Lejonet, och det lockar fram den generösa sidan av att ta initiativ."
+    },
+    "pt": {
+      "headline": "Dê onde faz diferença",
+      "moon": "Temos uma Lua crescente que acabou de entrar em Áries. Áries é rápido e disposto: ajuda a começar tarefas e pegar ritmo, mas não favorece o trabalho minucioso.",
+      "situation": "O Sol em Sagitário se dá bem com Júpiter em Leão.",
+      "meaning": "Ofereça o que você pode dar sem se apertar, sem prometer mais do que pode cumprir. Se você está ajudando alguém com uma tarefa, tudo bem dizer de que parte pode cuidar em vez de se oferecer para levar tudo até o fim.",
+      "practice": "Por quê: O Sol em Sagitário se dá bem com Júpiter em Leão, o que faz aparecer o lado generoso de tomar a iniciativa."
+    }
+  }
+}

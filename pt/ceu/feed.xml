@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/pt/ceu/"/>
   <link rel="self" href="https://practicingmagic.app/pt/ceu/feed.xml"/>
   <id>https://practicingmagic.app/pt/ceu/</id>
-  <updated>2026-12-17T00:00:00Z</updated>
+  <updated>2026-12-18T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Dê onde faz diferença</title>
+    <link href="https://practicingmagic.app/pt/ceu/2026-12-18/"/>
+    <id>https://practicingmagic.app/pt/ceu/2026-12-18/</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>Temos uma Lua crescente que acabou de entrar em Áries. Áries é rápido e disposto: ajuda a começar tarefas e pegar ritmo, mas não favorece o trabalho minucioso. Ofereça o que você pode dar sem se apertar, sem prometer mais do que pode cumprir. Se você está ajudando alguém com uma tarefa, tudo bem dizer de que parte pode cuidar em vez de se oferecer para levar tudo até o fim.</summary>
+  </entry>
   <entry>
     <title>Ofereça a ajuda que puder</title>
     <link href="https://practicingmagic.app/pt/ceu/2026-12-17/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/pt/ceu/2026-11-29/</id>
     <updated>2026-11-29T00:00:00Z</updated>
     <summary>Lua minguante gibosa em Leão. Hoje sustenta bem o que é paciente e constante: continuar o que já começou, cumprir uma promessa, guardar um pouco de dinheiro. Vá com calma ao pressionar alguém por uma decisão grande; se você espera que alguém enfim se decida, deixe a pergunta para amanhã.</summary>
-  </entry>
-  <entry>
-    <title>Peça hoje um favor gentil</title>
-    <link href="https://practicingmagic.app/pt/ceu/2026-11-28/"/>
-    <id>https://practicingmagic.app/pt/ceu/2026-11-28/</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>Lua gibosa minguante em Leão. Bom dia para pedir algo agradável a alguém que gosta de você, e para fazer aquele trabalho constante que você já sabe fazer. Pegue leve ao tentar apressar uma resposta de alguém, porque hoje a paciência rende mais que a pressão.</summary>
   </entry>
 </feed>

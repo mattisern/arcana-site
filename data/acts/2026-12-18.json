@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-18",
+  "quality": "Beauty",
+  "source": "wizard",
+  "category": "Attune",
+  "copy": {
+    "en": {
+      "for": "For beauty",
+      "act": "Hum a low note and slide gently up to a higher one. Come back to the first note and let it fade.",
+      "why": "The first note gives the spell a home. The second gives it a distance to travel, and the return makes that distance part of a single shape. This is one way sound can call to beauty: two pitches need not be alike to belong together. Letting the last note fade keeps the shape whole as it passes out of hearing.",
+      "sky": "Venus lends grace to the phrase. The waxing gibbous Moon in Aries gives the rise a bold beginning, and the Sagittarius season gives it room to stretch.",
+      "share": "Dewlit spiderweb"
+    },
+    "es": {
+      "for": "Para la belleza",
+      "act": "Mira tu reflejo en una ventana cerrada y di en voz baja: «Luz que me encuentra, luz que florece». Repítelo dos veces sin apartar la vista.",
+      "why": "El reflejo es una figura hecha de luz: lleva tus rasgos sin llevarse nada de ti. Al decir «luz» dos veces en la misma frase, haces con la voz lo que el vidrio hace con la figura: devuelves lo que llega. «Florece» da a esa luz devuelta el oficio de abrirse. La tercera vez sella el conjuro de belleza.",
+      "sky": "El día de Venus favorece el reflejo. La Luna gibosa creciente en Aries da empuje a la apertura, y la estación de Sagitario le presta amplitud.",
+      "share": "Magnolias al alba"
+    },
+    "pt": {
+      "for": "Para a beleza",
+      "act": "Com a ponta da língua, trace por dentro dos lábios um círculo lento, até voltar ao ponto de partida.",
+      "why": "A boca dá forma ao que oferece ao mundo, mesmo quando não pronuncia palavra. Ao percorrer seu contorno por dentro, a língua desenha um sinal que fica guardado no próprio corpo. O círculo dá à beleza uma linha inteira: nele, cada curva conduz à seguinte, e a última encontra a primeira sem deixar emenda.",
+      "sky": "Vênus rege a beleza e dá ao traço sua graça. A Lua gibosa crescente em Áries empresta vigor ao gesto, e a estação de Sagitário favorece o percurso completo.",
+      "share": "Orquídea selvagem"
+    }
+  }
+}

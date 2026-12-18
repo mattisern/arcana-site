@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/es/cielo/"/>
   <link rel="self" href="https://practicingmagic.app/es/cielo/feed.xml"/>
   <id>https://practicingmagic.app/es/cielo/</id>
-  <updated>2026-12-17T00:00:00Z</updated>
+  <updated>2026-12-18T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Da donde sirva de ayuda</title>
+    <link href="https://practicingmagic.app/es/cielo/2026-12-18/"/>
+    <id>https://practicingmagic.app/es/cielo/2026-12-18/</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>Tenemos una Luna creciente que acaba de entrar en Aries. Aries es rápido y resuelto: favorece ponerse manos a la obra y coger ritmo, más que las tareas minuciosas. Ofrece lo que puedas dar sin apuros, sin prometer más de lo que puedes cumplir. Si estás ayudando a alguien con una tarea, está bien decir de qué parte puedes encargarte en vez de ofrecerte a llevarla hasta el final.</summary>
+  </entry>
   <entry>
     <title>Ofrece la ayuda que puedas</title>
     <link href="https://practicingmagic.app/es/cielo/2026-12-17/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/es/cielo/2026-11-29/</id>
     <updated>2026-11-29T00:00:00Z</updated>
     <summary>Luna gibosa menguante en Leo. Hoy sostiene bien lo paciente y constante: seguir con lo ya empezado, cumplir una promesa, apartar algo de dinero. Ve con calma si piensas presionar a alguien por una decisión grande; si esperas que alguien por fin se comprometa, deja la pregunta para mañana.</summary>
-  </entry>
-  <entry>
-    <title>Pide hoy un favor amable</title>
-    <link href="https://practicingmagic.app/es/cielo/2026-11-28/"/>
-    <id>https://practicingmagic.app/es/cielo/2026-11-28/</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>Luna gibosa menguante en Leo. Buen día para pedir algo agradable a alguien que te aprecia, y para hacer ese trabajo constante que ya sabes hacer. Ve con calma si quieres apurar una respuesta de alguien: hoy la paciencia rinde más que la insistencia.</summary>
   </entry>
 </feed>
