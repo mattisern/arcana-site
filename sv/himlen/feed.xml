@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/sv/himlen/"/>
   <link rel="self" href="https://practicingmagic.app/sv/himlen/feed.xml"/>
   <id>https://practicingmagic.app/sv/himlen/</id>
-  <updated>2026-12-18T00:00:00Z</updated>
+  <updated>2026-12-19T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Hjälp till där du kan</title>
+    <link href="https://practicingmagic.app/sv/himlen/2026-12-19/"/>
+    <id>https://practicingmagic.app/sv/himlen/2026-12-19/</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>Vi har en växande måne på sin sista dag i Väduren före Oxen. Väduren är snabb och framåt: det passar att ta itu med sysslor eller jobba vidare, sämre att vänta tålmodigt. Erbjud den hjälp du kan ge utan att lova mer än du hinner med. Om du hjälper till med ett jobb, säg vilken del du kan ta hand om i stället för att lova att göra allt färdigt.</summary>
+  </entry>
   <entry>
     <title>Ge där det gör nytta</title>
     <link href="https://practicingmagic.app/sv/himlen/2026-12-18/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/sv/himlen/2026-11-30/</id>
     <updated>2026-11-30T00:00:00Z</updated>
     <summary>Avtagande nästan full måne i Lejonet. I dag lönar det sig att göra en enda sak ordentligt och utan brådska — det halvfärdiga hemma, uppgiften du brukar hasta igenom. Unna den en extra timme. Ta det lugnt med att vilja ha ett snabbt resultat eller ett snabbt ja; det är jäktet som förstör det.</summary>
-  </entry>
-  <entry>
-    <title>Fortsätt lugnt, pressa ingen idag</title>
-    <link href="https://practicingmagic.app/sv/himlen/2026-11-29/"/>
-    <id>https://practicingmagic.app/sv/himlen/2026-11-29/</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <summary>Avtagande nästan full måne i Lejonet. Dagen bär det tålmodiga och stadiga: att fortsätta med det du redan börjat, hålla ett löfte, lägga undan lite pengar. Ta det försiktigt med att pressa någon till ett stort beslut; väntar du på att någon äntligen ska bestämma sig, låt frågan vila ett dygn.</summary>
   </entry>
 </feed>
