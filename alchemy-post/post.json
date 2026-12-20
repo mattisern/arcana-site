@@ -1,0 +1,70 @@
+{
+  "about": "Alchemy: made on 2026-12-20 for Mattis to post on Instagram by hand. Same look as hearth-post and learn-post. The room's own screen is a drawing (the gold dragon), so the first picture is that screen under one line, as in hearth-post; then one picture for each of the room's three ways, each phone showing that way's own page; then the last picture. docs/posts.md (in the app's repo), rule 23. Drawn by scripts/feature-post.mjs. shots/strike.png is the Dissolution page while a finger is striking the sentence out; the example in it (the job, the belief) is made up, the truer sentence is one of the app's own examples. shots/transmutation.png and shots/brightening.png were captured at a larger text size (extra-extra-large) so the letters can be read in the phone.",
+  "v": 1,
+  "words": "A hard day is raw material. The Alchemy room in Practicing Magic gives you three ways to work with it.\n\nFree to start, on iPhone and Android.\n\n#occult #alchemy #magic",
+  "pictures": [
+    {
+      "file": "1-gold.png",
+      "kind": "screen",
+      "shot": "shots/room.png",
+      "top": 60,
+      "hide": 330,
+      "foot": 90,
+      "size": 84,
+      "line": "Don’t cleanse bad energy. Turn it into gold."
+    },
+    {
+      "file": "2-dissolution.png",
+      "kind": "painting",
+      "painting": "ninth-wave-aivazovsky",
+      "at": "center 30%",
+      "box": 860,
+      "shot": "shots/strike.png",
+      "side": "right",
+      "phone": 430,
+      "size": 66,
+      "label": "Dissolution",
+      "big": "Unmake a belief that keeps you small.",
+      "small": "Then write a truer one."
+    },
+    {
+      "file": "3-transmutation.png",
+      "kind": "painting",
+      "painting": "morgan-le-fay-sandys",
+      "at": "center 12%",
+      "box": 860,
+      "shot": "shots/transmutation.png",
+      "side": "left",
+      "phone": 430,
+      "size": 66,
+      "label": "Transmutation",
+      "big": "Make something out of what you feel.",
+      "small": "A feeling is raw material."
+    },
+    {
+      "file": "4-brightening.png",
+      "kind": "painting",
+      "painting": "woman-before-rising-sun-friedrich",
+      "at": "center 40%",
+      "box": 860,
+      "shot": "shots/brightening.png",
+      "side": "right",
+      "phone": 430,
+      "size": 66,
+      "label": "Brightening",
+      "big": "Train yourself to expect wonders.",
+      "small": "Begin with one small good thing."
+    },
+    {
+      "file": "5-last.png",
+      "kind": "centre",
+      "painting": "astronomer-vermeer",
+      "at": "30% 20%",
+      "zoom": 170,
+      "dim": 0.42,
+      "shot": "shots/1-magic-is.png",
+      "size": 47,
+      "big": "If you want to learn how to practice the occult, based on the historical tradition, download Practicing Magic on the App Store or Google Play."
+    }
+  ]
+}
