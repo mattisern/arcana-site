@@ -2,7 +2,7 @@
   "version": 2,
   "date": "2026-12-20",
   "snapshotAt": "2026-12-20T12:00:00.000Z",
-  "generatedAt": "2026-12-19T00:06:03.460Z",
+  "generatedAt": "2026-12-20T13:01:06.722Z",
   "model": "openai/gpt-6.2-sol",
   "facts": {
     "date": "2026-12-20",
@@ -134,32 +134,32 @@
   },
   "copy": {
     "en": {
-      "headline": "Keep the work in hand",
-      "moon": "We’ve got a growing Moon just into Taurus. Taurus is steady and likes things to last, so this Moon suits making and mending better than switching from job to job.",
+      "headline": "Build up what you can keep",
+      "moon": "The growing Moon is at its best in Taurus. Good for new friendships and more music. Not the time for quick fixes.",
       "situation": "The Moon in Taurus works easily with Mars in Virgo.",
-      "meaning": "Carry on with work where you can see what your effort is getting you, and go easy on taking on more. If you’re halfway through fixing something, this is a good time to get it working before you offer to fix anything else.",
-      "practice": "Why: The Moon in steady Taurus works easily with Mars in Virgo, so there’s a little more support for effort that goes into getting something to work."
+      "meaning": "Build up what you can keep, and go easy on anything that only pays off if you rush. If you’re learning to cook, give yourself another go at a dish you nearly got right rather than trying to get it perfect today.",
+      "practice": "Why: The Moon in Taurus works easily with Mars in Virgo. That brings a bit of drive to the steady effort that makes a skill stick."
     },
     "es": {
-      "headline": "Sigue con lo que empezaste",
-      "moon": "Tenemos la Luna creciente recién entrada en Tauro. Tauro es constante y prefiere lo duradero, así que esta Luna favorece hacer y reparar cosas más que saltar de tarea en tarea.",
+      "headline": "Afianza lo que puedas mantener",
+      "moon": "La Luna creciente está en su mejor momento en Tauro. Buen momento para nuevas amistades y más música. No es momento de soluciones rápidas.",
       "situation": "La Luna en Tauro se entiende bien con Marte en Virgo.",
-      "meaning": "Sigue con el trabajo en el que puedas ver lo que consigues con tu esfuerzo, sin cargarte con mucho más. Si estás a medio camino de arreglar algo, aprovecha para dejarlo funcionando antes de ofrecerte a arreglar otra cosa.",
-      "practice": "Por qué: La Luna en el constante Tauro se entiende bien con Marte en Virgo, lo que favorece un poco el esfuerzo de hacer que algo funcione."
+      "meaning": "Afianza lo que puedas mantener y no te vuelques en lo que solo sale a cuenta si te das prisa. Si estás aprendiendo a cocinar, vuelve a probar un plato que casi te salió bien, sin empeñarte en que hoy quede perfecto.",
+      "practice": "Por qué: La Luna en Tauro se entiende bien con Marte en Virgo. Eso le da un poco de empuje a la práctica constante que afianza lo aprendido."
     },
     "sv": {
-      "headline": "Fortsätt med det du påbörjat",
-      "moon": "Vi har en växande måne som just gått in i Oxen. Oxen är stadig och gillar det som håller, så månen passar bättre för att göra och laga än för att byta syssla.",
-      "situation": "Månen i Oxen samspelar lätt med Mars i Jungfrun.",
-      "meaning": "Fortsätt med det där du kan se vad ditt arbete ger, och ta inte på dig så mycket mer. Om du är mitt uppe i att laga något kan du passa på att få det att fungera innan du erbjuder dig att laga något annat.",
-      "practice": "Varför: Månen i stadiga Oxen samspelar lätt med Mars i Jungfrun, så det finns lite extra stöd för mödan du lägger på att få något att fungera."
+      "headline": "Bygg vidare på det som håller",
+      "moon": "Den växande månen är som bäst i Oxen. Bra för nya vänskaper och mer musik. Inte läge för snabba lösningar.",
+      "situation": "Månen i Oxen samspelar väl med Mars i Jungfrun.",
+      "meaning": "Bygg vidare på det som håller och lägg inte så mycket krut på sådant som bara lönar sig om du skyndar dig. Om du håller på att lära dig laga mat, prova en rätt som nästan blev bra igen i stället för att försöka få den perfekt i dag.",
+      "practice": "Varför: Månen i Oxen samspelar väl med Mars i Jungfrun. Det ger lite extra driv åt den stadiga övning som får det du lär dig att sitta."
     },
     "pt": {
-      "headline": "Continue o que você começou",
-      "moon": "Temos uma Lua crescente que acaba de entrar em Touro. Touro é constante e gosta do que dura, então esta Lua favorece fazer e consertar, não ficar trocando de tarefa.",
-      "situation": "A Lua em Touro se dá bem com Marte em Virgem.",
-      "meaning": "Continue o trabalho em que você consegue ver o resultado do seu esforço, sem assumir muita coisa a mais. Se você está no meio de um conserto, vale a pena deixar tudo funcionando antes de se oferecer para consertar outra coisa.",
-      "practice": "Por quê: A Lua no constante signo de Touro se dá bem com Marte em Virgem, o que favorece um pouco o esforço de fazer algo funcionar."
+      "headline": "Cultive o que pode durar",
+      "moon": "A Lua crescente está no seu melhor em Touro. Bom para novas amizades e mais música. Não é hora de soluções rápidas.",
+      "situation": "A Lua em Touro se entende bem com Marte em Virgem.",
+      "meaning": "Cultive o que você pode manter e não dê tanta atenção ao que só vale a pena se for na correria. Se você está aprendendo a cozinhar, tente de novo um prato que quase deu certo, sem querer que ele saia perfeito hoje.",
+      "practice": "Por quê: A Lua em Touro se entende bem com Marte em Virgem. Isso dá um pouco de ânimo à prática constante que firma o aprendizado."
     }
   }
 }
