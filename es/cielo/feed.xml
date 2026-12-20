@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/es/cielo/"/>
   <link rel="self" href="https://practicingmagic.app/es/cielo/feed.xml"/>
   <id>https://practicingmagic.app/es/cielo/</id>
-  <updated>2026-12-19T00:00:00Z</updated>
+  <updated>2026-12-20T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Sigue con lo que empezaste</title>
+    <link href="https://practicingmagic.app/es/cielo/2026-12-20/"/>
+    <id>https://practicingmagic.app/es/cielo/2026-12-20/</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>Tenemos la Luna creciente recién entrada en Tauro. Tauro es constante y prefiere lo duradero, así que esta Luna favorece hacer y reparar cosas más que saltar de tarea en tarea. Sigue con el trabajo en el que puedas ver lo que consigues con tu esfuerzo, sin cargarte con mucho más. Si estás a medio camino de arreglar algo, aprovecha para dejarlo funcionando antes de ofrecerte a arreglar otra cosa.</summary>
+  </entry>
   <entry>
     <title>Ofrece la ayuda que puedas</title>
     <link href="https://practicingmagic.app/es/cielo/2026-12-19/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/es/cielo/2026-12-01/</id>
     <updated>2026-12-01T00:00:00Z</updated>
     <summary>Luna en cuarto menguante en Virgo. Hoy se sostiene bien para terminar algo pequeño y práctico que has dejado pendiente: un arreglo, un rincón por ordenar, ese pago que sigues posponiendo. No esperes que avance rápido; llévalo al ritmo que pide y quedará firme.</summary>
-  </entry>
-  <entry>
-    <title>Hazlo despacio y bien</title>
-    <link href="https://practicingmagic.app/es/cielo/2026-11-30/"/>
-    <id>https://practicingmagic.app/es/cielo/2026-11-30/</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>Luna gibosa menguante en Leo. Hoy se premia hacer una sola cosa bien y sin prisa: ese arreglo a medias en casa, esa tarea que vienes haciendo corriendo. Dale la hora de más. Ve con calma con las ganas de un resultado rápido o de un sí inmediato; apurar es lo que lo estropea.</summary>
   </entry>
 </feed>

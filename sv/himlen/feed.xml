@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/sv/himlen/"/>
   <link rel="self" href="https://practicingmagic.app/sv/himlen/feed.xml"/>
   <id>https://practicingmagic.app/sv/himlen/</id>
-  <updated>2026-12-19T00:00:00Z</updated>
+  <updated>2026-12-20T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Fortsätt med det du påbörjat</title>
+    <link href="https://practicingmagic.app/sv/himlen/2026-12-20/"/>
+    <id>https://practicingmagic.app/sv/himlen/2026-12-20/</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>Vi har en växande måne som just gått in i Oxen. Oxen är stadig och gillar det som håller, så månen passar bättre för att göra och laga än för att byta syssla. Fortsätt med det där du kan se vad ditt arbete ger, och ta inte på dig så mycket mer. Om du är mitt uppe i att laga något kan du passa på att få det att fungera innan du erbjuder dig att laga något annat.</summary>
+  </entry>
   <entry>
     <title>Hjälp till där du kan</title>
     <link href="https://practicingmagic.app/sv/himlen/2026-12-19/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/sv/himlen/2026-12-01/</id>
     <updated>2026-12-01T00:00:00Z</updated>
     <summary>Nedan i Jungfrun, sista kvarteret. Dagen bär bra för att avsluta något litet och praktiskt du låtit ligga — en lagning, ett stökigt hörn, räkningen du skjuter framför dig. Räkna inte med att det går fort; ta det i den takt det vill, så håller det.</summary>
-  </entry>
-  <entry>
-    <title>Gör det långsamt och ordentligt</title>
-    <link href="https://practicingmagic.app/sv/himlen/2026-11-30/"/>
-    <id>https://practicingmagic.app/sv/himlen/2026-11-30/</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>Avtagande nästan full måne i Lejonet. I dag lönar det sig att göra en enda sak ordentligt och utan brådska — det halvfärdiga hemma, uppgiften du brukar hasta igenom. Unna den en extra timme. Ta det lugnt med att vilja ha ett snabbt resultat eller ett snabbt ja; det är jäktet som förstör det.</summary>
   </entry>
 </feed>

@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-20",
+  "quality": "Freedom",
+  "source": "wizard",
+  "category": "Release",
+  "copy": {
+    "en": {
+      "for": "For freedom",
+      "act": "Pull a curtain just far enough aside for daylight to reach one bare palm. Turn your palm over once in the light, then draw it back without closing the curtain.",
+      "why": "An opening admits a virtue that a covering keeps out. Daylight carries the virtue of free passage: it enters wherever it finds room, without taking the opening for its own. Turning the hand gives both faces of it to that virtue. When the hand withdraws and the gap remains, the spell distinguishes freedom from possession: the passage need not be held to stay open.",
+      "sky": "The Sun lends force to the light, while the waxing gibbous Moon in Taurus steadies the opening. Sagittarius gives the admitted light farther reach.",
+      "share": "Wild horses galloping"
+    },
+    "es": {
+      "for": "Para la libertad",
+      "act": "Tararea una nota con los labios juntos; luego ábrelos y deja que esa misma nota salga en una «a» hasta que se apague sola.",
+      "why": "En un conjuro de voz, una misma nota puede pasar de lo recogido a lo abierto sin perder su tono. Con los labios juntos, el sonido resuena por dentro; al abrirlos, la vocal le da salida. La libertad se consagra en ese paso: lo que sale conserva su voz. Dejar que la nota se extinga sola sella el paso sin volver a cerrarlo.",
+      "sky": "El Sol da brío al canto; la Luna gibosa creciente en Tauro le presta cuerpo, y Sagitario ensancha su alcance.",
+      "share": "Halcón sobre la llanura"
+    },
+    "sv": {
+      "for": "För frihet",
+      "act": "Ställ dig i en dörröppning hemma och säg en gång: ”Här får jag gå.” Kliv sedan över tröskeln utan att stänga dörren bakom dig.",
+      "why": "En tröskel hör till båda rummen utan att ligga helt i något av dem. Där får ordet ”här” fäste på två sidor om samma gräns. När du säger att du får gå och sedan tar steget, följer ordet med över tröskeln i stället för att bli kvar där det uttalades. Dörren lämnas öppen för att rörelsen ska gälla åt båda hållen. Friheten binds inte till rummet du kommer in i.",
+      "sky": "Solen ger ordet myndighet. Den tilltagande månen i Oxen ger steget stadga, medan Skyttens årstid vidgar räckvidden.",
+      "share": "Maskrosfrön på vinden"
+    },
+    "pt": {
+      "for": "Para a liberdade",
+      "act": "Feche uma mão sem apertar. Abra os dedos devagar, do mínimo ao polegar, e vire a palma aberta para cima.",
+      "why": "A mão fechada guarda o que tem, mesmo quando não segura nada. Ao abrir um dedo de cada vez, o gesto desfaz a figura do aperto sem precisar vencê-la pela força. O polegar, que sela o punho, é o último a ceder. Voltada para cima, a palma sela o encanto de liberdade: inteira, já não cerca coisa alguma.",
+      "sky": "O Sol dá vigor ao gesto. A Lua gibosa crescente em Touro dá corpo à abertura, dedo por dedo; a estação de Sagitário lhe empresta a largueza do horizonte.",
+      "share": "Águia em céu aberto"
+    }
+  }
+}

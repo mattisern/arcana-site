@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/sky/"/>
   <link rel="self" href="https://practicingmagic.app/sky/feed.xml"/>
   <id>https://practicingmagic.app/sky/</id>
-  <updated>2026-12-19T00:00:00Z</updated>
+  <updated>2026-12-20T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Keep the work in hand</title>
+    <link href="https://practicingmagic.app/sky/2026-12-20/"/>
+    <id>https://practicingmagic.app/sky/2026-12-20/</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>We’ve got a growing Moon just into Taurus. Taurus is steady and likes things to last, so this Moon suits making and mending better than switching from job to job. Carry on with work where you can see what your effort is getting you, and go easy on taking on more. If you’re halfway through fixing something, this is a good time to get it working before you offer to fix anything else.</summary>
+  </entry>
   <entry>
     <title>Offer help you can give</title>
     <link href="https://practicingmagic.app/sky/2026-12-19/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/sky/2026-12-01/</id>
     <updated>2026-12-01T00:00:00Z</updated>
     <summary>Last Quarter Moon in Virgo. Today holds steady for finishing something small and practical you've let sit — a repair, a tidy corner, the bill you keep moving down the list. Go easy on expecting it to move fast; take it at the pace it wants and it will hold.</summary>
-  </entry>
-  <entry>
-    <title>Do it the slow, thorough way</title>
-    <link href="https://practicingmagic.app/sky/2026-11-30/"/>
-    <id>https://practicingmagic.app/sky/2026-11-30/</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>Waning gibbous Moon in Leo. Today rewards doing one thing properly and slowly — the half-finished job at home, the task you've been doing in a rush. Give it the extra hour. Go easy on wanting a quick result or a quick yes; pushing for speed is what spoils it.</summary>
   </entry>
 </feed>

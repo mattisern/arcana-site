@@ -1,0 +1,165 @@
+{
+  "version": 2,
+  "date": "2026-12-20",
+  "snapshotAt": "2026-12-20T12:00:00.000Z",
+  "generatedAt": "2026-12-19T00:06:03.460Z",
+  "model": "openai/gpt-6.2-sol",
+  "facts": {
+    "date": "2026-12-20",
+    "snapshotAt": "2026-12-20T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waxing Gibbous",
+      "angle": 130.5
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Sagittarius",
+        "degree": 28.6,
+        "longitude": 268.6,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Taurus",
+        "degree": 9.1,
+        "longitude": 39.1,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Sagittarius",
+        "degree": 21.8,
+        "longitude": 261.8,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Scorpio",
+        "degree": 12.6,
+        "longitude": 222.6,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 7.9,
+        "longitude": 157.9,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 26.9,
+        "longitude": 146.9,
+        "retrograde": true
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 8,
+        "longitude": 8,
+        "retrograde": false
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 2.7,
+        "longitude": 62.7,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.6,
+        "longitude": 1.6,
+        "retrograde": false
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 4,
+        "longitude": 304,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 1.1
+      },
+      {
+        "first": "Moon",
+        "second": "Mars",
+        "kind": "trine",
+        "orb": 1.2
+      },
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 1.3
+      },
+      {
+        "first": "Sun",
+        "second": "Jupiter",
+        "kind": "trine",
+        "orb": 1.7
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2.4
+      },
+      {
+        "first": "Sun",
+        "second": "Neptune",
+        "kind": "square",
+        "orb": 3
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Keep the work in hand",
+      "moon": "We’ve got a growing Moon just into Taurus. Taurus is steady and likes things to last, so this Moon suits making and mending better than switching from job to job.",
+      "situation": "The Moon in Taurus works easily with Mars in Virgo.",
+      "meaning": "Carry on with work where you can see what your effort is getting you, and go easy on taking on more. If you’re halfway through fixing something, this is a good time to get it working before you offer to fix anything else.",
+      "practice": "Why: The Moon in steady Taurus works easily with Mars in Virgo, so there’s a little more support for effort that goes into getting something to work."
+    },
+    "es": {
+      "headline": "Sigue con lo que empezaste",
+      "moon": "Tenemos la Luna creciente recién entrada en Tauro. Tauro es constante y prefiere lo duradero, así que esta Luna favorece hacer y reparar cosas más que saltar de tarea en tarea.",
+      "situation": "La Luna en Tauro se entiende bien con Marte en Virgo.",
+      "meaning": "Sigue con el trabajo en el que puedas ver lo que consigues con tu esfuerzo, sin cargarte con mucho más. Si estás a medio camino de arreglar algo, aprovecha para dejarlo funcionando antes de ofrecerte a arreglar otra cosa.",
+      "practice": "Por qué: La Luna en el constante Tauro se entiende bien con Marte en Virgo, lo que favorece un poco el esfuerzo de hacer que algo funcione."
+    },
+    "sv": {
+      "headline": "Fortsätt med det du påbörjat",
+      "moon": "Vi har en växande måne som just gått in i Oxen. Oxen är stadig och gillar det som håller, så månen passar bättre för att göra och laga än för att byta syssla.",
+      "situation": "Månen i Oxen samspelar lätt med Mars i Jungfrun.",
+      "meaning": "Fortsätt med det där du kan se vad ditt arbete ger, och ta inte på dig så mycket mer. Om du är mitt uppe i att laga något kan du passa på att få det att fungera innan du erbjuder dig att laga något annat.",
+      "practice": "Varför: Månen i stadiga Oxen samspelar lätt med Mars i Jungfrun, så det finns lite extra stöd för mödan du lägger på att få något att fungera."
+    },
+    "pt": {
+      "headline": "Continue o que você começou",
+      "moon": "Temos uma Lua crescente que acaba de entrar em Touro. Touro é constante e gosta do que dura, então esta Lua favorece fazer e consertar, não ficar trocando de tarefa.",
+      "situation": "A Lua em Touro se dá bem com Marte em Virgem.",
+      "meaning": "Continue o trabalho em que você consegue ver o resultado do seu esforço, sem assumir muita coisa a mais. Se você está no meio de um conserto, vale a pena deixar tudo funcionando antes de se oferecer para consertar outra coisa.",
+      "practice": "Por quê: A Lua no constante signo de Touro se dá bem com Marte em Virgem, o que favorece um pouco o esforço de fazer algo funcionar."
+    }
+  }
+}
