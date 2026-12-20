@@ -5,10 +5,15 @@
 //
 //   node scripts/feature-post.mjs hearth-post
 //
-// Two kinds of picture, both 1080 x 1350, both set in the APP'S
+// Four kinds of picture, all 1080 x 1350, all set in the APP'S
 // typeface (Cormorant Garamond), because a line in the site's
 // typeface over an app screen looked wrong to him:
 //
+//   "cover"     a first picture that has to stop a thumb: a painting
+//               fills the whole picture, with one `big` line and
+//               under it a `gold` line in gold, both large, at the
+//               `words` end ('top' or 'bottom'), which is shaded.
+//               `zoom` and `at` place the painting as in "centre".
 //   "screen"    the first picture: one app screen fills the picture
 //               from `top` (in the capture's own pixels, so the
 //               screen's header can be cut away), under one `line`.
@@ -17,6 +22,10 @@
 //               (`ground`, as 'r,g,b', for a screen in another black).
 //               `foot` is the height of the fade to black at the
 //               bottom (240; smaller when a drawing reaches low).
+//               `label` (one word in small capitals over the line),
+//               `small` (a second, smaller sentence) and `head` (the
+//               height the words get, 300) are for a picture that
+//               explains what the screen is.
 //   "painting"  every picture after it: a painting from the app's
 //               archive fills the top `box` pixels and fades to
 //               black; the app screen stands whole in a phone, low
@@ -68,14 +77,30 @@ function painting(id) {
   return { url: pathToFileURL(join(ROOT, 'paintings', `${id}.jpg`)).href };
 }
 
-function screenHtml(folder, { shot, top = 0, line, size = 84, hide = 0, ground = '11,10,9', foot = 240 }) {
+function screenHtml(folder, { shot, top = 0, label, line, small, size = 84, head = 300, hide = 0, ground = '11,10,9', foot = 240 }) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><style>${BASE}
-  h1 { font-family: 'CG'; font-weight: 300; font-style: italic; color: #EFE7D9; text-align: center; text-wrap: balance; line-height: 1.06; letter-spacing: 0.005em; }
   img { position: absolute; left: 0; top: ${-Math.round(top * W / 1320)}px; width: ${W}px; }
   .foot { position: absolute; left: 0; right: 0; bottom: 0; height: ${foot}px; background: linear-gradient(0deg, #070605 0%, rgba(7,6,5,0) 100%); }
-  h1 { position: absolute; left: 100px; right: 100px; top: 56px; height: 300px; display: grid; place-items: center; font-size: ${size}px; }
+  .words { position: absolute; left: 100px; right: 100px; top: 56px; height: ${head}px; display: grid; align-content: center; justify-items: center; text-align: center; font-family: 'CG'; }
+  h1 { font-weight: 300; font-style: italic; color: #EFE7D9; text-wrap: balance; line-height: 1.06; letter-spacing: 0.005em; font-size: ${size}px; }
+  h3 { margin-bottom: 22px; font-weight: 400; font-size: 27px; letter-spacing: 0.3em; text-transform: uppercase; color: #D9A05B; }
+  h2 { margin-top: 24px; font-weight: 300; font-style: italic; font-size: 46px; line-height: 1.14; color: #C8B39C; text-wrap: balance; }
   .head { position: absolute; left: 0; right: 0; top: 0; height: ${hide}px; background: linear-gradient(180deg, rgb(${ground}) 0%, rgb(${ground}) 86%, rgba(${ground},0) 100%); }
-</style></head><body><img src="${pathToFileURL(join(folder, shot)).href}" alt=""><div class="foot"></div>${hide ? '<div class="head"></div>' : ''}<h1><span>${esc(line)}</span></h1></body></html>`;
+</style></head><body><img src="${pathToFileURL(join(folder, shot)).href}" alt=""><div class="foot"></div>${hide ? '<div class="head"></div>' : ''}<div class="words">${label ? `<h3>${esc(label)}</h3>` : ''}<h1>${esc(line)}</h1>${small ? `<h2>${esc(small)}</h2>` : ''}</div></body></html>`;
+}
+
+function coverHtml(folder, { painting: id, at = 'center', zoom, big, gold, size = 108, words = 'top', shade = 0.9 }) {
+  const p = painting(id);
+  const top = words === 'top';
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><style>${BASE}
+  .art { position: absolute; inset: 0; background: url('${p.url}') ${at} / ${zoom ? `${zoom}% auto` : 'cover'} no-repeat; }
+  .shade { position: absolute; left: 0; right: 0; ${top ? 'top' : 'bottom'}: 0; height: 760px; background: linear-gradient(${top ? 180 : 0}deg, rgba(7,6,5,${shade}) 0%, rgba(7,6,5,${shade * 0.86}) 42%, rgba(7,6,5,0) 100%); }
+  .words { position: absolute; left: 70px; right: 70px; ${top ? 'top: 84px' : 'bottom: 90px'}; text-align: center; font-family: 'CG'; text-shadow: 0 2px 26px rgba(7,6,5,0.95), 0 0 6px rgba(7,6,5,0.7); }
+  h1 { font-weight: 300; font-style: italic; font-size: ${size}px; line-height: 1.03; letter-spacing: 0.005em; color: #F4EDE0; text-wrap: balance; }
+  h1.gold { margin-top: 14px; color: #E9B863; }
+</style></head><body><div class="art"></div><div class="shade"></div>
+  <div class="words"><h1>${esc(big)}</h1>${gold ? `<h1 class="gold">${esc(gold)}</h1>` : ''}</div>
+</body></html>`;
 }
 
 function paintingHtml(folder, { painting: id, at = 'center 40%', box = 840, shot, side = 'right', label, big, small, list, size = 76, phone = 350 }) {
@@ -149,7 +174,7 @@ const folder = resolve(ROOT, name);
 const post = JSON.parse(readFileSync(join(folder, 'post.json'), 'utf8'));
 const chrome = findChrome();
 for (const picture of post.pictures) {
-  const html = ({ screen: screenHtml, painting: paintingHtml, centre: centreHtml })[picture.kind](folder, picture);
+  const html = ({ cover: coverHtml, screen: screenHtml, painting: paintingHtml, centre: centreHtml })[picture.kind](folder, picture);
   shoot(chrome, html, join(folder, picture.file));
   console.log(`drawn ${name}/${picture.file}`);
 }
