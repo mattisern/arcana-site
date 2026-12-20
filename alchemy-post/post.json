@@ -1,20 +1,34 @@
 {
-  "about": "Alchemy: made on 2026-12-20 for Mattis to post on Instagram by hand. Same look as hearth-post and learn-post. The room's own screen is a drawing (the gold dragon), so the first picture is that screen under one line, as in hearth-post; then one picture for each of the room's three ways, each phone showing that way's own page; then the last picture. docs/posts.md (in the app's repo), rule 23. Drawn by scripts/feature-post.mjs. shots/strike.png is the Dissolution page while a finger is striking the sentence out; the example in it (the job, the belief) is made up, the truer sentence is one of the app's own examples. shots/transmutation.png and shots/brightening.png were captured at a larger text size (extra-extra-large) so the letters can be read in the phone.",
-  "v": 1,
+  "about": "Alchemy: made on 2026-12-20 for Mattis to post on Instagram by hand; changed 2026-12-21 on his word (a first picture with more pop, his line about the lemon; a second picture that says what alchemy is; then the three ways). Picture 1 is a painting filling the picture (kind cover). Picture 2 is the room's own screen, the gold dragon, under a few words on what alchemy is; the sentence about the worker follows the app's own lesson on alchemy. Then one picture for each of the room's three ways, each phone showing that way's own page; then the last picture. docs/posts.md (in the app's repo), rule 23. Drawn by scripts/feature-post.mjs. shots/strike.png is the Dissolution page while a finger is striking the sentence out; the example in it (the job, the belief) is made up, the truer sentence is one of the app's own examples. shots/transmutation.png and shots/brightening.png were captured at a larger text size (extra-extra-large) so the letters can be read in the phone.",
+  "v": 2,
   "words": "A hard day is raw material. The Alchemy room in Practicing Magic gives you three ways to work with it.\n\nFree to start, on iPhone and Android.\n\n#occult #alchemy #magic",
   "pictures": [
     {
-      "file": "1-gold.png",
-      "kind": "screen",
-      "shot": "shots/room.png",
-      "top": 60,
-      "hide": 330,
-      "foot": 90,
-      "size": 84,
-      "line": "Don’t cleanse bad energy. Turn it into gold."
+      "file": "1-lemon.png",
+      "kind": "cover",
+      "painting": "fruit-and-insects-de-heem",
+      "at": "left bottom",
+      "zoom": 150,
+      "words": "top",
+      "size": 112,
+      "big": "Life handed you a lemon?",
+      "gold": "Turn it into gold."
     },
     {
-      "file": "2-dissolution.png",
+      "file": "2-alchemy.png",
+      "kind": "screen",
+      "shot": "shots/room.png",
+      "top": -90,
+      "hide": 440,
+      "head": 372,
+      "foot": 90,
+      "size": 70,
+      "label": "Alchemy",
+      "line": "Alchemists worked to turn lead into gold.",
+      "small": "They said the work changes the worker too. Here, the lead is your hard day."
+    },
+    {
+      "file": "3-dissolution.png",
       "kind": "painting",
       "painting": "ninth-wave-aivazovsky",
       "at": "center 30%",
@@ -28,7 +42,7 @@
       "small": "Then write a truer one."
     },
     {
-      "file": "3-transmutation.png",
+      "file": "4-transmutation.png",
       "kind": "painting",
       "painting": "morgan-le-fay-sandys",
       "at": "center 12%",
@@ -42,7 +56,7 @@
       "small": "A feeling is raw material."
     },
     {
-      "file": "4-brightening.png",
+      "file": "5-brightening.png",
       "kind": "painting",
       "painting": "woman-before-rising-sun-friedrich",
       "at": "center 40%",
@@ -56,7 +70,7 @@
       "small": "Begin with one small good thing."
     },
     {
-      "file": "5-last.png",
+      "file": "6-last.png",
       "kind": "centre",
       "painting": "astronomer-vermeer",
       "at": "30% 20%",
