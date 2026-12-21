@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/sky/"/>
   <link rel="self" href="https://practicingmagic.app/sky/feed.xml"/>
   <id>https://practicingmagic.app/sky/</id>
-  <updated>2026-12-20T00:00:00Z</updated>
+  <updated>2026-12-21T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Share what you know</title>
+    <link href="https://practicingmagic.app/sky/2026-12-21/"/>
+    <id>https://practicingmagic.app/sky/2026-12-21/</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>The growing Moon is at its best in Taurus. Good for making friends and finding new music. Not the time for short-lived commitments. Share what you know without making a lesson of it. If you’re showing someone how to do something you’ve learnt over the years, give them enough to have a go and let them ask for more if they need it.</summary>
+  </entry>
   <entry>
     <title>Build up what you can keep</title>
     <link href="https://practicingmagic.app/sky/2026-12-20/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/sky/2026-12-02/</id>
     <updated>2026-12-02T00:00:00Z</updated>
     <summary>Waning crescent Moon in Virgo. A good day to tidy up the small practical matters you've been stepping over — the repair, the errand, the phone call you keep putting off. Go easy on big plans and grand ideas today; they'll want more than the day can hold. Keep it modest and you'll get a surprising amount done.</summary>
-  </entry>
-  <entry>
-    <title>Finish the small practical thing</title>
-    <link href="https://practicingmagic.app/sky/2026-12-01/"/>
-    <id>https://practicingmagic.app/sky/2026-12-01/</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>Last Quarter Moon in Virgo. Today holds steady for finishing something small and practical you've let sit — a repair, a tidy corner, the bill you keep moving down the list. Go easy on expecting it to move fast; take it at the pace it wants and it will hold.</summary>
   </entry>
 </feed>

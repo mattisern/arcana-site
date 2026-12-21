@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/es/cielo/"/>
   <link rel="self" href="https://practicingmagic.app/es/cielo/feed.xml"/>
   <id>https://practicingmagic.app/es/cielo/</id>
-  <updated>2026-12-20T00:00:00Z</updated>
+  <updated>2026-12-21T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Comparte lo que sabes</title>
+    <link href="https://practicingmagic.app/es/cielo/2026-12-21/"/>
+    <id>https://practicingmagic.app/es/cielo/2026-12-21/</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>La Luna creciente está en su mejor forma en Tauro. Buen momento para hacer amigos y descubrir música. No es momento de compromisos pasajeros. Comparte lo que sabes sin convertirlo en una clase. Si le estás enseñando a alguien algo que has aprendido con los años, dale lo necesario para que lo pruebe y deja que te pregunte si necesita saber más.</summary>
+  </entry>
   <entry>
     <title>Afianza lo que puedas mantener</title>
     <link href="https://practicingmagic.app/es/cielo/2026-12-20/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/es/cielo/2026-12-02/</id>
     <updated>2026-12-02T00:00:00Z</updated>
     <summary>Luna menguante en Virgo. Buen día para resolver esos asuntos pequeños y prácticos que vienes esquivando: el arreglo, el trámite, la llamada que sigues posponiendo. Ve con calma con los planes grandes y las ideas ambiciosas; piden más de lo que el día puede sostener. Si lo mantienes modesto, avanzarás bastante.</summary>
-  </entry>
-  <entry>
-    <title>Termina lo pequeño y práctico</title>
-    <link href="https://practicingmagic.app/es/cielo/2026-12-01/"/>
-    <id>https://practicingmagic.app/es/cielo/2026-12-01/</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>Luna en cuarto menguante en Virgo. Hoy se sostiene bien para terminar algo pequeño y práctico que has dejado pendiente: un arreglo, un rincón por ordenar, ese pago que sigues posponiendo. No esperes que avance rápido; llévalo al ritmo que pide y quedará firme.</summary>
   </entry>
 </feed>

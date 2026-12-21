@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-21",
+  "quality": "Peace",
+  "source": "wizard",
+  "category": "Receive",
+  "copy": {
+    "en": {
+      "for": "For peace",
+      "act": "Take two small bites of plain bread. Chew the first until it softens, swallow it, then do the same with the second.",
+      "why": "Bread carries the virtue of accord: many grains become one loaf without any grain having to stand apart. Chewing takes that accord a step further, giving what was firm a softer form without stripping it of its substance. The first bite brings that virtue within; the second follows by the same gentle passage, so that peace is taken in twice without haste.",
+      "sky": "The Moon lends this eating charm her power of increase. Waxing in Taurus, she gives what is taken in a steadier place to settle.",
+      "share": "Mist across still water"
+    },
+    "es": {
+      "for": "Para la paz",
+      "act": "Dobla un paño de casa por la mitad, haciendo coincidir los bordes. Déjalo sobre la mesa con el doblez hacia ti.",
+      "why": "Al doblar el paño, dos lados que estaban apartados quedan juntos sin que ninguno pierda su borde. El doblez los une sin atarlos: ésa es la forma que el paño presta a la paz. Al volver hacia ti el lado por donde la tela sigue entera, dejas la unión de cara a ti.",
+      "sky": "En su día, la Luna gibosa creciente en Tauro favorece que esa unión cobre cuerpo despacio. En temporada de Sagitario, el doblez le da un lugar donde quedarse, sin que tenga que seguir de largo.",
+      "share": "Lago sin ondas"
+    },
+    "sv": {
+      "for": "För frid",
+      "act": "Vänd på en kudde med båda händerna så att undersidan kommer upp. Stryk den slät en enda gång, från mitten ut mot kanten.",
+      "why": "Att vända något är att låta det som legat dolt bära verket. En kudde hör till vilan, och när dess undersida kommer upp får vilan en ny yta att fästa vid. Strykningen för den från mitten till kanten, så att den omfattar hela ytan. Ett enda drag räcker: fredens tecken ska få ligga kvar utan att bearbetas mer.",
+      "sky": "Månens dag och den tilltagande månen i Oxen ger stöd åt vila som får breda ut sig och ligga stadigt. Skyttens tid ger den rum bortom kanten.",
+      "share": "Spegelblank skogstjärn"
+    },
+    "pt": {
+      "for": "Para a paz",
+      "act": "Passe a palma da mão uma vez sobre uma dobra do lençol, alisando o tecido sem puxar suas pontas.",
+      "why": "Uma dobra junta dois trechos do mesmo pano numa pequena crista. Quando a palma passa de leve, o tecido volta a repousar sem que uma ponta tenha de ceder à outra. É nessa maneira de desfazer o relevo que o gesto serve à paz: a mão apazigua por contato, sem esticar o pano nem marcar nele um novo vinco.",
+      "sky": "No dia da Lua, a gibosa crescente em Touro favorece uma paz que ganha corpo aos poucos. Sagitário dá alcance ao encanto sem pedir mais força à mão.",
+      "share": "Lago quieto"
+    }
+  }
+}

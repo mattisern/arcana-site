@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/pt/ceu/"/>
   <link rel="self" href="https://practicingmagic.app/pt/ceu/feed.xml"/>
   <id>https://practicingmagic.app/pt/ceu/</id>
-  <updated>2026-12-20T00:00:00Z</updated>
+  <updated>2026-12-21T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Compartilhe o que você sabe</title>
+    <link href="https://practicingmagic.app/pt/ceu/2026-12-21/"/>
+    <id>https://practicingmagic.app/pt/ceu/2026-12-21/</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>A Lua crescente está no seu melhor em Touro. Bom para fazer amigos e descobrir músicas. Não é hora de compromissos passageiros. Compartilhe o que você sabe sem transformar isso numa aula. Se você estiver mostrando a alguém como fazer algo que aprendeu com os anos, mostre o suficiente para a pessoa tentar e deixe que ela pergunte se precisar saber mais.</summary>
+  </entry>
   <entry>
     <title>Cultive o que pode durar</title>
     <link href="https://practicingmagic.app/pt/ceu/2026-12-20/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/pt/ceu/2026-12-02/</id>
     <updated>2026-12-02T00:00:00Z</updated>
     <summary>Lua minguante crescente em Virgem. Bom dia para resolver aquelas pequenas questões práticas que você vem deixando de lado: o conserto, a tarefa, a ligação que fica adiando. Vá com calma com planos grandes e ideias ambiciosas hoje; eles pedem mais do que o dia comporta. Mantenha tudo modesto e você renderá bastante.</summary>
-  </entry>
-  <entry>
-    <title>Termine a pequena coisa prática</title>
-    <link href="https://practicingmagic.app/pt/ceu/2026-12-01/"/>
-    <id>https://practicingmagic.app/pt/ceu/2026-12-01/</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>Lua em quarto minguante em Virgem. Hoje o dia sustenta bem terminar algo pequeno e prático que você deixou parado — um conserto, um canto para arrumar, aquela conta que você vai empurrando. Não espere pressa; faça no ritmo que a coisa pede e ela fica firme.</summary>
   </entry>
 </feed>

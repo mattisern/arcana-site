@@ -1,0 +1,159 @@
+{
+  "version": 2,
+  "date": "2026-12-21",
+  "snapshotAt": "2026-12-21T12:00:00.000Z",
+  "generatedAt": "2026-12-20T21:30:20.837Z",
+  "model": "openai/gpt-6.2-sol",
+  "facts": {
+    "date": "2026-12-21",
+    "snapshotAt": "2026-12-21T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waxing Gibbous",
+      "angle": 143.9
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Sagittarius",
+        "degree": 29.6,
+        "longitude": 269.6,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Taurus",
+        "degree": 23.6,
+        "longitude": 53.6,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Sagittarius",
+        "degree": 23.3,
+        "longitude": 263.3,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Scorpio",
+        "degree": 13.5,
+        "longitude": 223.5,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 8.1,
+        "longitude": 158.1,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 26.9,
+        "longitude": 146.9,
+        "retrograde": true
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 8,
+        "longitude": 8,
+        "retrograde": false
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 2.7,
+        "longitude": 62.7,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.6,
+        "longitude": 1.6,
+        "retrograde": false
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 4.1,
+        "longitude": 304.1,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 1.1
+      },
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 1.4
+      },
+      {
+        "first": "Sun",
+        "second": "Neptune",
+        "kind": "square",
+        "orb": 2
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2.5
+      },
+      {
+        "first": "Sun",
+        "second": "Jupiter",
+        "kind": "trine",
+        "orb": 2.7
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Share what you know",
+      "moon": "The growing Moon is at its best in Taurus. Good for making friends and finding new music. Not the time for short-lived commitments.",
+      "situation": "The Moon is growing in Taurus. The Sun in Sagittarius works easily with Jupiter in Leo, which is moving backward.",
+      "meaning": "Share what you know without making a lesson of it. If you’re showing someone how to do something you’ve learnt over the years, give them enough to have a go and let them ask for more if they need it.",
+      "practice": "Why: The growing Moon is strong in Taurus, and the Sun in Sagittarius works easily with Jupiter in Leo, favouring generosity with what you’ve already learnt."
+    },
+    "es": {
+      "headline": "Comparte lo que sabes",
+      "moon": "La Luna creciente está en su mejor forma en Tauro. Buen momento para hacer amigos y descubrir música. No es momento de compromisos pasajeros.",
+      "situation": "La Luna está creciendo en Tauro. El Sol en Sagitario se lleva bien con Júpiter en Leo, que va hacia atrás.",
+      "meaning": "Comparte lo que sabes sin convertirlo en una clase. Si le estás enseñando a alguien algo que has aprendido con los años, dale lo necesario para que lo pruebe y deja que te pregunte si necesita saber más.",
+      "practice": "Por qué: La Luna creciente está fuerte en Tauro y el Sol en Sagitario se lleva bien con Júpiter en Leo, favoreciendo que compartas lo aprendido."
+    },
+    "sv": {
+      "headline": "Dela med dig av kunskapen",
+      "moon": "Den växande månen är som starkast i Oxen. Bra för att få vänner och upptäcka musik. Inte läge för korta åtaganden.",
+      "situation": "Månen växer i Oxen. Solen i Skytten samspelar lätt med Jupiter i Lejonet, som rör sig bakåt.",
+      "meaning": "Dela med dig av det du kan utan att göra en lektion av det. Om du visar någon hur man gör något du lärt dig med åren, visa tillräckligt för att de ska kunna prova själva och låt dem fråga om de vill veta mer.",
+      "practice": "Varför: Den växande månen är stark i Oxen, och solen i Skytten samspelar lätt med Jupiter i Lejonet, vilket passar för att dela med dig av det du lärt dig."
+    },
+    "pt": {
+      "headline": "Compartilhe o que você sabe",
+      "moon": "A Lua crescente está no seu melhor em Touro. Bom para fazer amigos e descobrir músicas. Não é hora de compromissos passageiros.",
+      "situation": "A Lua está crescendo em Touro. O Sol em Sagitário se dá bem com Júpiter em Leão, que está andando para trás.",
+      "meaning": "Compartilhe o que você sabe sem transformar isso numa aula. Se você estiver mostrando a alguém como fazer algo que aprendeu com os anos, mostre o suficiente para a pessoa tentar e deixe que ela pergunte se precisar saber mais.",
+      "practice": "Por quê: A Lua crescente está forte em Touro, e o Sol em Sagitário se dá bem com Júpiter em Leão, favorecendo a partilha do que você já aprendeu."
+    }
+  }
+}
