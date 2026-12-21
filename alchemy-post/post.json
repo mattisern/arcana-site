@@ -1,6 +1,6 @@
 {
   "about": "Alchemy: made on 2026-12-20 for Mattis to post on Instagram by hand; changed 2026-12-21 on his word (a first picture with more pop, his line about the lemon; a second picture that says what alchemy is; then the three ways). Picture 1 (kind cover) is a fruit painting from the archive filling the picture. (For a few hours it was Manet's The Lemon in its gold frame; he asked for the fruit painting back the same day.) Picture 2 is the room's own screen, the gold dragon, under a few words on what alchemy is; the headline is his own (\"Learn the art and science of transforming energies\", 2026-12-21); the sentence under it is merged from the lines he gave the same day (\"Alchemy means to use everything in the universe to create beauty and peace\", \"Alchemy is an age old science, that literally makes the world more like heaven\"). Then one picture for each of the room's three ways, each phone showing that way's own page; Transmutation first, his word 2026-12-21 (\"that is the 'main' alchemical process\"), and the phones right, left, centre, his word too; the Brightening picture has no second line, because it said what the phone already says (his word); then the last picture. docs/posts.md (in the app's repo), rule 23. Drawn by scripts/feature-post.mjs. shots/strike.png is the Dissolution page while a finger is striking the sentence out; the example in it (the job, the belief) is made up, the truer sentence is one of the app's own examples. shots/transmutation.png and shots/brightening.png were captured at a larger text size (extra-extra-large) so the letters can be read in the phone.",
-  "v": 8,
+  "v": 9,
   "words": "A hard day is raw material. The Alchemy room in Practicing Magic gives you three ways to work with it.\n\nFree to start, on iPhone and Android.\n\n#occult #alchemy #magic",
   "pictures": [
     {
@@ -39,7 +39,7 @@
       "size": 66,
       "label": "Transmutation",
       "big": "Make something out of what you feel.",
-      "small": "A feeling is raw material."
+      "small": "Use words, sound, movement or craft to turn it into a real thing."
     },
     {
       "file": "4-dissolution.png",
@@ -53,7 +53,7 @@
       "size": 66,
       "label": "Dissolution",
       "big": "Unmake a belief that keeps you small.",
-      "small": "Then write a truer one."
+      "small": "Find the idea that holds your problem in place, and dissolve it."
     },
     {
       "file": "5-brightening.png",
@@ -62,10 +62,11 @@
       "at": "7% 50%",
       "dim": 0.22,
       "shot": "shots/brightening.png",
-      "size": 72,
+      "size": 62,
       "label": "Brightening",
-      "big": "Train yourself to expect wonders.",
-      "zoom": 177
+      "big": "What if it works out, and the universe wants it to?",
+      "zoom": 177,
+      "small": "Use gratitude to switch your perception."
     },
     {
       "file": "6-last.png",
