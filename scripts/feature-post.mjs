@@ -42,7 +42,9 @@
 //   "centre"    the last picture: a painting fills the whole picture,
 //               dimmed; the phone stands whole in the middle, larger;
 //               `big` stands over it. `zoom` (percent of the
-//               picture's width) and `at` place the painting.
+//               picture's width) and `at` place the painting. `label`
+//               and `small` as in "painting", for a picture about one
+//               part of a feature with its phone in the middle.
 //
 // No picture names its painting: his word, 2026-12-11, "too much text
 // for humans".
@@ -134,7 +136,7 @@ function paintingHtml(folder, { painting: id, at = 'center 40%', box = 840, shot
 </body></html>`;
 }
 
-function centreHtml(folder, { painting: id, at = 'center', zoom, shot, big, size = 47, dim = 0.5, phone = 430 }) {
+function centreHtml(folder, { painting: id, at = 'center', zoom, shot, label, big, small, size = 47, dim = 0.5, phone = 430 }) {
   const p = painting(id);
   const phoneH = Math.round((phone - 22) * 2868 / 1320) + 22;
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><style>${BASE}
@@ -142,12 +144,14 @@ function centreHtml(folder, { painting: id, at = 'center', zoom, shot, big, size
   .dim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,6,5,${Math.min(0.92, dim + 0.3)}) 0%, rgba(7,6,5,${dim + 0.12}) 30%, rgba(7,6,5,${dim}) 60%, rgba(7,6,5,${dim + 0.2}) 100%); }
   .words { position: absolute; left: 80px; right: 80px; top: 44px; height: ${H - phoneH - 44 - 62 - 30}px; display: grid; align-content: center; justify-items: center; text-align: center; font-family: 'CG'; text-shadow: 0 2px 22px rgba(7,6,5,0.9), 0 0 4px rgba(7,6,5,0.6); }
   h1 { font-weight: 300; font-style: italic; font-size: ${size}px; line-height: ${size < 60 ? 1.13 : 1.05}; letter-spacing: 0.005em; color: #F4EDE0; text-wrap: balance; }
+  h3 { margin-bottom: 18px; font-weight: 400; font-size: 27px; letter-spacing: 0.3em; text-transform: uppercase; color: #D9A05B; }
+  h2 { margin-top: 16px; font-weight: 300; font-style: italic; font-size: 44px; line-height: 1.14; color: #D9C8B2; text-wrap: balance; }
   .phone { position: absolute; left: ${(W - phone) / 2}px; bottom: 62px; width: ${phone}px; height: ${phoneH}px; padding: 11px; border-radius: 66px; background: #1C1916; box-shadow: inset 0 0 0 1.5px #6B6257, 0 0 0 1px #2E2A25, 0 30px 90px rgba(0,0,0,0.75), 0 0 60px rgba(0,0,0,0.5); }
   .screen { width: 100%; height: 100%; border-radius: 56px; overflow: hidden; background: #000; }
   .screen img { display: block; width: 100%; }
   .island { position: absolute; left: 50%; top: 22px; width: ${Math.round(phone * 0.27)}px; height: ${Math.round(phone * 0.078)}px; margin-left: -${Math.round(phone * 0.135)}px; border-radius: 40px; background: #000; }
 </style></head><body><div class="art"></div><div class="dim"></div>
-  <div class="words"><h1>${esc(big)}</h1></div>
+  <div class="words">${label ? `<h3>${esc(label)}</h3>` : ''}<h1>${esc(big)}</h1>${small ? `<h2>${esc(small)}</h2>` : ''}</div>
   <div class="phone"><div class="screen"><img src="${pathToFileURL(join(folder, shot)).href}" alt=""></div><div class="island"></div></div>
 </body></html>`;
 }
