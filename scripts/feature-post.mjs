@@ -14,6 +14,11 @@
 //               under it a `gold` line in gold, both large, at the
 //               `words` end ('top' or 'bottom'), which is shaded.
 //               `zoom` and `at` place the painting as in "centre".
+//               `art` takes a picture file from the post's own folder
+//               in place of a painting from the archive. `box` gives
+//               the painting only the lower so many pixels, the words
+//               standing on black over it; `fade` softens its top
+//               edge; `shade` 0 leaves the painting unshaded.
 //   "screen"    the first picture: one app screen fills the picture
 //               from `top` (in the capture's own pixels, so the
 //               screen's header can be cut away), under one `line`.
@@ -89,16 +94,16 @@ function screenHtml(folder, { shot, top = 0, label, line, small, size = 84, head
 </style></head><body><img src="${pathToFileURL(join(folder, shot)).href}" alt=""><div class="foot"></div>${hide ? '<div class="head"></div>' : ''}<div class="words">${label ? `<h3>${esc(label)}</h3>` : ''}<h1>${esc(line)}</h1>${small ? `<h2>${esc(small)}</h2>` : ''}</div></body></html>`;
 }
 
-function coverHtml(folder, { painting: id, at = 'center', zoom, big, gold, size = 108, words = 'top', shade = 0.9 }) {
-  const p = painting(id);
+function coverHtml(folder, { painting: id, art, at = 'center', zoom, box = H, fade = 0, big, gold, size = 108, words = 'top', shade = 0.9 }) {
+  const url = art ? pathToFileURL(join(folder, art)).href : painting(id).url;
   const top = words === 'top';
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><style>${BASE}
-  .art { position: absolute; inset: 0; background: url('${p.url}') ${at} / ${zoom ? `${zoom}% auto` : 'cover'} no-repeat; }
+  .art { position: absolute; left: 0; right: 0; bottom: 0; height: ${box}px; background: url('${url}') ${at} / ${zoom ? `${zoom}% auto` : 'cover'} no-repeat;${fade ? ` -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 ${fade}px); mask-image: linear-gradient(180deg, transparent 0, #000 ${fade}px);` : ''} }
   .shade { position: absolute; left: 0; right: 0; ${top ? 'top' : 'bottom'}: 0; height: 760px; background: linear-gradient(${top ? 180 : 0}deg, rgba(7,6,5,${shade}) 0%, rgba(7,6,5,${shade * 0.86}) 42%, rgba(7,6,5,0) 100%); }
-  .words { position: absolute; left: 70px; right: 70px; ${top ? 'top: 84px' : 'bottom: 90px'}; text-align: center; font-family: 'CG'; text-shadow: 0 2px 26px rgba(7,6,5,0.95), 0 0 6px rgba(7,6,5,0.7); }
+  .words { position: absolute; left: 50px; right: 50px; ${top ? `top: ${box < H ? 64 : 84}px` : 'bottom: 90px'}; text-align: center; font-family: 'CG'; text-shadow: 0 2px 26px rgba(7,6,5,0.95), 0 0 6px rgba(7,6,5,0.7); }
   h1 { font-weight: 300; font-style: italic; font-size: ${size}px; line-height: 1.03; letter-spacing: 0.005em; color: #F4EDE0; text-wrap: balance; }
   h1.gold { margin-top: 14px; color: #E9B863; }
-</style></head><body><div class="art"></div><div class="shade"></div>
+</style></head><body><div class="art"></div>${shade ? '<div class="shade"></div>' : ''}
   <div class="words"><h1>${esc(big)}</h1>${gold ? `<h1 class="gold">${esc(gold)}</h1>` : ''}</div>
 </body></html>`;
 }
