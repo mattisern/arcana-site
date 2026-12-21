@@ -100,7 +100,7 @@ function coverHtml(folder, { painting: id, art, at = 'center', zoom, box = H, fa
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><style>${BASE}
   .art { position: absolute; left: 0; right: 0; bottom: 0; height: ${box}px; background: url('${url}') ${at} / ${zoom ? `${zoom}% auto` : 'cover'} no-repeat;${fade ? ` -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 ${fade}px); mask-image: linear-gradient(180deg, transparent 0, #000 ${fade}px);` : ''} }
   .shade { position: absolute; left: 0; right: 0; ${top ? 'top' : 'bottom'}: 0; height: 760px; background: linear-gradient(${top ? 180 : 0}deg, rgba(7,6,5,${shade}) 0%, rgba(7,6,5,${shade * 0.86}) 42%, rgba(7,6,5,0) 100%); }
-  .words { position: absolute; left: 50px; right: 50px; ${top ? `top: ${box < H ? 64 : 84}px` : 'bottom: 90px'}; text-align: center; font-family: 'CG'; text-shadow: 0 2px 26px rgba(7,6,5,0.95), 0 0 6px rgba(7,6,5,0.7); }
+  .words { position: absolute; left: ${box < H ? 50 : 70}px; right: ${box < H ? 50 : 70}px; ${top ? `top: ${box < H ? 64 : 84}px` : 'bottom: 90px'}; text-align: center; font-family: 'CG'; text-shadow: 0 2px 26px rgba(7,6,5,0.95), 0 0 6px rgba(7,6,5,0.7); }
   h1 { font-weight: 300; font-style: italic; font-size: ${size}px; line-height: 1.03; letter-spacing: 0.005em; color: #F4EDE0; text-wrap: balance; }
   h1.gold { margin-top: 14px; color: #E9B863; }
 </style></head><body><div class="art"></div>${shade ? '<div class="shade"></div>' : ''}
