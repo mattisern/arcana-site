@@ -1,6 +1,6 @@
 {
-  "about": "Alchemy: made on 2026-12-20 for Mattis to post on Instagram by hand; changed 2026-12-21 on his word (a first picture with more pop, his line about the lemon; a second picture that says what alchemy is; then the three ways). Picture 1 (kind cover) is a fruit painting from the archive filling the picture. (For a few hours it was Manet's The Lemon in its gold frame; he asked for the fruit painting back the same day.) Picture 2 is the room's own screen, the gold dragon, under a few words on what alchemy is; the headline is his own (\"Learn the art and science of transforming energies\", 2026-12-21); the sentence under it follows the app's own lesson text. Then one picture for each of the room's three ways, each phone showing that way's own page; then the last picture. docs/posts.md (in the app's repo), rule 23. Drawn by scripts/feature-post.mjs. shots/strike.png is the Dissolution page while a finger is striking the sentence out; the example in it (the job, the belief) is made up, the truer sentence is one of the app's own examples. shots/transmutation.png and shots/brightening.png were captured at a larger text size (extra-extra-large) so the letters can be read in the phone.",
-  "v": 4,
+  "about": "Alchemy: made on 2026-12-20 for Mattis to post on Instagram by hand; changed 2026-12-21 on his word (a first picture with more pop, his line about the lemon; a second picture that says what alchemy is; then the three ways). Picture 1 (kind cover) is a fruit painting from the archive filling the picture. (For a few hours it was Manet's The Lemon in its gold frame; he asked for the fruit painting back the same day.) Picture 2 is the room's own screen, the gold dragon, under a few words on what alchemy is; the headline is his own (\"Learn the art and science of transforming energies\", 2026-12-21); the two sentences under it are merged from the lines he gave the same day (\"Alchemy means to use everything in the universe to create beauty and peace\", \"Alchemy is an age old science, that literally makes the world more like heaven\"). Then one picture for each of the room's three ways, each phone showing that way's own page; then the last picture. docs/posts.md (in the app's repo), rule 23. Drawn by scripts/feature-post.mjs. shots/strike.png is the Dissolution page while a finger is striking the sentence out; the example in it (the job, the belief) is made up, the truer sentence is one of the app's own examples. shots/transmutation.png and shots/brightening.png were captured at a larger text size (extra-extra-large) so the letters can be read in the phone.",
+  "v": 5,
   "words": "A hard day is raw material. The Alchemy room in Practicing Magic gives you three ways to work with it.\n\nFree to start, on iPhone and Android.\n\n#occult #alchemy #magic",
   "pictures": [
     {
@@ -18,14 +18,14 @@
       "file": "2-alchemy.png",
       "kind": "screen",
       "shot": "shots/room.png",
-      "top": -90,
-      "hide": 440,
-      "head": 372,
+      "top": -120,
+      "hide": 468,
+      "head": 404,
       "foot": 90,
       "size": 70,
       "label": "Alchemy",
       "line": "Learn the art and science of transforming energies.",
-      "small": "Grief, anger, a fear that will not shift: you make something out of it. Nothing gets wasted."
+      "small": "Alchemy uses everything in the universe to create beauty and peace. It is age-old, and it literally makes this world more like heaven."
     },
     {
       "file": "3-dissolution.png",
