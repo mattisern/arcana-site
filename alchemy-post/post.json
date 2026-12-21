@@ -1,18 +1,21 @@
 {
-  "about": "Alchemy: made on 2026-12-20 for Mattis to post on Instagram by hand; changed 2026-12-21 on his word (a first picture with more pop, his line about the lemon; a second picture that says what alchemy is; then the three ways). Picture 1 is a painting filling the picture (kind cover). Picture 2 is the room's own screen, the gold dragon, under a few words on what alchemy is; the sentence about the worker follows the app's own lesson on alchemy. Then one picture for each of the room's three ways, each phone showing that way's own page; then the last picture. docs/posts.md (in the app's repo), rule 23. Drawn by scripts/feature-post.mjs. shots/strike.png is the Dissolution page while a finger is striking the sentence out; the example in it (the job, the belief) is made up, the truer sentence is one of the app's own examples. shots/transmutation.png and shots/brightening.png were captured at a larger text size (extra-extra-large) so the letters can be read in the phone.",
-  "v": 2,
+  "about": "Alchemy: made on 2026-12-20 for Mattis to post on Instagram by hand; changed 2026-12-21 on his word (a first picture with more pop, his line about the lemon; a second picture that says what alchemy is; then the three ways). Picture 1 (kind cover) is Manet's The Lemon, 1880, in its gold frame: art/lemon-manet.jpg, from Wikimedia Commons, \"File:Édouard manet, il limone, 1880.JPG\", photo by Sailko, marked public domain there; made smaller and its camera data removed. Fetched 2026-12-21 on his yes. Picture 2 is the room's own screen, the gold dragon, under a few words on what alchemy is; its two sentences follow the app's own lesson text (\"That turning of one thing into another is what alchemy means, and nothing gets wasted.\"). Then one picture for each of the room's three ways, each phone showing that way's own page; then the last picture. docs/posts.md (in the app's repo), rule 23. Drawn by scripts/feature-post.mjs. shots/strike.png is the Dissolution page while a finger is striking the sentence out; the example in it (the job, the belief) is made up, the truer sentence is one of the app's own examples. shots/transmutation.png and shots/brightening.png were captured at a larger text size (extra-extra-large) so the letters can be read in the phone.",
+  "v": 3,
   "words": "A hard day is raw material. The Alchemy room in Practicing Magic gives you three ways to work with it.\n\nFree to start, on iPhone and Android.\n\n#occult #alchemy #magic",
   "pictures": [
     {
       "file": "1-lemon.png",
       "kind": "cover",
-      "painting": "fruit-and-insects-de-heem",
-      "at": "left bottom",
-      "zoom": 150,
+      "art": "art/lemon-manet.jpg",
+      "zoom": 124,
+      "at": "center top",
+      "box": 1069,
+      "fade": 46,
+      "shade": 0,
       "words": "top",
-      "size": 112,
-      "big": "Life handed you a lemon?",
-      "gold": "Turn it into gold."
+      "size": 96,
+      "big": "Life handed you a lemon?",
+      "gold": "Turn it into gold."
     },
     {
       "file": "2-alchemy.png",
@@ -24,8 +27,8 @@
       "foot": 90,
       "size": 70,
       "label": "Alchemy",
-      "line": "Alchemists worked to turn lead into gold.",
-      "small": "They said the work changes the worker too. Here, the lead is your hard day."
+      "line": "Turning one thing into another.",
+      "small": "Grief, anger, a fear that will not shift: you make something out of it. Nothing gets wasted."
     },
     {
       "file": "3-dissolution.png",
