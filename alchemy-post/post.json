@@ -53,7 +53,7 @@
       "size": 66,
       "label": "Dissolution",
       "big": "Unmake a belief that keeps you small.",
-      "small": "Then write a truer one."
+      "small": "Find the idea that holds your problem in place, and dissolve it."
     },
     {
       "file": "5-brightening.png",
@@ -62,10 +62,11 @@
       "at": "7% 50%",
       "dim": 0.22,
       "shot": "shots/brightening.png",
-      "size": 72,
+      "size": 62,
       "label": "Brightening",
-      "big": "Train yourself to expect wonders.",
-      "zoom": 177
+      "big": "What if it works out, and the universe wants it to?",
+      "zoom": 177,
+      "small": "Use gratitude to switch your perception."
     },
     {
       "file": "6-last.png",
