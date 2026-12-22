@@ -1,0 +1,171 @@
+{
+  "version": 2,
+  "date": "2026-12-22",
+  "snapshotAt": "2026-12-22T12:00:00.000Z",
+  "generatedAt": "2026-12-21T00:06:03.481Z",
+  "model": "openai/gpt-6.2-sol",
+  "facts": {
+    "date": "2026-12-22",
+    "snapshotAt": "2026-12-22T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waxing Gibbous",
+      "angle": 157.8
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Capricorn",
+        "degree": 0.6,
+        "longitude": 270.6,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Gemini",
+        "degree": 8.5,
+        "longitude": 68.5,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Sagittarius",
+        "degree": 24.9,
+        "longitude": 264.9,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Scorpio",
+        "degree": 14.4,
+        "longitude": 224.4,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 8.3,
+        "longitude": 158.3,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 26.9,
+        "longitude": 146.9,
+        "retrograde": true
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 8,
+        "longitude": 8,
+        "retrograde": false
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 2.6,
+        "longitude": 62.6,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.6,
+        "longitude": 1.6,
+        "retrograde": false
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 4.1,
+        "longitude": 304.1,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Moon",
+        "second": "Mars",
+        "kind": "square",
+        "orb": 0.2
+      },
+      {
+        "first": "Moon",
+        "second": "Saturn",
+        "kind": "sextile",
+        "orb": 0.5
+      },
+      {
+        "first": "Sun",
+        "second": "Neptune",
+        "kind": "square",
+        "orb": 1
+      },
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 1
+      },
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 1.5
+      },
+      {
+        "first": "Mercury",
+        "second": "Jupiter",
+        "kind": "trine",
+        "orb": 2
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2.5
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Leave the race for another day",
+      "moon": "The growing Moon is in Gemini, where minds can go either way. Good for new reading and new contacts. Not the time for final decisions.",
+      "situation": "The Moon in Gemini is at odds with Mars in Virgo and works easily with Saturn in Aries.",
+      "meaning": "Leave trying to beat someone for another day. Put your effort into getting steadier at something you’re learning instead. If you’re playing a game with friends, give the move you haven’t quite got the hang of another go.",
+      "practice": "Why: The Moon in Gemini is at odds with Mars in Virgo, making competition touchier, but works easily with Saturn in Aries, which favours patient practice."
+    },
+    "es": {
+      "headline": "Deja la competición para otro día",
+      "moon": "La Luna crece en Géminis, donde cuesta decidirse. Buen momento para estrenar lecturas y hacer contactos. No es momento de tomar decisiones definitivas.",
+      "situation": "La Luna en Géminis choca con Marte en Virgo y se entiende bien con Saturno en Aries.",
+      "meaning": "Deja para otro día eso de intentar ganarle a alguien. Mejor esfuérzate por afianzar algo que estás aprendiendo. Si estás jugando con amigos, vuelve a probar esa jugada que todavía no te sale del todo.",
+      "practice": "Por qué: La Luna en Géminis choca con Marte en Virgo, lo que vuelve más tensa la competición, pero se entiende con Saturno en Aries, que favorece practicar con paciencia."
+    },
+    "sv": {
+      "headline": "Tävla kan du göra en annan dag",
+      "moon": "Månen växer i Tvillingarna, där tankarna lätt skiftar. Bra för ny läsning och nya kontakter. Inte läge för slutgiltiga beslut.",
+      "situation": "Månen i Tvillingarna går emot Mars i Jungfrun och kommer bra överens med Saturnus i Väduren.",
+      "meaning": "Vänta till en annan dag med att försöka slå någon. Lägg hellre kraften på att bli säkrare på något du håller på att lära dig. Om du spelar med vänner, prova det där draget du inte riktigt fått kläm på igen.",
+      "practice": "Varför: Månen i Tvillingarna går emot Mars i Jungfrun, så tävlan lättare skaver, men kommer överens med Saturnus i Väduren, som gynnar tålmodig övning."
+    },
+    "pt": {
+      "headline": "Deixe a disputa para depois",
+      "moon": "A Lua cresce em Gêmeos, onde a cabeça muda de ideia fácil. Bom para novas leituras e novos contatos. Não é hora de decisões definitivas.",
+      "situation": "A Lua em Gêmeos bate de frente com Marte em Virgem e se dá bem com Saturno em Áries.",
+      "meaning": "Deixe para outro dia essa vontade de ganhar de alguém. Em vez disso, aproveite para ganhar firmeza em algo que você está aprendendo. Se estiver jogando com amigos, tente de novo aquela jogada que ainda não sai direito.",
+      "practice": "Por quê: A Lua em Gêmeos bate de frente com Marte em Virgem, acirrando a disputa, mas se dá bem com Saturno em Áries, que favorece a prática paciente."
+    }
+  }
+}

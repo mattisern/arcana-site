@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/sv/himlen/"/>
   <link rel="self" href="https://practicingmagic.app/sv/himlen/feed.xml"/>
   <id>https://practicingmagic.app/sv/himlen/</id>
-  <updated>2026-12-21T00:00:00Z</updated>
+  <updated>2026-12-22T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Tävla kan du göra en annan dag</title>
+    <link href="https://practicingmagic.app/sv/himlen/2026-12-22/"/>
+    <id>https://practicingmagic.app/sv/himlen/2026-12-22/</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Månen växer i Tvillingarna, där tankarna lätt skiftar. Bra för ny läsning och nya kontakter. Inte läge för slutgiltiga beslut. Vänta till en annan dag med att försöka slå någon. Lägg hellre kraften på att bli säkrare på något du håller på att lära dig. Om du spelar med vänner, prova det där draget du inte riktigt fått kläm på igen.</summary>
+  </entry>
   <entry>
     <title>Dela med dig av kunskapen</title>
     <link href="https://practicingmagic.app/sv/himlen/2026-12-21/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/sv/himlen/2026-12-03/</id>
     <updated>2026-12-03T00:00:00Z</updated>
     <summary>Avtagande skära i Vågen. Håll dig i dag till det du redan tagit på dig, och gör just det ordentligt — det är där dagen lönar sig. Gå varsamt fram med att lova mer än du orkar bära. Om någon ber dig om något stort, säg att du svarar i morgon.</summary>
-  </entry>
-  <entry>
-    <title>Ta hand om det små praktiska</title>
-    <link href="https://practicingmagic.app/sv/himlen/2026-12-02/"/>
-    <id>https://practicingmagic.app/sv/himlen/2026-12-02/</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <summary>Avtagande månskära i Jungfrun. En bra dag att ta tag i de små praktiska sakerna du gått förbi ett tag — lagningen, ärendet, samtalet du skjuter upp. Gå varsamt fram med stora planer och vidlyftiga idéer i dag; de kräver mer än dagen rymmer. Håll det blygsamt, så blir förvånansvärt mycket gjort.</summary>
   </entry>
 </feed>

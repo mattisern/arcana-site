@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/pt/ceu/"/>
   <link rel="self" href="https://practicingmagic.app/pt/ceu/feed.xml"/>
   <id>https://practicingmagic.app/pt/ceu/</id>
-  <updated>2026-12-21T00:00:00Z</updated>
+  <updated>2026-12-22T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Deixe a disputa para depois</title>
+    <link href="https://practicingmagic.app/pt/ceu/2026-12-22/"/>
+    <id>https://practicingmagic.app/pt/ceu/2026-12-22/</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>A Lua cresce em Gêmeos, onde a cabeça muda de ideia fácil. Bom para novas leituras e novos contatos. Não é hora de decisões definitivas. Deixe para outro dia essa vontade de ganhar de alguém. Em vez disso, aproveite para ganhar firmeza em algo que você está aprendendo. Se estiver jogando com amigos, tente de novo aquela jogada que ainda não sai direito.</summary>
+  </entry>
   <entry>
     <title>Compartilhe o que você sabe</title>
     <link href="https://practicingmagic.app/pt/ceu/2026-12-21/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/pt/ceu/2026-12-03/</id>
     <updated>2026-12-03T00:00:00Z</updated>
     <summary>Lua minguante em Libra. Fique hoje com aquilo que você já assumiu e faça bem essa parte — é aí que o dia recompensa. Vá com calma em prometer mais do que consegue carregar. Se alguém te pedir algo grande, diga que responde amanhã.</summary>
-  </entry>
-  <entry>
-    <title>Cuide das pequenas coisas práticas</title>
-    <link href="https://practicingmagic.app/pt/ceu/2026-12-02/"/>
-    <id>https://practicingmagic.app/pt/ceu/2026-12-02/</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <summary>Lua minguante crescente em Virgem. Bom dia para resolver aquelas pequenas questões práticas que você vem deixando de lado: o conserto, a tarefa, a ligação que fica adiando. Vá com calma com planos grandes e ideias ambiciosas hoje; eles pedem mais do que o dia comporta. Mantenha tudo modesto e você renderá bastante.</summary>
   </entry>
 </feed>

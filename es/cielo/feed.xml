@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/es/cielo/"/>
   <link rel="self" href="https://practicingmagic.app/es/cielo/feed.xml"/>
   <id>https://practicingmagic.app/es/cielo/</id>
-  <updated>2026-12-21T00:00:00Z</updated>
+  <updated>2026-12-22T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Deja la competición para otro día</title>
+    <link href="https://practicingmagic.app/es/cielo/2026-12-22/"/>
+    <id>https://practicingmagic.app/es/cielo/2026-12-22/</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>La Luna crece en Géminis, donde cuesta decidirse. Buen momento para estrenar lecturas y hacer contactos. No es momento de tomar decisiones definitivas. Deja para otro día eso de intentar ganarle a alguien. Mejor esfuérzate por afianzar algo que estás aprendiendo. Si estás jugando con amigos, vuelve a probar esa jugada que todavía no te sale del todo.</summary>
+  </entry>
   <entry>
     <title>Comparte lo que sabes</title>
     <link href="https://practicingmagic.app/es/cielo/2026-12-21/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/es/cielo/2026-12-03/</id>
     <updated>2026-12-03T00:00:00Z</updated>
     <summary>Luna menguante en Libra. Quédate hoy con lo que ya asumiste y hazlo bien: ahí es donde el día te recompensa. Ve con calma a la hora de prometer más de lo que puedes cargar. Si alguien te pide algo grande, dile que mañana le das una respuesta.</summary>
-  </entry>
-  <entry>
-    <title>Ocúpate de lo pequeño y práctico</title>
-    <link href="https://practicingmagic.app/es/cielo/2026-12-02/"/>
-    <id>https://practicingmagic.app/es/cielo/2026-12-02/</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <summary>Luna menguante en Virgo. Buen día para resolver esos asuntos pequeños y prácticos que vienes esquivando: el arreglo, el trámite, la llamada que sigues posponiendo. Ve con calma con los planes grandes y las ideas ambiciosas; piden más de lo que el día puede sostener. Si lo mantienes modesto, avanzarás bastante.</summary>
   </entry>
 </feed>
