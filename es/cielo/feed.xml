@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/es/cielo/"/>
   <link rel="self" href="https://practicingmagic.app/es/cielo/feed.xml"/>
   <id>https://practicingmagic.app/es/cielo/</id>
-  <updated>2026-12-22T00:00:00Z</updated>
+  <updated>2026-12-23T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Habla de un posible intercambio</title>
+    <link href="https://practicingmagic.app/es/cielo/2026-12-23/"/>
+    <id>https://practicingmagic.app/es/cielo/2026-12-23/</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>Hay luna creciente en Géminis. La curiosidad crece al comparar impresiones. Resulta más fácil entender las dos posturas que quedarse con una. Habla de un posible intercambio sin sentir que tienes que cerrarlo en ese momento. Si estás pensando en cambiar un turno, vale la pena preguntar qué le vendría bien a la otra persona antes de decir a qué te puedes comprometer.</summary>
+  </entry>
   <entry>
     <title>Deja la competición para otro día</title>
     <link href="https://practicingmagic.app/es/cielo/2026-12-22/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/es/cielo/2026-12-04/</id>
     <updated>2026-12-04T00:00:00Z</updated>
     <summary>Luna menguante creciente en Libra. Hoy es bueno para limar asperezas con la gente cercana: escuchar a alguien, ceder la mitad del camino. Ve con calma antes de decir que sí a algo más grande de lo que puedes sostener. Si te tienta prometer mucho para zanjar una discusión, que la promesa sea pequeña.</summary>
-  </entry>
-  <entry>
-    <title>Quédate con lo que ya llevas</title>
-    <link href="https://practicingmagic.app/es/cielo/2026-12-03/"/>
-    <id>https://practicingmagic.app/es/cielo/2026-12-03/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Luna menguante en Libra. Quédate hoy con lo que ya asumiste y hazlo bien: ahí es donde el día te recompensa. Ve con calma a la hora de prometer más de lo que puedes cargar. Si alguien te pide algo grande, dile que mañana le das una respuesta.</summary>
   </entry>
 </feed>

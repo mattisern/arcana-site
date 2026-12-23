@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/sv/himlen/"/>
   <link rel="self" href="https://practicingmagic.app/sv/himlen/feed.xml"/>
   <id>https://practicingmagic.app/sv/himlen/</id>
-  <updated>2026-12-22T00:00:00Z</updated>
+  <updated>2026-12-23T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Prata om ett möjligt byte</title>
+    <link href="https://practicingmagic.app/sv/himlen/2026-12-23/"/>
+    <id>https://practicingmagic.app/sv/himlen/2026-12-23/</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>Månen växer i Tvillingarna. Nyfikenheten växer när folk jämför sina intryck. Det känns lättare att förstå båda sidor än att välja en. Prata om ett möjligt byte utan att känna att du måste bestämma dig på stående fot. Om du funderar på att byta arbetspass är det värt att fråga vad som passar den andra innan du säger vad du kan lova.</summary>
+  </entry>
   <entry>
     <title>Tävla kan du göra en annan dag</title>
     <link href="https://practicingmagic.app/sv/himlen/2026-12-22/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/sv/himlen/2026-12-04/</id>
     <updated>2026-12-04T00:00:00Z</updated>
     <summary>Avtagande skära i Vågen. Idag är bra för att jämna ut det som skaver med människorna omkring dig — lyssna färdigt, mötas på halva vägen. Ta det lugnt med att säga ja till något större än du orkar bära. Om du frestas att lova mycket för att avsluta ett gräl, håll löftet litet.</summary>
-  </entry>
-  <entry>
-    <title>Håll dig till det du redan bär</title>
-    <link href="https://practicingmagic.app/sv/himlen/2026-12-03/"/>
-    <id>https://practicingmagic.app/sv/himlen/2026-12-03/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Avtagande skära i Vågen. Håll dig i dag till det du redan tagit på dig, och gör just det ordentligt — det är där dagen lönar sig. Gå varsamt fram med att lova mer än du orkar bära. Om någon ber dig om något stort, säg att du svarar i morgon.</summary>
   </entry>
 </feed>

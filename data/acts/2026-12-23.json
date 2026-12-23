@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-23",
+  "quality": "Clarity",
+  "source": "wizard",
+  "category": "Clarify",
+  "copy": {
+    "en": {
+      "for": "For clarity",
+      "act": "Run a thin stream of cold water over your fingertips. Turn off the tap and let the last drop fall from your hand before you move it.",
+      "why": "Running water can carry away a blur without taking what lies beneath it. Let it pass over the fingertips, where touch distinguishes an edge from a surface. Then cut off the flow and let the last drop leave on its own: this seals the washing as a charm for telling one thing from another.",
+      "sky": "Mercury’s day and the Gemini Moon favour distinctions. The waxing gibbous phase lends force to the final act of refinement, while Capricorn’s season gives weight to a clean stopping point.",
+      "share": "Pebbles beneath clear shallows"
+    },
+    "es": {
+      "for": "Para la claridad",
+      "act": "Traza con el índice una línea recta sobre tu palma abierta, desde la muñeca hasta la base del dedo medio. Al llegar, alza el índice sin deshacer el trazo.",
+      "why": "La palma recibe el signo como una hoja, pero el trazo no necesita tinta para quedar inscrito. La raya recta da a la claridad una figura precisa: un solo rumbo entre dos extremos. Al levantar el índice, cierras la figura sin añadirle un camino de vuelta. Así se sella el signo: basta con marcarlo una vez.",
+      "sky": "Mercurio y la Luna en Géminis afinan la distinción entre una señal y otra. La fase gibosa creciente da presencia al signo, y Capricornio le presta firmeza.",
+      "share": "Guijarros bajo agua cristalina"
+    },
+    "sv": {
+      "for": "För klarhet",
+      "act": "Rita i luften med pekfingret ett lodrätt streck och sätt en punkt på var sida om det.",
+      "why": "Ett tecken behöver inte lämna spår för att verka. När fingret drar strecket i luften får det som ännu ligger oskilt en gräns. Punkterna ger var sida ett eget märke, men strecket håller dem kvar i samma tecken. Utan punkterna vore strecket bara en delning. Med dem blir det ett klarhetstecken: det skiljer åt utan att dölja det som hör samman.",
+      "sky": "Merkurius råder över urskillningen, och månen i Tvillingarna ger tecknets båda sidor samma vikt. Den tilltagande månen stärker tecknet, medan Stenbockens årstid håller formen stram.",
+      "share": "Isklar fjällbäck"
+    },
+    "pt": {
+      "for": "Para a clareza",
+      "act": "Dê duas batidas leves na mesa, com a ponta de um dedo. Espere o som cessar por completo entre elas.",
+      "why": "Duas batidas iguais fazem do intervalo uma parte do encanto. A primeira abre a medida; a segunda só a fecha depois que o som se apaga. Assim, cada batida tem começo e fim próprios, sem levar consigo resto da outra. A clareza tem essa mesma virtude: deixa cada coisa inteira e distinta, mesmo quando outra lhe vem logo depois.",
+      "sky": "Mercúrio rege o dia e também Gêmeos, onde a Lua crescente gibosa reforça o par de batidas. Capricórnio dá firmeza à medida do intervalo.",
+      "share": "Seixos sob água límpida"
+    }
+  }
+}

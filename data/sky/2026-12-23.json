@@ -1,0 +1,165 @@
+{
+  "version": 2,
+  "date": "2026-12-23",
+  "snapshotAt": "2026-12-23T12:00:00.000Z",
+  "generatedAt": "2026-12-22T00:06:02.656Z",
+  "model": "openai/gpt-6.2-sol",
+  "facts": {
+    "date": "2026-12-23",
+    "snapshotAt": "2026-12-23T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waxing Gibbous",
+      "angle": 172
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Capricorn",
+        "degree": 1.7,
+        "longitude": 271.7,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Gemini",
+        "degree": 23.6,
+        "longitude": 83.6,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Sagittarius",
+        "degree": 26.4,
+        "longitude": 266.4,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Scorpio",
+        "degree": 15.3,
+        "longitude": 225.3,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 8.5,
+        "longitude": 158.5,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 26.8,
+        "longitude": 146.8,
+        "retrograde": true
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 8.1,
+        "longitude": 8.1,
+        "retrograde": false
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 2.6,
+        "longitude": 62.6,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.6,
+        "longitude": 1.6,
+        "retrograde": false
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 4.1,
+        "longitude": 304.1,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Sun",
+        "second": "Neptune",
+        "kind": "square",
+        "orb": 0.1
+      },
+      {
+        "first": "Mercury",
+        "second": "Jupiter",
+        "kind": "trine",
+        "orb": 0.4
+      },
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 1
+      },
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 1.5
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2.5
+      },
+      {
+        "first": "Moon",
+        "second": "Mercury",
+        "kind": "opposition",
+        "orb": 2.8
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Talk through a possible swap",
+      "moon": "There’s a waxing Moon in Gemini. Curiosity builds as people compare notes. It feels easier to see both sides than to settle on either.",
+      "situation": "The Moon in Gemini is directly across from Mercury in Sagittarius. Mercury works easily with Jupiter in Leo.",
+      "meaning": "Talk through a possible swap without feeling you have to settle it there and then. If you’re thinking of trading shifts, it’s worth asking what would suit the other person before you say what you can promise.",
+      "practice": "Why: The Moon in Gemini is directly across from Mercury in Sagittarius, so opinions pull both ways. Mercury works easily with Jupiter in Leo, helping people find options."
+    },
+    "es": {
+      "headline": "Habla de un posible intercambio",
+      "moon": "Hay luna creciente en Géminis. La curiosidad crece al comparar impresiones. Resulta más fácil entender las dos posturas que quedarse con una.",
+      "situation": "La Luna en Géminis está justo enfrente de Mercurio en Sagitario. Mercurio se entiende bien con Júpiter en Leo.",
+      "meaning": "Habla de un posible intercambio sin sentir que tienes que cerrarlo en ese momento. Si estás pensando en cambiar un turno, vale la pena preguntar qué le vendría bien a la otra persona antes de decir a qué te puedes comprometer.",
+      "practice": "Por qué: La Luna en Géminis está frente a Mercurio en Sagitario, y las opiniones tiran en sentidos distintos. Mercurio se entiende con Júpiter en Leo y abre opciones."
+    },
+    "sv": {
+      "headline": "Prata om ett möjligt byte",
+      "moon": "Månen växer i Tvillingarna. Nyfikenheten växer när folk jämför sina intryck. Det känns lättare att förstå båda sidor än att välja en.",
+      "situation": "Månen i Tvillingarna står mitt emot Merkurius i Skytten. Merkurius samspelar väl med Jupiter i Lejonet.",
+      "meaning": "Prata om ett möjligt byte utan att känna att du måste bestämma dig på stående fot. Om du funderar på att byta arbetspass är det värt att fråga vad som passar den andra innan du säger vad du kan lova.",
+      "practice": "Varför: Månen i Tvillingarna står mitt emot Merkurius i Skytten, så åsikterna drar åt olika håll. Merkurius samspelar med Jupiter i Lejonet, så fler alternativ kommer fram."
+    },
+    "pt": {
+      "headline": "Converse sobre uma possível troca",
+      "moon": "A Lua está crescendo em Gêmeos. A curiosidade aumenta quando as pessoas trocam impressões. É mais fácil entender os dois lados do que escolher um.",
+      "situation": "A Lua em Gêmeos está bem de frente para Mercúrio em Sagitário. Mercúrio se entende bem com Júpiter em Leão.",
+      "meaning": "Converse sobre uma possível troca sem sentir que você precisa acertar tudo na hora. Se você está pensando em trocar de turno, vale perguntar o que funciona para a outra pessoa antes de dizer com o que você pode se comprometer.",
+      "practice": "Por quê: A Lua em Gêmeos está diante de Mercúrio em Sagitário, e as opiniões puxam para lados diferentes. Mercúrio se entende com Júpiter em Leão e abre opções."
+    }
+  }
+}
