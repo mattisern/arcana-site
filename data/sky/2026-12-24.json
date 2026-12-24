@@ -1,0 +1,171 @@
+{
+  "version": 2,
+  "date": "2026-12-24",
+  "snapshotAt": "2026-12-24T12:00:00.000Z",
+  "generatedAt": "2026-12-23T00:06:04.852Z",
+  "model": "openai/gpt-6.2-sol",
+  "facts": {
+    "date": "2026-12-24",
+    "snapshotAt": "2026-12-24T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Full Moon",
+      "angle": 180
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Capricorn",
+        "degree": 2.7,
+        "longitude": 272.7,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Cancer",
+        "degree": 9,
+        "longitude": 99,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Sagittarius",
+        "degree": 28,
+        "longitude": 268,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Scorpio",
+        "degree": 16.2,
+        "longitude": 226.2,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 8.7,
+        "longitude": 158.7,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 26.8,
+        "longitude": 146.8,
+        "retrograde": true
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 8.1,
+        "longitude": 8.1,
+        "retrograde": false
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 2.5,
+        "longitude": 62.5,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.7,
+        "longitude": 1.7,
+        "retrograde": false
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 4.1,
+        "longitude": 304.1,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Moon",
+        "second": "Mars",
+        "kind": "sextile",
+        "orb": 0.3
+      },
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 0.8
+      },
+      {
+        "first": "Moon",
+        "second": "Saturn",
+        "kind": "square",
+        "orb": 0.9
+      },
+      {
+        "first": "Sun",
+        "second": "Neptune",
+        "kind": "square",
+        "orb": 1
+      },
+      {
+        "first": "Mercury",
+        "second": "Jupiter",
+        "kind": "trine",
+        "orb": 1.2
+      },
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 1.6
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2.4
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Offer help without a standing promise",
+      "moon": "The full Moon is in Cancer. People feel a strong pull towards those they love. It's hard to hide how much they care.",
+      "situation": "The Moon in Cancer works easily with Mars in Virgo and is at odds with Saturn in Aries.",
+      "meaning": "Offer help you can give today without promising to be the person who always does it. If you're bringing someone supper because they've had a long day, there's no need to say you'll bring it every week.",
+      "practice": "Why: The Moon in Cancer works easily with Mars in Virgo, favouring practical help. It’s at odds with Saturn in Aries, making lasting obligations harder to carry."
+    },
+    "es": {
+      "headline": "Ayuda sin comprometerte de continuo",
+      "moon": "La Luna llena está en Cáncer. La gente siente muchas ganas de estar cerca de los suyos. Cuesta disimular cuánto le importan.",
+      "situation": "La Luna en Cáncer se entiende bien con Marte en Virgo y choca con Saturno en Aries.",
+      "meaning": "Ofrece la ayuda que puedas dar hoy sin prometer que siempre te encargarás tú. Si le llevas la cena a alguien que ha tenido un día largo, no hace falta decirle que se la llevarás todas las semanas.",
+      "practice": "Por qué: La Luna en Cáncer se entiende bien con Marte en Virgo y favorece la ayuda práctica. Su choque con Saturno en Aries hace que los compromisos duraderos pesen más."
+    },
+    "sv": {
+      "headline": "Hjälp till utan att lova mer",
+      "moon": "Fullmånen står i Kräftan. Längtan efter att vara nära dem man tycker om är stark. Det är svårt att dölja hur mycket man bryr sig.",
+      "situation": "Månen i Kräftan samspelar lätt med Mars i Jungfrun men går på tvärs med Saturnus i Väduren.",
+      "meaning": "Erbjud den hjälp du kan ge i dag utan att lova att det alltid är du som ställer upp. Om du kommer förbi med middag till någon som haft en lång dag behöver du inte säga att du gör det varje vecka.",
+      "practice": "Varför: Månen i Kräftan samspelar lätt med Mars i Jungfrun, vilket gynnar praktisk hjälp. Den går på tvärs med Saturnus i Väduren, så långvariga åtaganden väger tyngre."
+    },
+    "pt": {
+      "headline": "Ajude sem assumir um compromisso contínuo",
+      "moon": "A Lua cheia está em Câncer. As pessoas sentem muita vontade de ficar perto de quem amam. É difícil esconder o quanto se importam.",
+      "situation": "A Lua em Câncer se dá bem com Marte em Virgem e entra em atrito com Saturno em Áries.",
+      "meaning": "Ofereça a ajuda que você pode dar hoje, sem prometer que vai cuidar disso sempre. Se você for levar o jantar para alguém que teve um dia longo, não precisa dizer que vai levar toda semana.",
+      "practice": "Por quê: A Lua em Câncer se dá bem com Marte em Virgem, favorecendo a ajuda prática. O atrito com Saturno em Áries faz os compromissos duradouros pesarem mais."
+    }
+  }
+}
