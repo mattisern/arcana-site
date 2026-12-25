@@ -1,0 +1,165 @@
+{
+  "version": 2,
+  "date": "2026-12-25",
+  "snapshotAt": "2026-12-25T12:00:00.000Z",
+  "generatedAt": "2026-12-24T00:06:03.961Z",
+  "model": "openai/gpt-6.2-sol",
+  "facts": {
+    "date": "2026-12-25",
+    "snapshotAt": "2026-12-25T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waning Gibbous",
+      "angle": 200.5
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Capricorn",
+        "degree": 3.7,
+        "longitude": 273.7,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Cancer",
+        "degree": 24.2,
+        "longitude": 114.2,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Sagittarius",
+        "degree": 29.6,
+        "longitude": 269.6,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Scorpio",
+        "degree": 17.2,
+        "longitude": 227.2,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 8.9,
+        "longitude": 158.9,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 26.8,
+        "longitude": 146.8,
+        "retrograde": true
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 8.1,
+        "longitude": 8.1,
+        "retrograde": false
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 2.5,
+        "longitude": 62.5,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.7,
+        "longitude": 1.7,
+        "retrograde": false
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 4.2,
+        "longitude": 304.2,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 0.8
+      },
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 1.7
+      },
+      {
+        "first": "Sun",
+        "second": "Neptune",
+        "kind": "square",
+        "orb": 2
+      },
+      {
+        "first": "Mercury",
+        "second": "Neptune",
+        "kind": "square",
+        "orb": 2.1
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2.5
+      },
+      {
+        "first": "Mercury",
+        "second": "Jupiter",
+        "kind": "trine",
+        "orb": 2.8
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Pick up an old read",
+      "moon": "The shrinking Moon is in Cancer. Familiar comforts feel especially welcome. Feelings run deep, but people are more inclined to keep them to themselves.",
+      "situation": "Mercury in Sagittarius works easily with Jupiter in Leo, which is moving backward.",
+      "meaning": "Pick up a book you left half-read rather than looking for something new. If you’re in the mood for a story, see how it feels to go back to where you left off before you set it aside for good.",
+      "practice": "Why: Mercury in Sagittarius works easily with Jupiter in Leo. With Jupiter moving backward, that ease is better spent returning to something than starting afresh."
+    },
+    "es": {
+      "headline": "Retoma una lectura",
+      "moon": "La Luna menguante está en Cáncer. Lo conocido reconforta más que de costumbre. Los sentimientos son hondos, pero la gente prefiere guardárselos.",
+      "situation": "Mercurio en Sagitario se entiende bien con Júpiter en Leo, que se mueve hacia atrás.",
+      "meaning": "Retoma un libro que dejaste a medias en vez de buscar algo nuevo. Si te apetece una historia, prueba a seguir por donde ibas antes de decidir si dejas el libro del todo.",
+      "practice": "Por qué: Mercurio en Sagitario se entiende bien con Júpiter en Leo. Como Júpiter va hacia atrás, resulta más fácil retomar algo que empezar de cero."
+    },
+    "sv": {
+      "headline": "Läs vidare i en bok",
+      "moon": "Månen avtar i Kräftan. Det välbekanta känns extra skönt. Känslorna går på djupet, men folk håller dem hellre för sig själva.",
+      "situation": "Merkurius i Skytten samspelar bra med Jupiter i Lejonet, som rör sig bakåt.",
+      "meaning": "Ta upp en bok du inte läst ut i stället för att leta efter något nytt. Om du är sugen på en berättelse, prova att fortsätta där du slutade innan du lägger undan boken för gott.",
+      "practice": "Varför: Merkurius i Skytten samspelar bra med Jupiter i Lejonet. När Jupiter rör sig bakåt är det lättare att återvända till något än att börja om."
+    },
+    "pt": {
+      "headline": "Retome uma leitura",
+      "moon": "A Lua minguante está em Câncer. O que é familiar traz mais aconchego. Os sentimentos são fundos, mas as pessoas preferem guardá-los para si.",
+      "situation": "Mercúrio em Sagitário se dá bem com Júpiter em Leão, que está andando para trás.",
+      "meaning": "Pegue um livro que você deixou pela metade em vez de procurar algo novo. Se você estiver com vontade de ler uma história, experimente voltar à página onde parou antes de deixar o livro de lado de vez.",
+      "practice": "Por quê: Mercúrio em Sagitário se dá bem com Júpiter em Leão. Com Júpiter andando para trás, fica mais fácil retomar algo do que começar do zero."
+    }
+  }
+}

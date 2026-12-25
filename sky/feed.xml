@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/sky/"/>
   <link rel="self" href="https://practicingmagic.app/sky/feed.xml"/>
   <id>https://practicingmagic.app/sky/</id>
-  <updated>2026-12-24T00:00:00Z</updated>
+  <updated>2026-12-25T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Pick up an old read</title>
+    <link href="https://practicingmagic.app/sky/2026-12-25/"/>
+    <id>https://practicingmagic.app/sky/2026-12-25/</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>The shrinking Moon is in Cancer. Familiar comforts feel especially welcome. Feelings run deep, but people are more inclined to keep them to themselves. Pick up a book you left half-read rather than looking for something new. If you’re in the mood for a story, see how it feels to go back to where you left off before you set it aside for good.</summary>
+  </entry>
   <entry>
     <title>Offer help without a standing promise</title>
     <link href="https://practicingmagic.app/sky/2026-12-24/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/sky/2026-12-06/</id>
     <updated>2026-12-06T00:00:00Z</updated>
     <summary>Waning crescent Moon in Scorpio. Make a chore you share a little more pleasant, without taking on anything extra. If you’re clearing up with someone after a meal, keep each other company while you finish rather than turning it into a proper clean of the kitchen.</summary>
-  </entry>
-  <entry>
-    <title>Finish what can be mended</title>
-    <link href="https://practicingmagic.app/sky/2026-12-05/"/>
-    <id>https://practicingmagic.app/sky/2026-12-05/</id>
-    <updated>2026-12-05T00:00:00Z</updated>
-    <summary>Waning crescent Moon in Scorpio. Finish a repair you’ve already started, and go easy on promising more than you know you can get done. If you’re fixing something for someone, it’s fine to tell them what you’ve managed without saying when the rest will be ready.</summary>
   </entry>
 </feed>

@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/es/cielo/"/>
   <link rel="self" href="https://practicingmagic.app/es/cielo/feed.xml"/>
   <id>https://practicingmagic.app/es/cielo/</id>
-  <updated>2026-12-24T00:00:00Z</updated>
+  <updated>2026-12-25T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Retoma una lectura</title>
+    <link href="https://practicingmagic.app/es/cielo/2026-12-25/"/>
+    <id>https://practicingmagic.app/es/cielo/2026-12-25/</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>La Luna menguante está en Cáncer. Lo conocido reconforta más que de costumbre. Los sentimientos son hondos, pero la gente prefiere guardárselos. Retoma un libro que dejaste a medias en vez de buscar algo nuevo. Si te apetece una historia, prueba a seguir por donde ibas antes de decidir si dejas el libro del todo.</summary>
+  </entry>
   <entry>
     <title>Ayuda sin comprometerte de continuo</title>
     <link href="https://practicingmagic.app/es/cielo/2026-12-24/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/es/cielo/2026-12-06/</id>
     <updated>2026-12-06T00:00:00Z</updated>
     <summary>Luna menguante en Escorpio. Haz un poco más agradable una tarea que compartes, sin añadir nada más. Si estás recogiendo con alguien después de comer, hazle compañía mientras termináis, en vez de aprovechar para limpiar la cocina a fondo.</summary>
-  </entry>
-  <entry>
-    <title>Termina lo que puedas arreglar</title>
-    <link href="https://practicingmagic.app/es/cielo/2026-12-05/"/>
-    <id>https://practicingmagic.app/es/cielo/2026-12-05/</id>
-    <updated>2026-12-05T00:00:00Z</updated>
-    <summary>Luna menguante en Escorpio. Termina un arreglo que ya hayas empezado y procura no prometer más de lo que sabes que puedes hacer. Si estás arreglando algo para alguien, puedes contarle lo que ya has hecho sin decirle cuándo estará listo lo demás.</summary>
   </entry>
 </feed>

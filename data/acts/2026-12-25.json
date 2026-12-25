@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-25",
+  "quality": "Warmth",
+  "source": "wizard",
+  "category": "Ignite",
+  "copy": {
+    "en": {
+      "for": "For warmth",
+      "act": "Trace a small spiral on one palm with a fingertip, starting at the centre and curling outward three times along the same path.",
+      "why": "A spiral drawn outward gives warmth a way to spread without leaving its source. The centre holds the first trace of heat; each widening turn brings that virtue to more of the palm. Going over the same track three times lays touch upon touch, as a second and third thread thicken a single strand.",
+      "sky": "Venus lends tenderness to the gesture, and the Cancer Moon gives that tenderness a sheltered place. In Capricorn’s season, the waning gibbous Moon favours sharing warmth already gathered rather than kindling it afresh.",
+      "share": "Sunlit seal pups"
+    },
+    "es": {
+      "for": "Para la calidez",
+      "act": "Abriga una mano con la manga y espera a sentir su calor. Sácala despacio y vuelve la palma hacia el centro de la habitación.",
+      "why": "La tela guarda el calor que recibe de la piel, y ese pequeño abrigo le da a la calidez una forma que el conjuro puede mudar de sitio. La mano es a la vez huésped y anfitriona: primero recibe cobijo y luego, al abrirse hacia la estancia, ofrece lo que ha guardado sin apretarlo ni retenerlo.",
+      "sky": "Venus favorece la acogida y la Luna gibosa menguante en Cáncer inclina el gesto a compartir lo recogido en casa. Capricornio le da la sobriedad de un gesto pequeño.",
+      "share": "Arena tibia"
+    },
+    "sv": {
+      "for": "För värme",
+      "act": "Låt en liten bit bröd vila på tungan tills den mjuknar och smakar sött. Svälj den då.",
+      "why": "Brödet bär ugnens värme också när det har svalnat. I munnen möter den bundna värmen kroppens egen, och sötman som kommer fram är tecknet på att det hårda har gett efter. Det är därför brödet får ligga kvar utan att tuggas. När du sväljer tar kroppen emot värmen i den milda form som sötman har gett den.",
+      "sky": "Venus ger sötman tyngd i verket. Den avtagande, ännu fylliga månen i Kräftan gynnar det som får mjukna i skydd, medan Stenbockens årstid ger brödets enkla form stadga.",
+      "share": "Solvarm klipphäll"
+    },
+    "pt": {
+      "for": "Para o acolhimento",
+      "act": "Na primeira claridade da manhã, encoste as costas na parede do quarto por alguns instantes, deixando o rosto voltado para onde nasce o sol.",
+      "why": "A parede faz de fundo para o encanto: guarda o lado que não recebe a claridade e deixa o outro livre. Voltado para o nascente, o rosto acolhe o primeiro calor pelo rumo de onde ele vem, mesmo quando as nuvens escondem o sol. O abrigo às costas dá morada ao calor recebido.",
+      "sky": "Vênus dá ao calor a qualidade de aconchego. A Lua gibosa minguante em Câncer favorece recolhê-lo aos poucos, enquanto Capricórnio dá à parede a firmeza de um abrigo.",
+      "share": "Ninho entre plumas"
+    }
+  }
+}
