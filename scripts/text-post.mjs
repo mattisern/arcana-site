@@ -9,11 +9,15 @@
 // The text file is plain text. An empty line starts a new paragraph.
 // A line of only --- starts the next picture (out-2, out-3, ...), on
 // the same background. A last paragraph that starts with a dash is
-// drawn smaller, in italics (who said it).
+// drawn smaller, in italics (who said it). A first paragraph that
+// starts with # is a headline: larger, in italics, with more room
+// under it.
 //
 // Options, after the three paths:
 //   at=50%,30%   which part of the picture stays in view when it is cut
 //   square=800   the square's side in pixels (800)
+//   top=60       where the square's top edge stands (the middle, when
+//                left out), so the picture's main figure stays in view
 //
 // The text is set in the app's typeface and made as large as fits
 // the square, between 34 and 76 pixels.
@@ -29,11 +33,12 @@ const W = 1080;
 const H = 1350;
 const [pictureArg, textArg, outArg, ...rest] = process.argv.slice(2);
 if (!pictureArg || !textArg || !outArg) {
-  console.error('use: node scripts/text-post.mjs <picture> <text file> <out> [at=50%,50%] [square=800]');
+  console.error('use: node scripts/text-post.mjs <picture> <text file> <out> [at=50%,50%] [square=800] [top=275]');
   process.exit(1);
 }
 const opts = Object.fromEntries(rest.map((s) => s.split('=')));
 const side = Number(opts.square ?? 800);
+const top = opts.top === undefined ? (H - side) / 2 : Number(opts.top);
 const at = (opts.at ?? '50%,50%').replace(',', ' ');
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const font = (file) => pathToFileURL(join(ROOT, 'fonts', file)).href;
@@ -43,7 +48,9 @@ function page(text) {
   const body = paras
     .map((p, i) => {
       const who = i === paras.length - 1 && paras.length > 1 && /^[—–-]\s*/.test(p);
-      return `<p class="${who ? 'who' : ''}">${esc(who ? p.replace(/^[—–-]\s*/, '') : p).replace(/\n/g, '<br>')}</p>`;
+      const head = i === 0 && /^#\s*/.test(p);
+      const words = who ? p.replace(/^[—–-]\s*/, '') : head ? p.replace(/^#\s*/, '') : p;
+      return `<p class="${who ? 'who' : head ? 'head' : ''}">${esc(words).replace(/\n/g, '<br>')}</p>`;
     })
     .join('');
   return `<!doctype html><meta charset="utf-8"><style>
@@ -52,9 +59,10 @@ function page(text) {
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { width: ${W}px; height: ${H}px; overflow: hidden; background: #000; }
   .bg { position: absolute; inset: 0; background: url('${pathToFileURL(resolve(pictureArg)).href}') ${at} / cover no-repeat; }
-  .sq { position: absolute; left: ${(W - side) / 2}px; top: ${(H - side) / 2}px; width: ${side}px; height: ${side}px; background: #000; display: flex; align-items: center; justify-content: center; padding: 76px; }
+  .sq { position: absolute; left: ${(W - side) / 2}px; top: ${top}px; width: ${side}px; height: ${side}px; background: #000; display: flex; align-items: center; justify-content: center; padding: 76px; }
   .tx { font-family: 'CG'; font-weight: 400; color: #fff; text-align: center; line-height: 1.22; font-size: 76px; }
   .tx p + p { margin-top: 0.7em; }
+  .tx p.head { font-style: italic; font-weight: 300; font-size: 1.3em; line-height: 1.1; margin-bottom: 0.9em; }
   .tx p.who { font-style: italic; font-weight: 300; font-size: 0.62em; margin-top: 1.3em; opacity: 0.85; }
   </style><div class="bg"></div><div class="sq"><div class="tx" id="tx">${body}</div></div>
   <script>
