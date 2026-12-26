@@ -11,7 +11,8 @@
 // the same background. A last paragraph that starts with a dash is
 // drawn smaller, in italics (who said it). A first paragraph that
 // starts with # is a headline: larger, in italics, with more room
-// under it.
+// under it. A paragraph right after it that starts with ## is a
+// small line under the headline (what the reader is to do).
 //
 // Options, after the three paths:
 //   at=50%,30%   which part of the picture stays in view when it is cut
@@ -48,9 +49,10 @@ function page(text) {
   const body = paras
     .map((p, i) => {
       const who = i === paras.length - 1 && paras.length > 1 && /^[—–-]\s*/.test(p);
-      const head = i === 0 && /^#\s*/.test(p);
-      const words = who ? p.replace(/^[—–-]\s*/, '') : head ? p.replace(/^#\s*/, '') : p;
-      return `<p class="${who ? 'who' : head ? 'head' : ''}">${esc(words).replace(/\n/g, '<br>')}</p>`;
+      const head = i === 0 && /^#(?!#)\s*/.test(p);
+      const sub = i === 1 && /^##\s*/.test(p);
+      const words = who ? p.replace(/^[—–-]\s*/, '') : head || sub ? p.replace(/^##?\s*/, '') : p;
+      return `<p class="${who ? 'who' : sub ? 'sub' : head ? 'head' : ''}">${esc(words).replace(/\n/g, '<br>')}</p>`;
     })
     .join('');
   return `<!doctype html><meta charset="utf-8"><style>
@@ -63,6 +65,8 @@ function page(text) {
   .tx { font-family: 'CG'; font-weight: 400; color: #fff; text-align: center; line-height: 1.22; font-size: 76px; }
   .tx p + p { margin-top: 0.7em; }
   .tx p.head { font-style: italic; font-weight: 300; font-size: 1.3em; line-height: 1.1; margin-bottom: 0.9em; }
+  .tx p.head:has(+ p.sub) { margin-bottom: 0; }
+  .tx p.sub { font-style: italic; font-weight: 300; font-size: 0.8em; opacity: 0.85; margin-top: 0.5em; margin-bottom: 1.5em; }
   .tx p.who { font-style: italic; font-weight: 300; font-size: 0.62em; margin-top: 1.3em; opacity: 0.85; }
   </style><div class="bg"></div><div class="sq"><div class="tx" id="tx">${body}</div></div>
   <script>
