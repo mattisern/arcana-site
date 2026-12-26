@@ -17,6 +17,7 @@
 // Options, after the three paths:
 //   at=50%,30%   which part of the picture stays in view when it is cut
 //   square=800   the square's side in pixels (800)
+//   gap=1.4      the space between paragraphs, in letter heights (0.7)
 //   top=60       where the square's top edge stands (the middle, when
 //                left out), so the picture's main figure stays in view
 //
@@ -40,6 +41,7 @@ if (!pictureArg || !textArg || !outArg) {
 const opts = Object.fromEntries(rest.map((s) => s.split('=')));
 const side = Number(opts.square ?? 800);
 const top = opts.top === undefined ? (H - side) / 2 : Number(opts.top);
+const gap = Number(opts.gap ?? 0.7);
 const at = (opts.at ?? '50%,50%').replace(',', ' ');
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const font = (file) => pathToFileURL(join(ROOT, 'fonts', file)).href;
@@ -63,7 +65,7 @@ function page(text) {
   .bg { position: absolute; inset: 0; background: url('${pathToFileURL(resolve(pictureArg)).href}') ${at} / cover no-repeat; }
   .sq { position: absolute; left: ${(W - side) / 2}px; top: ${top}px; width: ${side}px; height: ${side}px; background: #000; display: flex; align-items: center; justify-content: center; padding: 76px; }
   .tx { font-family: 'CG'; font-weight: 400; color: #fff; text-align: center; line-height: 1.22; font-size: 76px; }
-  .tx p + p { margin-top: 0.7em; }
+  .tx p + p { margin-top: ${gap}em; }
   .tx p.head { font-style: italic; font-weight: 300; font-size: 1.3em; line-height: 1.1; margin-bottom: 0.9em; }
   .tx p.head:has(+ p.sub) { margin-bottom: 0; }
   .tx p.sub { font-style: italic; font-weight: 300; font-size: 0.8em; opacity: 0.85; margin-top: 0.5em; margin-bottom: 1.5em; }
