@@ -17,6 +17,8 @@
 // Options, after the three paths:
 //   at=50%,30%   which part of the picture stays in view when it is cut
 //   square=800   the square's side in pixels (800)
+//   margin=50    in place of square: the black fills the picture but for
+//                this many pixels of it on all four sides
 //   gap=1.4      the space between paragraphs, in letter heights (0.7)
 //   top=60       where the square's top edge stands (the middle, when
 //                left out), so the picture's main figure stays in view
@@ -40,7 +42,10 @@ if (!pictureArg || !textArg || !outArg) {
 }
 const opts = Object.fromEntries(rest.map((s) => s.split('=')));
 const side = Number(opts.square ?? 800);
-const top = opts.top === undefined ? (H - side) / 2 : Number(opts.top);
+const margin = opts.margin === undefined ? null : Number(opts.margin);
+const boxW = margin === null ? side : W - 2 * margin;
+const boxH = margin === null ? side : H - 2 * margin;
+const top = margin !== null ? margin : opts.top === undefined ? (H - side) / 2 : Number(opts.top);
 const gap = Number(opts.gap ?? 0.7);
 const at = (opts.at ?? '50%,50%').replace(',', ' ');
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -63,7 +68,7 @@ function page(text) {
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { width: ${W}px; height: ${H}px; overflow: hidden; background: #000; }
   .bg { position: absolute; inset: 0; background: url('${pathToFileURL(resolve(pictureArg)).href}') ${at} / cover no-repeat; }
-  .sq { position: absolute; left: ${(W - side) / 2}px; top: ${top}px; width: ${side}px; height: ${side}px; background: #000; display: flex; align-items: center; justify-content: center; padding: 76px; }
+  .sq { position: absolute; left: ${(W - boxW) / 2}px; top: ${top}px; width: ${boxW}px; height: ${boxH}px; background: #000; display: flex; align-items: center; justify-content: center; padding: 76px; }
   .tx { font-family: 'CG'; font-weight: 400; color: #fff; text-align: center; line-height: 1.22; font-size: 76px; }
   .tx p + p { margin-top: ${gap}em; }
   .tx p.head { font-style: italic; font-weight: 300; font-size: 1.3em; line-height: 1.1; margin-bottom: 0.9em; }
@@ -74,10 +79,11 @@ function page(text) {
   <script>
     document.fonts.ready.then(() => {
       const tx = document.getElementById('tx');
-      const room = ${side} - 152;
+      const roomW = ${boxW} - 152;
+      const roomH = ${boxH} - 152;
       let size = 76;
-      while (size > 34 && (tx.scrollHeight > room || tx.scrollWidth > room)) { size -= 2; tx.style.fontSize = size + 'px'; }
-      document.title = 'size ' + size + (tx.scrollHeight > room ? ' TOO LONG' : '');
+      while (size > 34 && (tx.scrollHeight > roomH || tx.scrollWidth > roomW)) { size -= 2; tx.style.fontSize = size + 'px'; }
+      document.title = 'size ' + size + (tx.scrollHeight > roomH ? ' TOO LONG' : '');
     });
   </script>`;
 }
