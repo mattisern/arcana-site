@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/pt/ceu/"/>
   <link rel="self" href="https://practicingmagic.app/pt/ceu/feed.xml"/>
   <id>https://practicingmagic.app/pt/ceu/</id>
-  <updated>2026-12-25T00:00:00Z</updated>
+  <updated>2026-12-26T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Abra espaço no armário</title>
+    <link href="https://practicingmagic.app/pt/ceu/2026-12-26/"/>
+    <id>https://practicingmagic.app/pt/ceu/2026-12-26/</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <summary>A Lua minguante gibosa está em Leão. As pessoas ainda querem ser levadas a sério. Preferem uma companhia tranquila a receber atenção demais. Tire o que você não usa mais, sem revirar o armário inteiro. Se você está olhando para uma prateleira onde as coisas vão parar lá no fundo e ficam esquecidas, deixe a arrumação geral para outro dia.</summary>
+  </entry>
   <entry>
     <title>Retome uma leitura</title>
     <link href="https://practicingmagic.app/pt/ceu/2026-12-25/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/pt/ceu/2026-12-07/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>Temos Lua minguante no último dia em Escorpião, antes de passar para Sagitário. Escorpião é firme e reservado: melhor terminar tarefas em sossego do que assumir mais. Ofereça a ajuda que você sabe que pode dar, em vez de prometer cuidar de tudo. Se você está dando uma mão a alguém, tudo bem dizer até onde pode ajudar e ficar por aí.</summary>
-  </entry>
-  <entry>
-    <title>Deixe uma tarefa compartilhada mais agradável</title>
-    <link href="https://practicingmagic.app/pt/ceu/2026-12-06/"/>
-    <id>https://practicingmagic.app/pt/ceu/2026-12-06/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>Lua minguante em Escorpião. Deixe um pouco mais agradável uma tarefa que você divide com alguém, sem assumir nada a mais. Se estiver arrumando a mesa com alguém depois de comer, façam companhia um ao outro até terminar, sem aproveitar para fazer uma faxina na cozinha.</summary>
   </entry>
 </feed>

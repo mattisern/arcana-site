@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/sky/"/>
   <link rel="self" href="https://practicingmagic.app/sky/feed.xml"/>
   <id>https://practicingmagic.app/sky/</id>
-  <updated>2026-12-25T00:00:00Z</updated>
+  <updated>2026-12-26T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Make a little room in the cupboard</title>
+    <link href="https://practicingmagic.app/sky/2026-12-26/"/>
+    <id>https://practicingmagic.app/sky/2026-12-26/</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <summary>The waning gibbous Moon is in Leo. People still care about being taken seriously. They want quiet company more than a fuss made over them. Clear out what you no longer use, without taking the whole cupboard apart. If you’re looking at a shelf where things get pushed to the back and forgotten, leave the big reshuffle for another day.</summary>
+  </entry>
   <entry>
     <title>Pick up an old read</title>
     <link href="https://practicingmagic.app/sky/2026-12-25/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/sky/2026-12-07/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>We have a shrinking Moon on its last day in Scorpio before Sagittarius. Scorpio is firm and private, better for finishing chores quietly than taking on more. Offer the help you know you can give, rather than promising to take care of the whole thing. If you’re lending someone a hand, it’s all right to say what you can do and leave it at that.</summary>
-  </entry>
-  <entry>
-    <title>Make a shared chore nicer</title>
-    <link href="https://practicingmagic.app/sky/2026-12-06/"/>
-    <id>https://practicingmagic.app/sky/2026-12-06/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>Waning crescent Moon in Scorpio. Make a chore you share a little more pleasant, without taking on anything extra. If you’re clearing up with someone after a meal, keep each other company while you finish rather than turning it into a proper clean of the kitchen.</summary>
   </entry>
 </feed>

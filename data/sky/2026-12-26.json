@@ -1,0 +1,165 @@
+{
+  "version": 2,
+  "date": "2026-12-26",
+  "snapshotAt": "2026-12-26T12:00:00.000Z",
+  "generatedAt": "2026-12-25T00:06:00.937Z",
+  "model": "openai/gpt-6.2-sol",
+  "facts": {
+    "date": "2026-12-26",
+    "snapshotAt": "2026-12-26T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waning Gibbous",
+      "angle": 214.5
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Capricorn",
+        "degree": 4.7,
+        "longitude": 274.7,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Leo",
+        "degree": 9.2,
+        "longitude": 129.2,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Capricorn",
+        "degree": 1.2,
+        "longitude": 271.2,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Scorpio",
+        "degree": 18.1,
+        "longitude": 228.1,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 9.1,
+        "longitude": 159.1,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 26.7,
+        "longitude": 146.7,
+        "retrograde": true
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 8.1,
+        "longitude": 8.1,
+        "retrograde": false
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 2.5,
+        "longitude": 62.5,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.7,
+        "longitude": 1.7,
+        "retrograde": false
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 4.2,
+        "longitude": 304.2,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Mercury",
+        "second": "Neptune",
+        "kind": "square",
+        "orb": 0.5
+      },
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 0.8
+      },
+      {
+        "first": "Moon",
+        "second": "Saturn",
+        "kind": "trine",
+        "orb": 1.1
+      },
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 1.7
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2.5
+      },
+      {
+        "first": "Sun",
+        "second": "Neptune",
+        "kind": "square",
+        "orb": 3
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Make a little room in the cupboard",
+      "moon": "The waning gibbous Moon is in Leo. People still care about being taken seriously. They want quiet company more than a fuss made over them.",
+      "situation": "The Moon in Leo works easily with Saturn in Aries.",
+      "meaning": "Clear out what you no longer use, without taking the whole cupboard apart. If you’re looking at a shelf where things get pushed to the back and forgotten, leave the big reshuffle for another day.",
+      "practice": "Why: The Moon in Leo works easily with Saturn in Aries, which helps with the patient work of whittling down what’s accumulated."
+    },
+    "es": {
+      "headline": "Haz sitio en el armario",
+      "moon": "La Luna gibosa menguante está en Leo. A la gente le sigue importando que la tomen en serio. Prefiere la compañía tranquila a que la agasajen.",
+      "situation": "La Luna en Leo se entiende bien con Saturno en Aries.",
+      "meaning": "Saca lo que ya no usas, sin desmontar el armario entero. Si estás mirando un estante donde las cosas acaban olvidadas al fondo, deja la reorganización grande para otro día.",
+      "practice": "Por qué: La Luna en Leo se entiende bien con Saturno en Aries, lo que ayuda a ir quitando con paciencia lo que se ha acumulado."
+    },
+    "sv": {
+      "headline": "Gör lite plats i skåpet",
+      "moon": "Den avtagande månen står i Lejonet. Folk vill fortfarande bli tagna på allvar. De vill hellre ha lugnt sällskap än att någon gör väsen kring dem.",
+      "situation": "Månen i Lejonet samarbetar lätt med Saturnus i Väduren.",
+      "meaning": "Rensa ut det du inte längre använder utan att vända upp och ner på hela skåpet. Om du står vid en hylla där saker hamnar längst in och glöms bort, spara den stora ommöbleringen till en annan dag.",
+      "practice": "Varför: Månen i Lejonet samarbetar lätt med Saturnus i Väduren. Det hjälper med det tålamodskrävande arbetet att gallra bland det som samlats."
+    },
+    "pt": {
+      "headline": "Abra espaço no armário",
+      "moon": "A Lua minguante gibosa está em Leão. As pessoas ainda querem ser levadas a sério. Preferem uma companhia tranquila a receber atenção demais.",
+      "situation": "A Lua em Leão se dá bem com Saturno em Áries.",
+      "meaning": "Tire o que você não usa mais, sem revirar o armário inteiro. Se você está olhando para uma prateleira onde as coisas vão parar lá no fundo e ficam esquecidas, deixe a arrumação geral para outro dia.",
+      "practice": "Por quê: A Lua em Leão se dá bem com Saturno em Áries, o que ajuda a tirar com paciência o que foi se acumulando."
+    }
+  }
+}
