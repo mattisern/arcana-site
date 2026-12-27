@@ -1,0 +1,171 @@
+{
+  "version": 2,
+  "date": "2026-12-27",
+  "snapshotAt": "2026-12-27T12:00:00.000Z",
+  "generatedAt": "2026-12-26T00:06:01.680Z",
+  "model": "openai/gpt-6.2-sol",
+  "facts": {
+    "date": "2026-12-27",
+    "snapshotAt": "2026-12-27T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waning Gibbous",
+      "angle": 228.1
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Capricorn",
+        "degree": 5.7,
+        "longitude": 275.7,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Leo",
+        "degree": 23.9,
+        "longitude": 143.9,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Capricorn",
+        "degree": 2.7,
+        "longitude": 272.7,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Scorpio",
+        "degree": 19.1,
+        "longitude": 229.1,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 9.2,
+        "longitude": 159.2,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 26.7,
+        "longitude": 146.7,
+        "retrograde": true
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 8.2,
+        "longitude": 8.2,
+        "retrograde": false
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 2.4,
+        "longitude": 62.4,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.7,
+        "longitude": 1.7,
+        "retrograde": false
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 4.2,
+        "longitude": 304.2,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 0.7
+      },
+      {
+        "first": "Mercury",
+        "second": "Neptune",
+        "kind": "square",
+        "orb": 1
+      },
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 1.8
+      },
+      {
+        "first": "Sun",
+        "second": "Saturn",
+        "kind": "square",
+        "orb": 2.5
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2.5
+      },
+      {
+        "first": "Moon",
+        "second": "Jupiter",
+        "kind": "conjunction",
+        "orb": 2.8
+      },
+      {
+        "first": "Sun",
+        "second": "Mercury",
+        "kind": "conjunction",
+        "orb": 3
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Give someone their due",
+      "moon": "The waning gibbous Moon is in Leo. People take a quiet pride in what matters to them. A little appreciation means more than applause.",
+      "situation": "The Moon is next to Jupiter in Leo. The Sun in Capricorn is at odds with Saturn in Aries.",
+      "meaning": "Give someone credit for something they did well, without making a ceremony of it. If you’re thanking someone for getting you through a difficult patch, tell them what you appreciated rather than trying to find a grand way to thank them.",
+      "practice": "Why: The Moon beside Jupiter in Leo favours warm praise, while the Sun in Capricorn at odds with Saturn in Aries makes formality feel burdensome."
+    },
+    "es": {
+      "headline": "Reconoce lo que alguien hizo bien",
+      "moon": "La Luna gibosa menguante está en Leo. La gente siente un orgullo discreto por lo que le importa. Un poco de aprecio vale más que los aplausos.",
+      "situation": "La Luna está junto a Júpiter en Leo. El Sol en Capricornio está en tensión con Saturno en Aries.",
+      "meaning": "Reconoce algo que alguien hizo bien, sin hacer una ceremonia de ello. Si quieres agradecerle a alguien que te ayudara a pasar una mala racha, dile qué valoraste en vez de buscar una forma grandiosa de darle las gracias.",
+      "practice": "Por qué: La Luna junto a Júpiter en Leo favorece el elogio sincero, mientras que la tensión del Sol en Capricornio con Saturno en Aries vuelve pesadas las formalidades."
+    },
+    "sv": {
+      "headline": "Ge någon välförtjänt beröm",
+      "moon": "Den avtagande månen står i Lejonet. Folk känner en stilla stolthet över det som betyder något för dem. Lite uppskattning betyder mer än applåder.",
+      "situation": "Månen står intill Jupiter i Lejonet. Solen i Stenbocken står i konflikt med Saturnus i Väduren.",
+      "meaning": "Ge någon beröm för något de gjort bra, utan att göra en stor sak av det. Om du vill tacka någon som hjälpte dig genom en svår period, säg vad du uppskattade i stället för att leta efter något storslaget sätt att tacka.",
+      "practice": "Varför: Månen intill Jupiter i Lejonet gynnar varmt beröm, medan spänningen mellan solen i Stenbocken och Saturnus i Väduren får det högtidliga att kännas tungt."
+    },
+    "pt": {
+      "headline": "Reconheça o mérito de alguém",
+      "moon": "A Lua minguante gibosa está em Leão. As pessoas sentem um orgulho discreto pelo que lhes importa. Um pouco de reconhecimento vale mais que aplausos.",
+      "situation": "A Lua está ao lado de Júpiter em Leão. O Sol em Capricórnio está em tensão com Saturno em Áries.",
+      "meaning": "Reconheça algo que alguém fez bem, sem fazer cerimônia. Se você quer agradecer a alguém por ter ajudado você a passar por uma fase difícil, diga o que essa ajuda significou em vez de procurar um jeito grandioso de agradecer.",
+      "practice": "Por quê: A Lua junto de Júpiter em Leão favorece elogios sinceros, enquanto a tensão entre o Sol em Capricórnio e Saturno em Áries torna a formalidade cansativa."
+    }
+  }
+}

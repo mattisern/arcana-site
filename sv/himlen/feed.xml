@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/sv/himlen/"/>
   <link rel="self" href="https://practicingmagic.app/sv/himlen/feed.xml"/>
   <id>https://practicingmagic.app/sv/himlen/</id>
-  <updated>2026-12-26T00:00:00Z</updated>
+  <updated>2026-12-27T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Ge någon välförtjänt beröm</title>
+    <link href="https://practicingmagic.app/sv/himlen/2026-12-27/"/>
+    <id>https://practicingmagic.app/sv/himlen/2026-12-27/</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Den avtagande månen står i Lejonet. Folk känner en stilla stolthet över det som betyder något för dem. Lite uppskattning betyder mer än applåder. Ge någon beröm för något de gjort bra, utan att göra en stor sak av det. Om du vill tacka någon som hjälpte dig genom en svår period, säg vad du uppskattade i stället för att leta efter något storslaget sätt att tacka.</summary>
+  </entry>
   <entry>
     <title>Gör lite plats i skåpet</title>
     <link href="https://practicingmagic.app/sv/himlen/2026-12-26/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/sv/himlen/2026-12-08/</id>
     <updated>2026-12-08T00:00:00Z</updated>
     <summary>Vi har en avtagande måne som nyss gått in i Skytten. Det är ett öppet tecken med vida vyer: nu passar det bättre att läsa klart eller avrunda besök än att börja om. Visa att du bryr dig genom att hjälpa till, och var sparsam med råd om hur andra borde göra. Om du hjälper någon att bli klar med ett jobb, ta den del som personen gärna lämnar över utan att kommentera hur resten har gjorts.</summary>
-  </entry>
-  <entry>
-    <title>Erbjud hjälp du hinner ge</title>
-    <link href="https://practicingmagic.app/sv/himlen/2026-12-07/"/>
-    <id>https://practicingmagic.app/sv/himlen/2026-12-07/</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>Vi har avtagande måne på sista dagen i Skorpionen före Skytten. Skorpionen är envis och förtegen, så det passar bättre att göra klart sysslor i fred än att ta på sig mer. Erbjud den hjälp du vet att du kan ge i stället för att lova att ta hand om alltihop. Om du hjälper någon är det helt okej att säga vad du kan göra och låta det stanna där.</summary>
   </entry>
 </feed>

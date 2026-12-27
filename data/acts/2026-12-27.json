@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-27",
+  "quality": "Freedom",
+  "source": "wizard",
+  "category": "Release",
+  "copy": {
+    "en": {
+      "for": "For freedom",
+      "act": "Hum one low note with your lips closed. Open your mouth and let the hum become an ‘ah’ without changing the pitch.",
+      "why": "A hum keeps its tone behind the lips, where it can sound but cannot ring openly. The open vowel gives that same tone room to carry. Keeping the pitch steady joins the two forms into one act: what was held is set free without losing its own voice. That unbroken passage is the sign of freedom.",
+      "sky": "The Sun lends the voice authority, and the Leo Moon adds the lion’s resonance. The waning gibbous favors loosening the hold, while Capricorn’s season favors keeping the pitch steady.",
+      "share": "Swallows above cliffs"
+    },
+    "es": {
+      "for": "Para la libertad",
+      "act": "Entorna una puerta interior hasta dejar una rendija. Ábrela de par en par y déjala así mientras cuentas en silencio hasta nueve.",
+      "why": "El umbral separa dos lugares sin pertenecer del todo a ninguno. Con la hoja entornada, el paso existe, pero apenas tiene anchura; al abrirla, ensanchas el paso sin derribar el límite. Ahí toma cuerpo la libertad: el marco sigue en pie y ya no impide cruzar. La cuenta sostiene el conjuro sin que tengas que atravesar el umbral.",
+      "sky": "El Sol del día consagra la abertura. La luna gibosa menguante en Leo favorece que ceda lo que estorba; Capricornio presta firmeza al marco.",
+      "share": "Potro campo traviesa"
+    },
+    "sv": {
+      "for": "För frihet",
+      "act": "Knyt ena handen löst och nynna en mjuk ton. Öppna handen långsamt och låt tonen fortsätta en liten stund efter att fingrarna har rätats ut.",
+      "why": "En knuten hand ger tonen ett slutet rum utan att stänga in själva ljudet. När fingrarna vecklas ut får det som hörs en öppning att följa. Därför ska tonen inte tystna i samma stund som handen öppnas: den måste få ljuda också på andra sidan öppningen. Det är den sista biten av tonen som bär friheten, eftersom den inte längre har någon sluten hand att höra till.",
+      "sky": "Solen ger tonen lyskraft, och månen i Lejonet lånar den sin röst. Att månen avtar gynnar själva lossandet.",
+      "share": "Svalor över havet"
+    },
+    "pt": {
+      "for": "Para a liberdade",
+      "act": "Sussurre uma vez: «Passagem sem porteira». Repita a fórmula em voz clara, alongando a última vogal até o som cessar por si.",
+      "why": "Uma fórmula dita duas vezes pode mudar de feitio sem mudar de palavra. No sussurro, ela passa por uma abertura estreita; na voz clara, ganha espaço sem precisar de volume. A última vogal é a parte da palavra que pode seguir sem levar consigo o contorno inteiro. Deixá-la acabar por si dá ao encanto a forma de uma passagem que não se fecha à força.",
+      "sky": "O dia do Sol dá relevo à voz clara, e a Lua minguante em Leão favorece o fim da nota sem apagar seu brilho.",
+      "share": "Andorinhas sobre planícies"
+    }
+  }
+}

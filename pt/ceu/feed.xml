@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/pt/ceu/"/>
   <link rel="self" href="https://practicingmagic.app/pt/ceu/feed.xml"/>
   <id>https://practicingmagic.app/pt/ceu/</id>
-  <updated>2026-12-26T00:00:00Z</updated>
+  <updated>2026-12-27T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Reconheça o mérito de alguém</title>
+    <link href="https://practicingmagic.app/pt/ceu/2026-12-27/"/>
+    <id>https://practicingmagic.app/pt/ceu/2026-12-27/</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>A Lua minguante gibosa está em Leão. As pessoas sentem um orgulho discreto pelo que lhes importa. Um pouco de reconhecimento vale mais que aplausos. Reconheça algo que alguém fez bem, sem fazer cerimônia. Se você quer agradecer a alguém por ter ajudado você a passar por uma fase difícil, diga o que essa ajuda significou em vez de procurar um jeito grandioso de agradecer.</summary>
+  </entry>
   <entry>
     <title>Abra espaço no armário</title>
     <link href="https://practicingmagic.app/pt/ceu/2026-12-26/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/pt/ceu/2026-12-08/</id>
     <updated>2026-12-08T00:00:00Z</updated>
     <summary>Temos uma Lua minguante que acaba de entrar em Sagitário. É um signo aberto, de horizontes amplos: na minguante, vale mais terminar leituras ou encerrar visitas do que começar do zero. Mostre que você se importa dando uma mão, sem ficar dizendo à pessoa como ela deveria fazer as coisas. Se você estiver ajudando alguém a terminar uma tarefa, assuma a parte que a pessoa quiser passar para você, sem comentar como ela fez o resto.</summary>
-  </entry>
-  <entry>
-    <title>Ofereça a ajuda que puder dar</title>
-    <link href="https://practicingmagic.app/pt/ceu/2026-12-07/"/>
-    <id>https://practicingmagic.app/pt/ceu/2026-12-07/</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>Temos Lua minguante no último dia em Escorpião, antes de passar para Sagitário. Escorpião é firme e reservado: melhor terminar tarefas em sossego do que assumir mais. Ofereça a ajuda que você sabe que pode dar, em vez de prometer cuidar de tudo. Se você está dando uma mão a alguém, tudo bem dizer até onde pode ajudar e ficar por aí.</summary>
   </entry>
 </feed>
