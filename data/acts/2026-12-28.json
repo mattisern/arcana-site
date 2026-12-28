@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-28",
+  "quality": "Peace",
+  "source": "wizard",
+  "category": "Attune",
+  "copy": {
+    "en": {
+      "for": "For peace",
+      "act": "Hold your open hands at the same height, palms up. Slowly turn them palm down together, then lower them to your sides.",
+      "why": "Two hands held level make the sign of a balance with neither side prevailing. The upward palms give that balance room to gather; turning them together keeps either side from taking the lead. Lowering both hands gives the sign a place to settle. Peace takes its form here from two sides coming to rest without either being pressed down by the other.",
+      "sky": "The Moon’s day favours peace. Its waning light lends virtue to the lowering, while Virgo and Capricorn favour an even, unhurried measure.",
+      "share": "Deer beside still water"
+    },
+    "es": {
+      "for": "Para la paz",
+      "act": "Tararea una nota suave y baja el volumen poco a poco, sin cambiar de tono, hasta que ya no se oiga.",
+      "why": "La voz puede darle al silencio una entrada en vez de caer en él de golpe. Al mantener la misma nota mientras la haces más tenue, le das a la paz una forma audible: la fuerza se retira sin quebrar el hilo. El silencio que sigue recibe el sello de esa retirada suave.",
+      "sky": "En su propio día, la Luna menguante favorece lo que pierde fuerza sin romperse. En Virgo pide un final preciso: deja que llegue sin cortar la nota de golpe.",
+      "share": "Remanso entre juncos"
+    },
+    "sv": {
+      "for": "För frid",
+      "act": "Gå fram till en dörröppning hemma och viska: ”Här råder frid.” Gå över tröskeln utan att upprepa orden.",
+      "why": "En tröskel är en gräns som hör till båda rummen utan att ligga helt i något av dem. Där kan ett ord få fäste innan steget för det dit det ska råda. En viskning räcker: frid behöver inte överrösta något för att göra anspråk på en plats. När orden sägs bara en gång får själva steget föra dem över gränsen.",
+      "sky": "Månen råder över dagen, och när dess ljus avtar får det som stör friden lättare att ge vika. Jungfrun gynnar den lilla handlingen, medan Stenbockens tid ger tyngd åt gränsen.",
+      "share": "Vindstilla havsvik"
+    },
+    "pt": {
+      "for": "Para a paz",
+      "act": "Tome um gole de água e mantenha-o na boca por um instante. Engula de uma vez, sem pressa.",
+      "why": "A água toma a forma do lugar que a recebe sem disputar espaço com ele. Na boca, esse dom ganha a medida de um gole: não sobra nada para conter, nem é preciso forçar passagem. A pausa consagra essa pequena porção à paz; ao engolir, você leva para dentro a concórdia entre a água e o lugar que a acolhe.",
+      "sky": "No dia da Lua, a água ganha força ritual. A Lua gibosa minguante favorece o recuo do excesso, enquanto Virgem apura a medida e Capricórnio lhe dá firmeza.",
+      "share": "Maré mansa"
+    }
+  }
+}

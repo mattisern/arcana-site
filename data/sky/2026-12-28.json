@@ -1,0 +1,183 @@
+{
+  "version": 2,
+  "date": "2026-12-28",
+  "snapshotAt": "2026-12-28T12:00:00.000Z",
+  "generatedAt": "2026-12-27T00:06:01.032Z",
+  "model": "openai/gpt-6.2-sol",
+  "facts": {
+    "date": "2026-12-28",
+    "snapshotAt": "2026-12-28T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waning Gibbous",
+      "angle": 241.4
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Capricorn",
+        "degree": 6.8,
+        "longitude": 276.8,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Virgo",
+        "degree": 8.1,
+        "longitude": 158.1,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Capricorn",
+        "degree": 4.3,
+        "longitude": 274.3,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Scorpio",
+        "degree": 20,
+        "longitude": 230,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 9.4,
+        "longitude": 159.4,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 26.6,
+        "longitude": 146.6,
+        "retrograde": true
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 8.2,
+        "longitude": 8.2,
+        "retrograde": false
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 2.4,
+        "longitude": 62.4,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.7,
+        "longitude": 1.7,
+        "retrograde": false
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 4.2,
+        "longitude": 304.2,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 0.7
+      },
+      {
+        "first": "Sun",
+        "second": "Moon",
+        "kind": "trine",
+        "orb": 1.3
+      },
+      {
+        "first": "Moon",
+        "second": "Mars",
+        "kind": "conjunction",
+        "orb": 1.3
+      },
+      {
+        "first": "Sun",
+        "second": "Saturn",
+        "kind": "square",
+        "orb": 1.4
+      },
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 1.8
+      },
+      {
+        "first": "Sun",
+        "second": "Mercury",
+        "kind": "conjunction",
+        "orb": 2.5
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2.5
+      },
+      {
+        "first": "Sun",
+        "second": "Mars",
+        "kind": "trine",
+        "orb": 2.6
+      },
+      {
+        "first": "Mercury",
+        "second": "Neptune",
+        "kind": "square",
+        "orb": 2.6
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Adjust the fit",
+      "moon": "The waning gibbous Moon is in Virgo. Feelings are quieter now. People notice what doesn’t quite fit, even when they’re of two minds about it.",
+      "situation": "The Moon is close to Mars in Virgo and works easily with the Sun in Capricorn.",
+      "meaning": "Adjust what nearly fits rather than forcing it. If you’re hemming a pair of trousers, pin the hem and try them on before you cut the cloth. It’s easier to change your mind while there’s still something to let out.",
+      "practice": "Why: The Moon close to Mars in Virgo lends energy to fiddly work, and its easy link with the Sun in Capricorn helps that effort count."
+    },
+    "es": {
+      "headline": "Ajusta lo que casi encaja",
+      "moon": "La Luna gibosa menguante está en Virgo. Las emociones se aquietan. La gente nota lo que no acaba de encajar, aunque no sepa bien qué pensar.",
+      "situation": "La Luna está cerca de Marte en Virgo y se entiende bien con el Sol en Capricornio.",
+      "meaning": "Ajusta lo que casi encaja en vez de forzarlo. Si estás arreglando el bajo de un pantalón, sujétalo con alfileres y pruébatelo antes de cortar la tela. Es más fácil cambiar de idea si todavía te queda margen.",
+      "practice": "Por qué: La Luna cerca de Marte en Virgo da brío para los arreglos minuciosos, y su buena relación con el Sol en Capricornio ayuda a que rindan."
+    },
+    "sv": {
+      "headline": "Justera det som nästan passar",
+      "moon": "Den avtagande månen står i Jungfrun. Känslorna är stillsammare nu. Folk märker vad som inte riktigt passar, även när de inte vet vad de tycker.",
+      "situation": "Månen ligger nära Mars i Jungfrun och samspelar lätt med solen i Stenbocken.",
+      "meaning": "Justera det som nästan passar i stället för att tvinga det på plats. Om du lägger upp ett par byxor, nåla fållen och prova byxorna innan du klipper i tyget. Det är lättare att ändra sig när det finns tyg kvar.",
+      "practice": "Varför: Månen nära Mars i Jungfrun ger ork åt pilligt arbete, och det lätta samspelet med solen i Stenbocken hjälper mödan att ge resultat."
+    },
+    "pt": {
+      "headline": "Ajuste o que quase serve",
+      "moon": "A Lua minguante gibosa está em Virgem. Os sentimentos ficam mais quietos. As pessoas percebem o que não encaixa direito, mesmo sem saber bem o que acham.",
+      "situation": "A Lua está perto de Marte em Virgem e se entende bem com o Sol em Capricórnio.",
+      "meaning": "Ajuste o que quase serve em vez de forçar. Se você estiver fazendo a barra de uma calça, prenda a dobra com alfinetes e experimente a calça antes de cortar o tecido. É mais fácil mudar de ideia quando ainda sobra pano.",
+      "practice": "Por quê: A Lua perto de Marte em Virgem dá disposição para trabalhos minuciosos, e a boa relação com o Sol em Capricórnio ajuda o esforço a render."
+    }
+  }
+}

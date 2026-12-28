@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/pt/ceu/"/>
   <link rel="self" href="https://practicingmagic.app/pt/ceu/feed.xml"/>
   <id>https://practicingmagic.app/pt/ceu/</id>
-  <updated>2026-12-27T00:00:00Z</updated>
+  <updated>2026-12-28T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Ajuste o que quase serve</title>
+    <link href="https://practicingmagic.app/pt/ceu/2026-12-28/"/>
+    <id>https://practicingmagic.app/pt/ceu/2026-12-28/</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <summary>A Lua minguante gibosa está em Virgem. Os sentimentos ficam mais quietos. As pessoas percebem o que não encaixa direito, mesmo sem saber bem o que acham. Ajuste o que quase serve em vez de forçar. Se você estiver fazendo a barra de uma calça, prenda a dobra com alfinetes e experimente a calça antes de cortar o tecido. É mais fácil mudar de ideia quando ainda sobra pano.</summary>
+  </entry>
   <entry>
     <title>Reconheça o mérito de alguém</title>
     <link href="https://practicingmagic.app/pt/ceu/2026-12-27/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/pt/ceu/2026-12-09/</id>
     <updated>2026-12-09T00:00:00Z</updated>
     <summary>Temos lua nova no último dia em Sagitário, antes de passar para Capricórnio. Sagitário gosta de explorar, então é melhor começar a olhar as opções do que fechar os detalhes. Deixe a conversa delicada para outro dia, quando for mais fácil você dizer o que quer sem magoar ninguém. Use esse esforço para dar uma ajuda prática, principalmente se puder cuidar de algo que a outra pessoa tem para fazer.</summary>
-  </entry>
-  <entry>
-    <title>Mostre carinho com atitudes</title>
-    <link href="https://practicingmagic.app/pt/ceu/2026-12-08/"/>
-    <id>https://practicingmagic.app/pt/ceu/2026-12-08/</id>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary>Temos uma Lua minguante que acaba de entrar em Sagitário. É um signo aberto, de horizontes amplos: na minguante, vale mais terminar leituras ou encerrar visitas do que começar do zero. Mostre que você se importa dando uma mão, sem ficar dizendo à pessoa como ela deveria fazer as coisas. Se você estiver ajudando alguém a terminar uma tarefa, assuma a parte que a pessoa quiser passar para você, sem comentar como ela fez o resto.</summary>
   </entry>
 </feed>
