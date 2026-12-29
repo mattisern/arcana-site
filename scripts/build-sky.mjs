@@ -19,6 +19,7 @@
 import { mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { learnPages } from './build-learn.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(ROOT, 'data', 'sky');
@@ -490,7 +491,11 @@ ${entries}
 
 function sitemap(readings) {
   const urls = [`${SITE}/`, `${SITE}/privacy/`];
-  const dated = [];
+  // The pages people find through a search engine (scripts/build-learn.mjs).
+  const learn = learnPages();
+  const dated = learn.length
+    ? [{ loc: `${SITE}/learn/`, lastmod: learn.map((p) => p.updated).sort().pop() }, ...learn.map((p) => ({ loc: p.url, lastmod: p.updated }))]
+    : [];
   for (const lang of LANG_KEYS) {
     const inLang = readings.filter((r) => copyOf(r, lang));
     if (!inLang.length) continue;
