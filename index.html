@@ -41,6 +41,12 @@
   letters stand close together and are slightly blurred. Before this day the page was one 1 MB script
   bundle with no text a search engine could read.
 
+  A THIRD DIFFERENCE from the board (Mattis, 2026-12-29, "Yes, add
+  it"): the foot has one more link, "Read", to /learn/, the pages
+  people find through a search engine (scripts/build-learn.mjs). This
+  is the one page Google held that day, so the link is how it finds
+  the others.
+
   THE ENTRANCE is black, then one fade (his 2026-08-31 word: a page
   that arrives in two steps reads as a glitch). So the letters wait
   for their font (display=block, never a stand-in face) and the whole
@@ -129,6 +135,8 @@
   .nm-inside { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   @media (max-width: 1020px) { .nm-inside { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 560px) { .nm-inside { grid-template-columns: minmax(0, 1fr); } }
+  /* On a phone the name takes its own row, so the three links stand together under it. */
+  @media (max-width: 560px) { .nm-footname { flex-basis: 100%; text-align: center; } }
 
   .js .nm-page { opacity: 0; }
   .js.ready .nm-page { opacity: 1; transition: opacity 0.9s ease; }
@@ -324,7 +332,8 @@
           <rect x="20.8" y="20.8" width="6.4" height="6.4" transform="rotate(45 24 24)"></rect>
         </svg>
         <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px 30px; align-items: baseline; font-size: 11.5px; font-weight: 500; line-height: 1; letter-spacing: 0.2em; text-transform: uppercase;">
-          <span style="color: #C8B39C;">Practicing Magic · MMXXVI</span>
+          <span class="nm-footname" style="color: #C8B39C;">Practicing Magic · MMXXVI</span>
+          <a class="nm-tab" href="/learn/" style="padding: 8px 0;">Read</a>
           <a class="nm-tab" href="/privacy/" style="padding: 8px 0;">Privacy</a>
           <a class="nm-tab" href="https://lightly.io" target="_blank" rel="noopener" style="padding: 8px 0;">By Lightly</a>
         </div>
