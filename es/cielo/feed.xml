@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/es/cielo/"/>
   <link rel="self" href="https://practicingmagic.app/es/cielo/feed.xml"/>
   <id>https://practicingmagic.app/es/cielo/</id>
-  <updated>2026-12-28T00:00:00Z</updated>
+  <updated>2026-12-29T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Disfruta la compañía sin formalidades</title>
+    <link href="https://practicingmagic.app/es/cielo/2026-12-29/"/>
+    <id>https://practicingmagic.app/es/cielo/2026-12-29/</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>La Luna gibosa menguante está en Virgo. Algunos sentimientos se entienden mejor cuando pasa la sorpresa inicial. Lo que queda te dice algo sobre lo que de verdad te importaba. En Virgo, fíjate en cuándo las ganas de hacerlo bien se vuelven preocupación. Deja la reunión formal para otro día y disfruta de la compañía sin convertirla en un acontecimiento. Si tienes ganas de ver a alguien, invítalo a tomar un té sin sentir que tienes que preparar una mesa por todo lo alto.</summary>
+  </entry>
   <entry>
     <title>Ajusta lo que casi encaja</title>
     <link href="https://practicingmagic.app/es/cielo/2026-12-28/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/es/cielo/2026-12-10/</id>
     <updated>2026-12-10T00:00:00Z</updated>
     <summary>Tenemos una Luna creciente recién llegada a Capricornio. Capricornio favorece el trabajo constante: esta Luna va bien para ponerse con una tarea o empezar un arreglo, no para acabar deprisa. Echa una mano con lo que haga falta y no te apresures a decirles a los demás cómo hacerlo. Si ayudas a alguien con una tarea que ya ha empezado, encárgate de una parte en vez de señalarle lo que hace mal.</summary>
-  </entry>
-  <entry>
-    <title>Aplaza esa conversación delicada</title>
-    <link href="https://practicingmagic.app/es/cielo/2026-12-09/"/>
-    <id>https://practicingmagic.app/es/cielo/2026-12-09/</id>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary>Tenemos luna nueva, en su último día en Sagitario antes de pasar a Capricornio. A Sagitario le gusta explorar: mejor empezar a mirar opciones que cerrar los detalles. Deja la conversación delicada para otro día, cuando te resulte más fácil decir lo que quieres sin molestar a nadie. Dedica ese esfuerzo a echar una mano, sobre todo si puedes encargarte de algo que la otra persona tiene pendiente.</summary>
   </entry>
 </feed>

@@ -1,0 +1,177 @@
+{
+  "version": 2,
+  "date": "2026-12-29",
+  "snapshotAt": "2026-12-29T12:00:00.000Z",
+  "generatedAt": "2026-12-28T00:06:02.977Z",
+  "model": "openai/gpt-6.2-sol",
+  "facts": {
+    "date": "2026-12-29",
+    "snapshotAt": "2026-12-29T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waning Gibbous",
+      "angle": 254.1
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Capricorn",
+        "degree": 7.8,
+        "longitude": 277.8,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Virgo",
+        "degree": 21.9,
+        "longitude": 171.9,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Capricorn",
+        "degree": 5.9,
+        "longitude": 275.9,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Scorpio",
+        "degree": 21,
+        "longitude": 231,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 9.6,
+        "longitude": 159.6,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 26.6,
+        "longitude": 146.6,
+        "retrograde": true
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 8.2,
+        "longitude": 8.2,
+        "retrograde": false
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 2.4,
+        "longitude": 62.4,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.7,
+        "longitude": 1.7,
+        "retrograde": false
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 4.3,
+        "longitude": 304.3,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Sun",
+        "second": "Saturn",
+        "kind": "square",
+        "orb": 0.4
+      },
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 0.7
+      },
+      {
+        "first": "Moon",
+        "second": "Venus",
+        "kind": "sextile",
+        "orb": 0.9
+      },
+      {
+        "first": "Sun",
+        "second": "Mars",
+        "kind": "trine",
+        "orb": 1.8
+      },
+      {
+        "first": "Sun",
+        "second": "Mercury",
+        "kind": "conjunction",
+        "orb": 1.9
+      },
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 1.9
+      },
+      {
+        "first": "Mercury",
+        "second": "Saturn",
+        "kind": "square",
+        "orb": 2.3
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2.6
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Enjoy the company, skip the formalities",
+      "moon": "The waning gibbous Moon is in Virgo. Some feelings make more sense once the first surprise has worn off. What’s left tells you something about what mattered to you. In Virgo, notice where wanting to get it right has turned into worry.",
+      "situation": "The Sun in Capricorn is at odds with Saturn in Aries. The Moon in Virgo works easily with Venus in Scorpio.",
+      "meaning": "Leave the formal get-together for another day and enjoy some company without making an occasion of it. If you’re longing to see someone, ask them round for tea without feeling you have to put on a proper spread.",
+      "practice": "Why: The Sun in Capricorn is at odds with Saturn in Aries, making duties feel heavier. The Moon in Virgo works easily with Venus in Scorpio, favouring simple pleasures."
+    },
+    "es": {
+      "headline": "Disfruta la compañía sin formalidades",
+      "moon": "La Luna gibosa menguante está en Virgo. Algunos sentimientos se entienden mejor cuando pasa la sorpresa inicial. Lo que queda te dice algo sobre lo que de verdad te importaba. En Virgo, fíjate en cuándo las ganas de hacerlo bien se vuelven preocupación.",
+      "situation": "El Sol en Capricornio choca con Saturno en Aries. La Luna en Virgo se entiende bien con Venus en Escorpio.",
+      "meaning": "Deja la reunión formal para otro día y disfruta de la compañía sin convertirla en un acontecimiento. Si tienes ganas de ver a alguien, invítalo a tomar un té sin sentir que tienes que preparar una mesa por todo lo alto.",
+      "practice": "Por qué: El Sol en Capricornio choca con Saturno en Aries y las obligaciones pesan más. La Luna en Virgo se entiende con Venus en Escorpio y favorece los placeres sencillos."
+    },
+    "sv": {
+      "headline": "Njut av sällskap utan krångel",
+      "moon": "Den avtagande månen står i Jungfrun. En del känslor blir lättare att förstå när den första förvåningen har lagt sig. Det som finns kvar säger något om vad som betydde något för dig. I Jungfrun märker du när viljan att göra rätt blir till oro.",
+      "situation": "Solen i Stenbocken går på tvärs med Saturnus i Väduren. Månen i Jungfrun samspelar lätt med Venus i Skorpionen.",
+      "meaning": "Spara den formella tillställningen till en annan dag och umgås utan att göra något stort av det. Om du längtar efter att träffa någon, bjud hem dem på en kopp te utan att känna att du måste duka upp en massa.",
+      "practice": "Varför: Solen i Stenbocken går på tvärs med Saturnus i Väduren, så plikterna känns tyngre. Månen i Jungfrun samspelar med Venus i Skorpionen och gynnar enkla nöjen."
+    },
+    "pt": {
+      "headline": "Aproveite a companhia sem formalidades",
+      "moon": "A Lua minguante gibosa está em Virgem. Alguns sentimentos ficam mais fáceis de entender depois que passa a surpresa. O que fica diz algo sobre o que importava para você. Em Virgem, repare quando a vontade de fazer tudo direito vira preocupação.",
+      "situation": "O Sol em Capricórnio bate de frente com Saturno em Áries. A Lua em Virgem se dá bem com Vênus em Escorpião.",
+      "meaning": "Deixe a reunião formal para outro dia e aproveite a companhia sem fazer disso um evento. Se você está com vontade de ver alguém, convide a pessoa para um chá sem achar que precisa preparar uma mesa cheia.",
+      "practice": "Por quê: O Sol em Capricórnio contraria Saturno em Áries, e as obrigações pesam mais. A Lua em Virgem se entende com Vênus em Escorpião, favorecendo prazeres simples."
+    }
+  }
+}

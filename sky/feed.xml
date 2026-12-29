@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/sky/"/>
   <link rel="self" href="https://practicingmagic.app/sky/feed.xml"/>
   <id>https://practicingmagic.app/sky/</id>
-  <updated>2026-12-28T00:00:00Z</updated>
+  <updated>2026-12-29T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Enjoy the company, skip the formalities</title>
+    <link href="https://practicingmagic.app/sky/2026-12-29/"/>
+    <id>https://practicingmagic.app/sky/2026-12-29/</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>The waning gibbous Moon is in Virgo. Some feelings make more sense once the first surprise has worn off. What’s left tells you something about what mattered to you. In Virgo, notice where wanting to get it right has turned into worry. Leave the formal get-together for another day and enjoy some company without making an occasion of it. If you’re longing to see someone, ask them round for tea without feeling you have to put on a proper spread.</summary>
+  </entry>
   <entry>
     <title>Adjust the fit</title>
     <link href="https://practicingmagic.app/sky/2026-12-28/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/sky/2026-12-10/</id>
     <updated>2026-12-10T00:00:00Z</updated>
     <summary>We have a growing Moon that’s just entered Capricorn. Capricorn favours steady work, so this Moon suits taking up a chore or starting repairs, not rushing to finish. Lend a hand with what needs doing and go easy on telling people how to do it. If you’re helping someone with a job they’ve already started, take on a bit of the work rather than telling them what they’re doing wrong.</summary>
-  </entry>
-  <entry>
-    <title>Leave the delicate talk for later</title>
-    <link href="https://practicingmagic.app/sky/2026-12-09/"/>
-    <id>https://practicingmagic.app/sky/2026-12-09/</id>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary>We have a new Moon on its last day in Sagittarius before Capricorn. Sagittarius likes room to roam, so starting to explore suits us better than settling the details. Leave the delicate conversation for another day, when it’ll be easier to say what you mean without rubbing someone the wrong way. Put your effort into helping in a practical way instead, especially if there’s something you can take off their hands.</summary>
   </entry>
 </feed>

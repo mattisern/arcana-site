@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-29",
+  "quality": "Courage",
+  "source": "wizard",
+  "category": "Endure",
+  "copy": {
+    "en": {
+      "for": "For courage",
+      "act": "Set a cushion upright against a wall. With both hands flat against the cushion, press gently for a count of seven, then take your hands away.",
+      "why": "A cushion yields without letting the wall’s firmness go. Pressing into it joins those two virtues: the power to give a little and the power to hold. Seven counts give that joining a measure, long enough for the first push to become a steady pressure. Taking the hands away cleanly seals the measure without adding a last shove. This is a form for courage that can hold without hardening.",
+      "sky": "Mars lends force to the press. The waning gibbous Moon in Virgo pares away excess effort, and Capricorn steadies what remains.",
+      "share": "Salmon breaching rapids"
+    },
+    "es": {
+      "for": "Para la valentía",
+      "act": "Dobla un paño de cocina por la mitad y ponlo de canto sobre la mesa, como una tienda. Di ante el pliegue: «Me doblo, no cedo».",
+      "why": "El pliegue le da al paño lo que no tiene cuando está tendido: un lomo que se sostiene sin dejar de ser flexible. Por eso sirve de figura al valor: la tela cede lo justo para tomar forma, pero no se desploma. Al decir las palabras ante el lomo, unes la firmeza de la voz a la del paño.",
+      "sky": "Marte presta brío al gesto. La luna gibosa menguante en Virgo ayuda a quitar lo superfluo, y Capricornio favorece la firmeza de una forma sencilla.",
+      "share": "Halcón contra el vendaval"
+    },
+    "sv": {
+      "for": "För mod",
+      "act": "Vik upp ena ärmen ett enda varv. Låt den andra vara ovikt tills du byter om.",
+      "why": "Tyget bär ett tecken så länge vecket ligger kvar. En uppvikt ärm blottar det som tyget nyss täckte, och den ovikta ärmen håller kvar bilden av hur det var förut. Det är skillnaden mellan ärmarna som ger tecknet kraft: modet behöver inte råda över hela kroppen för att få rum. Ett enda veck räcker för att ge det en öppning.",
+      "sky": "Mars ger vecket stridbarhet. Den avtagande månen i Jungfrun gynnar det lilla, noggranna ingreppet, och Stenbockens årstid ger stadga åt det som ska hålla.",
+      "share": "Häger mot stormen"
+    },
+    "pt": {
+      "for": "Para a coragem",
+      "act": "Entrelace os dedos sem apertar e deixe os polegares juntos. Afaste só os polegares, devagar, até abrir entre eles uma passagem.",
+      "why": "Os dedos entrelaçados fazem o fecho do encanto; os polegares, que podem se mover sem desfazer esse fecho, fazem a abertura. O gesto dá à coragem a forma de uma passagem que não precisa de arrombamento. O que fica unido guarda a força, e o que se abre dá a essa força por onde seguir.",
+      "sky": "Marte, senhor do dia, dá ímpeto à abertura. A Lua gibosa minguante em Virgem favorece a soltura de um ponto só, e a estação de Capricórnio firma o que fica unido.",
+      "share": "Corça cruzando corredeira"
+    }
+  }
+}

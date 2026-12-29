@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/sv/himlen/"/>
   <link rel="self" href="https://practicingmagic.app/sv/himlen/feed.xml"/>
   <id>https://practicingmagic.app/sv/himlen/</id>
-  <updated>2026-12-28T00:00:00Z</updated>
+  <updated>2026-12-29T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Njut av sällskap utan krångel</title>
+    <link href="https://practicingmagic.app/sv/himlen/2026-12-29/"/>
+    <id>https://practicingmagic.app/sv/himlen/2026-12-29/</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>Den avtagande månen står i Jungfrun. En del känslor blir lättare att förstå när den första förvåningen har lagt sig. Det som finns kvar säger något om vad som betydde något för dig. I Jungfrun märker du när viljan att göra rätt blir till oro. Spara den formella tillställningen till en annan dag och umgås utan att göra något stort av det. Om du längtar efter att träffa någon, bjud hem dem på en kopp te utan att känna att du måste duka upp en massa.</summary>
+  </entry>
   <entry>
     <title>Justera det som nästan passar</title>
     <link href="https://practicingmagic.app/sv/himlen/2026-12-28/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/sv/himlen/2026-12-10/</id>
     <updated>2026-12-10T00:00:00Z</updated>
     <summary>Vi har en växande måne som just gått in i Stenbocken. Stenbocken gillar jämnt arbete: månen passar för att ta itu med sysslor eller börja laga något, inte för brådska. Hjälp till med det som behöver göras och var sparsam med att tala om för andra hur de ska göra. Om du hjälper någon som redan satt igång, ta en del av jobbet i stället för att påpeka vad de gör fel.</summary>
-  </entry>
-  <entry>
-    <title>Spara det känsliga samtalet</title>
-    <link href="https://practicingmagic.app/sv/himlen/2026-12-09/"/>
-    <id>https://practicingmagic.app/sv/himlen/2026-12-09/</id>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary>Vi har nymåne på sista dagen i Skytten innan den går över i Stenbocken. Skytten vill ha svängrum, så det passar bättre att börja utforska än att spika detaljerna. Spara det känsliga samtalet till en annan dag, när du lättare kan säga vad du menar utan att trampa någon på tårna. Hjälp till med något praktiskt i stället, särskilt om det finns något du kan ta över åt den andra.</summary>
   </entry>
 </feed>
