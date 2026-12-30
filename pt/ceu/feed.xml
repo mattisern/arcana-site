@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/pt/ceu/"/>
   <link rel="self" href="https://practicingmagic.app/pt/ceu/feed.xml"/>
   <id>https://practicingmagic.app/pt/ceu/</id>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2026-12-30T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Adie a conversa séria</title>
+    <link href="https://practicingmagic.app/pt/ceu/2026-12-30/"/>
+    <id>https://practicingmagic.app/pt/ceu/2026-12-30/</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>A Lua em quarto minguante está em Libra. Você não precisa se prender a um sentimento só porque o carrega há muito tempo. Em Libra, isso tem a ver com o que você ainda sente que deve a alguém próximo. Deixe para outro dia a conversa sobre como andam as coisas entre você e alguém próximo. Se vocês se falarem hoje, pergunte algo que você só queira saber, sem fazer da resposta uma prova de quanto a pessoa se importa com você.</summary>
+  </entry>
   <entry>
     <title>Aproveite a companhia sem formalidades</title>
     <link href="https://practicingmagic.app/pt/ceu/2026-12-29/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/pt/ceu/2026-12-11/</id>
     <updated>2026-12-11T00:00:00Z</updated>
     <summary>Temos uma Lua crescente em Capricórnio. Capricórnio é prático e gosta de um ritmo constante: essa Lua favorece começar consertos e criar rotinas, sem pressa por resultados. Fique nos detalhes práticos na hora de explicar algo, sem tentar cobrir todos os casos. Se você estiver mostrando a alguém como uma coisa funciona, comece pela parte que a pessoa vai usar, em vez de contar tudo de uma vez.</summary>
-  </entry>
-  <entry>
-    <title>Ajude com a tarefa</title>
-    <link href="https://practicingmagic.app/pt/ceu/2026-12-10/"/>
-    <id>https://practicingmagic.app/pt/ceu/2026-12-10/</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>Temos uma Lua crescente que acaba de entrar em Capricórnio. Capricórnio favorece o trabalho constante: essa Lua é boa para começar tarefas ou consertos, não para terminar tudo às pressas. Dê uma mão no que precisa ser feito e vá com calma na hora de dizer aos outros como fazer. Se você for ajudar alguém que já começou uma tarefa, assuma uma parte do trabalho em vez de apontar o que a pessoa está fazendo errado.</summary>
   </entry>
 </feed>

@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/es/cielo/"/>
   <link rel="self" href="https://practicingmagic.app/es/cielo/feed.xml"/>
   <id>https://practicingmagic.app/es/cielo/</id>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2026-12-30T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Deja la conversación importante</title>
+    <link href="https://practicingmagic.app/es/cielo/2026-12-30/"/>
+    <id>https://practicingmagic.app/es/cielo/2026-12-30/</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>La Luna en cuarto menguante está en Libra. No tienes por qué aferrarte a un sentimiento solo porque lleves mucho tiempo sintiéndolo. En Libra, se trata de lo que todavía sientes que le debes a alguien cercano. Deja para otro día la conversación sobre cómo van las cosas con alguien cercano. Si hoy hablas con esa persona, pregúntale algo que simplemente quieras saber, sin tomar su respuesta como prueba de cuánto le importas.</summary>
+  </entry>
   <entry>
     <title>Disfruta la compañía sin formalidades</title>
     <link href="https://practicingmagic.app/es/cielo/2026-12-29/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/es/cielo/2026-12-11/</id>
     <updated>2026-12-11T00:00:00Z</updated>
     <summary>Tenemos una Luna creciente en Capricornio. Capricornio es práctico y va a paso firme: esta Luna favorece empezar arreglos y crear rutinas más que apresurarse por ver resultados. Quédate con los detalles prácticos al explicar algo, sin empeñarte en cubrir todos los casos. Si le estás enseñando a alguien cómo funciona algo, empieza por la parte que va a usar, en vez de contarle todo de entrada.</summary>
-  </entry>
-  <entry>
-    <title>Echa una mano con la tarea</title>
-    <link href="https://practicingmagic.app/es/cielo/2026-12-10/"/>
-    <id>https://practicingmagic.app/es/cielo/2026-12-10/</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>Tenemos una Luna creciente recién llegada a Capricornio. Capricornio favorece el trabajo constante: esta Luna va bien para ponerse con una tarea o empezar un arreglo, no para acabar deprisa. Echa una mano con lo que haga falta y no te apresures a decirles a los demás cómo hacerlo. Si ayudas a alguien con una tarea que ya ha empezado, encárgate de una parte en vez de señalarle lo que hace mal.</summary>
   </entry>
 </feed>

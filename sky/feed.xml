@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/sky/"/>
   <link rel="self" href="https://practicingmagic.app/sky/feed.xml"/>
   <id>https://practicingmagic.app/sky/</id>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2026-12-30T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Put off the big talk</title>
+    <link href="https://practicingmagic.app/sky/2026-12-30/"/>
+    <id>https://practicingmagic.app/sky/2026-12-30/</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>The last quarter Moon is in Libra. You don’t have to stand by a feeling just because you’ve had it for a long while. In Libra, that’s about what you still feel you owe someone close to you. Put off the talk about where you stand with someone close. If you’re in touch with them today, ask about something you’d simply like to know, without making the answer a test of how much they care.</summary>
+  </entry>
   <entry>
     <title>Enjoy the company, skip the formalities</title>
     <link href="https://practicingmagic.app/sky/2026-12-29/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/sky/2026-12-11/</id>
     <updated>2026-12-11T00:00:00Z</updated>
     <summary>We have a growing Moon in Capricorn. Capricorn is practical and likes a steady pace, so this Moon suits starting repairs and building routines better than rushing for results. Keep explanations down to the practical details, and go easy on trying to cover every angle. If you’re showing someone how something works, start with the part they’ll actually use rather than giving them the whole story.</summary>
-  </entry>
-  <entry>
-    <title>Help with the work itself</title>
-    <link href="https://practicingmagic.app/sky/2026-12-10/"/>
-    <id>https://practicingmagic.app/sky/2026-12-10/</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>We have a growing Moon that’s just entered Capricorn. Capricorn favours steady work, so this Moon suits taking up a chore or starting repairs, not rushing to finish. Lend a hand with what needs doing and go easy on telling people how to do it. If you’re helping someone with a job they’ve already started, take on a bit of the work rather than telling them what they’re doing wrong.</summary>
   </entry>
 </feed>

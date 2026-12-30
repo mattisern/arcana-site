@@ -1,0 +1,189 @@
+{
+  "version": 2,
+  "date": "2026-12-30",
+  "snapshotAt": "2026-12-30T12:00:00.000Z",
+  "generatedAt": "2026-12-29T00:06:02.664Z",
+  "model": "openai/gpt-6.2-sol",
+  "facts": {
+    "date": "2026-12-30",
+    "snapshotAt": "2026-12-30T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Last Quarter",
+      "angle": 270
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Capricorn",
+        "degree": 8.8,
+        "longitude": 278.8,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Libra",
+        "degree": 5.3,
+        "longitude": 185.3,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Capricorn",
+        "degree": 7.5,
+        "longitude": 277.5,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Scorpio",
+        "degree": 22,
+        "longitude": 232,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 9.7,
+        "longitude": 159.7,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 26.5,
+        "longitude": 146.5,
+        "retrograde": true
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 8.3,
+        "longitude": 8.3,
+        "retrograde": false
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 2.3,
+        "longitude": 62.3,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.7,
+        "longitude": 1.7,
+        "retrograde": false
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 4.3,
+        "longitude": 304.3,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Sun",
+        "second": "Saturn",
+        "kind": "square",
+        "orb": 0.5
+      },
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 0.6
+      },
+      {
+        "first": "Mercury",
+        "second": "Saturn",
+        "kind": "square",
+        "orb": 0.8
+      },
+      {
+        "first": "Sun",
+        "second": "Mars",
+        "kind": "trine",
+        "orb": 0.9
+      },
+      {
+        "first": "Moon",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 1
+      },
+      {
+        "first": "Sun",
+        "second": "Mercury",
+        "kind": "conjunction",
+        "orb": 1.3
+      },
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 2
+      },
+      {
+        "first": "Moon",
+        "second": "Mercury",
+        "kind": "square",
+        "orb": 2.2
+      },
+      {
+        "first": "Mercury",
+        "second": "Mars",
+        "kind": "trine",
+        "orb": 2.2
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2.6
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Put off the big talk",
+      "moon": "The last quarter Moon is in Libra. You don’t have to stand by a feeling just because you’ve had it for a long while. In Libra, that’s about what you still feel you owe someone close to you.",
+      "situation": "The Moon in Libra is at odds with Mercury in Capricorn. Mercury is also at odds with Saturn in Aries.",
+      "meaning": "Put off the talk about where you stand with someone close. If you’re in touch with them today, ask about something you’d simply like to know, without making the answer a test of how much they care.",
+      "practice": "Why: The Moon in Libra clashes with Mercury in Capricorn, which runs up against Saturn in Aries. That makes weighty words harder to take lightly."
+    },
+    "es": {
+      "headline": "Deja la conversación importante",
+      "moon": "La Luna en cuarto menguante está en Libra. No tienes por qué aferrarte a un sentimiento solo porque lleves mucho tiempo sintiéndolo. En Libra, se trata de lo que todavía sientes que le debes a alguien cercano.",
+      "situation": "La Luna en Libra choca con Mercurio en Capricornio. Mercurio también está en desacuerdo con Saturno en Aries.",
+      "meaning": "Deja para otro día la conversación sobre cómo van las cosas con alguien cercano. Si hoy hablas con esa persona, pregúntale algo que simplemente quieras saber, sin tomar su respuesta como prueba de cuánto le importas.",
+      "practice": "Por qué: La Luna en Libra choca con Mercurio en Capricornio, que tropieza con Saturno en Aries. Así cuesta más quitarles peso a las palabras serias."
+    },
+    "sv": {
+      "headline": "Skjut upp det stora samtalet",
+      "moon": "Den avtagande halvmånen står i Vågen. Du behöver inte hålla fast vid en känsla bara för att du har haft den länge. I Vågen handlar det om vad du fortfarande känner att du är skyldig någon som står dig nära.",
+      "situation": "Månen i Vågen krockar med Merkurius i Stenbocken. Merkurius ligger också i konflikt med Saturnus i Väduren.",
+      "meaning": "Skjut upp samtalet om var du står med någon som står dig nära. Om ni hörs i dag, fråga om något du bara gärna vill veta, utan att göra svaret till ett prov på hur mycket du betyder för dem.",
+      "practice": "Varför: Månen i Vågen krockar med Merkurius i Stenbocken, som stöter på motstånd från Saturnus i Väduren. Då är det svårare att ta allvarliga ord med ro."
+    },
+    "pt": {
+      "headline": "Adie a conversa séria",
+      "moon": "A Lua em quarto minguante está em Libra. Você não precisa se prender a um sentimento só porque o carrega há muito tempo. Em Libra, isso tem a ver com o que você ainda sente que deve a alguém próximo.",
+      "situation": "A Lua em Libra entra em atrito com Mercúrio em Capricórnio. Mercúrio também está em desacordo com Saturno em Áries.",
+      "meaning": "Deixe para outro dia a conversa sobre como andam as coisas entre você e alguém próximo. Se vocês se falarem hoje, pergunte algo que você só queira saber, sem fazer da resposta uma prova de quanto a pessoa se importa com você.",
+      "practice": "Por quê: A Lua em Libra bate de frente com Mercúrio em Capricórnio, que esbarra em Saturno em Áries. Assim, palavras sérias pesam mais."
+    }
+  }
+}
