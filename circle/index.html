@@ -4,15 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>You are invited | Practicing Magic</title>
-<meta name="description" content="A friend invites you into their hearth in Practicing Magic.">
+<meta name="description" content="A friend invites you into their circle in Practicing Magic.">
 <!-- Opened only from a link a person sends. Not a page to find by search. -->
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#070605">
 <meta property="og:title" content="A friend invites you">
-<meta property="og:description" content="Join their hearth in Practicing Magic.">
+<meta property="og:description" content="Join their circle in Practicing Magic.">
 <meta property="og:site_name" content="Practicing Magic">
-<meta property="og:image" content="https://arcana.lightly.io/icon-1024.png">
+<meta property="og:type" content="website">
+<!-- The picture a message shows: the ring of seven lights with one
+     empty place, no words in it (scripts/circle-preview.mjs). -->
+<meta property="og:image" content="https://practicingmagic.app/circle/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://practicingmagic.app/circle/preview.png">
 <link rel="icon" href="/icon-1024.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -37,16 +44,37 @@
   WHAT THIS PAGE SENDS: nothing. It only builds the app's own link from
   those parts, each checked against its exact shape first, so a
   hand-made link can put nothing on this page.
+
+  WHAT THIS PAGE KEEPS (2026-12-31): one mark, in this browser's own
+  storage on this phone, that "Get Practicing Magic" was pressed here.
+  It is read by this page alone and sent nowhere. See THE SECOND VISIT
+  in the script.
 -->
 <!--
-  THE LOOK (2026-12-11) is the app's own (arcana components/Vela.tsx;
-  docs/design/hearth-vela.md), built from its parts and its numbers:
-  the ground #070605 with the candle's glow at the foot, Cormorant
-  Garamond, the site's name in the header's letters, the sentence in
-  the light italic of the app's large lines, the app's door as a plain
-  word (roman 25 on 46) and the quieter door as a small word in spaced
-  capitals. No boxes. The same frame as /amplify/: 402 wide, as tall
-  as the window up to 874.
+  THE LOOK (2026-12-31) is the designer's page "Circle invitation",
+  built as drawn (arcana docs/design/circle-invitation-walk.md,
+  backlog [F270]): frame w · a · 2 the page, w · b the second visit,
+  i · 4 the broken link, w · f · 1 at 375 wide. The ground #070605
+  with the candle's glow at the foot, Cormorant Garamond only, the
+  ring of the circle in #EEDBC1: seven lights at three strengths and
+  one dotted empty place at its foot, where the invited person's own
+  light will stand.
+
+  HIS DECISIONS (2026-12-31). Nothing stands under the large line
+  ("No line"). "Then open this link again." has his yes ("Yes, both").
+  No page of its own for a computer ("no one uses their computer"): a
+  computer shows this page as it is. "A place is kept for you." is
+  out everywhere. No line is added here without his yes.
+
+  THE NUMBERS are the frames', for a window 402 x 874: the head's row
+  62 to 106, the ring 208 across with its centre at y 282, the small
+  capitals at 440, the large line at 466, the large press in the row
+  604 to 650, the line under it at 650, the small word in the row 700
+  to 744. At 375 x 812 everything from the small capitals down stands
+  62 higher, the ring 31 higher and the head 12 higher, as frame
+  w · f · 1 shows. The frames are whole phone screens. A browser's
+  window is shorter, so under 812 the empty foot gives way first, then
+  the spaces (see THE SPACES below). Under about 620 the page scrolls.
 -->
 <style>
   * { box-sizing: border-box; }
@@ -55,11 +83,14 @@
          -webkit-font-smoothing: antialiased; }
   a { text-decoration: none; }
 
-  .page { position: relative; overflow: hidden; min-height: 100svh; display: grid; justify-items: center; }
-  .frame { position: relative; width: 100%; max-width: 402px; min-height: min(100svh, 874px);
-           display: flex; flex-direction: column; align-items: center; text-align: center;
-           padding: calc(18px + env(safe-area-inset-top)) 0 calc(14px + env(safe-area-inset-bottom)); }
-  .frame > * { position: relative; }
+  :root { --h: 100vh; }
+  @supports (height: 100svh) { :root { --h: 100svh; } }
+
+  .page { position: relative; overflow: hidden; min-height: var(--h); display: grid;
+          justify-items: center; align-items: start; }
+  .frame { position: relative; width: 100%; max-width: 402px; min-height: min(var(--h), 874px);
+           display: flex; flex-direction: column; align-items: center; text-align: center; }
+  .frame > * { position: relative; flex: none; }
 
   /* THE CANDLE: the app's glow, its centre 40 above the foot. */
   .candle { position: absolute !important; left: -120px; right: -120px; bottom: -300px; height: 680px;
@@ -67,70 +98,123 @@
             background: radial-gradient(ellipse closest-side, rgba(156, 83, 19, 0.45) 0%,
               rgba(83, 35, 10, 0.2) 55%, rgba(83, 35, 10, 0) 100%); }
 
-  /* The header's row, 44 high: the name in the header's letters. */
+  /* THE SPACES. Each is the frame's number at 874 tall and follows the
+     designer's own step down to 812 (frame w · f · 1). Between 812 and
+     710 only the empty foot gives way. Under 710 the head, the space
+     over the ring and the space over the presses give way together. */
+  .top  { height: max(clamp(18px, min(max(50px, 62px - (874px - var(--h)) * 0.19355),
+                            50px - (710px - var(--h)) * 0.4267), 62px),
+                      18px + env(safe-area-inset-top)); }
+  .over { height: clamp(28px, min(max(53px, 72px - (874px - var(--h)) * 0.30645),
+                        53px - (710px - var(--h)) * 0.3333), 72px); }
+  .under { height: clamp(23px, 54px - (874px - var(--h)) * 0.5, 54px); }
+  .rest { height: clamp(48px, 66px - (710px - var(--h)) * 0.24, 66px); }
+  .frame > .foot { flex: 1 0 auto; min-height: calc(14px + env(safe-area-inset-bottom)); }
+
+  /* The head's row, 44 high: the name in the header's letters. */
   .name { height: 44px; display: flex; align-items: center; }
   .name a { color: #C8B39C; font-size: 13px; font-weight: 500; line-height: 1;
             letter-spacing: 0.42em; padding-left: 0.42em; text-transform: uppercase; }
   .name a:hover, .name a:active { color: #FAB36D; }
 
-  /* One state at a time fills the rest: the words in the middle of the
-     room, the doors at the foot. */
-  .state { flex: 1; align-self: stretch; display: flex; flex-direction: column; align-items: center; padding: 0 24px; }
-  .room { flex: 1; min-height: 40px; }
-  .room.under { flex: 1.2; }
+  /* THE RING: 208 across. The drawing is 248 so the lights' glow has
+     room; it takes 208 of the page's height. */
+  .ring { display: block; width: 248px; height: 248px; margin: -20px 0; overflow: visible; pointer-events: none; }
+  .frame[data-state="broken"] .ring .whole, .frame[data-state="invite"] .ring .dotted,
+  .frame:not([data-state]) .ring { display: none; }
+
+  .state { align-self: stretch; display: flex; flex-direction: column; align-items: center; }
+  .state > * { flex: none; }
 
   .kicker { font-size: 11.5px; font-weight: 500; line-height: 14px; letter-spacing: 0.34em;
-            padding-left: 0.34em; text-transform: uppercase; color: #E99E5E; margin-bottom: 14px; }
-  h1 { margin: 0; max-width: 330px; font-style: italic; font-weight: 300; font-size: 28px;
+            padding-left: 0.34em; text-transform: uppercase; color: #E99E5E; margin-bottom: 12px; }
+  /* 330 wide at 402, 315 at 375. */
+  h1 { margin: 0; width: min(330px, 100% - 60px); font-style: italic; font-weight: 300; font-size: 28px;
        line-height: 36px; color: #EFE7D9; text-wrap: balance; }
-  .line { margin: 0; max-width: 330px; font-style: italic; font-weight: 400; font-size: 22px;
-          line-height: 30px; color: #EFE7D9; text-wrap: balance; }
 
-  /* The app's own door: a plain word, 46 high. */
-  a.word { display: block; min-width: 220px; height: 46px; color: #EFE7D9; font-size: 25px; font-weight: 400;
-           line-height: 46px; letter-spacing: 0.02em; -webkit-tap-highlight-color: transparent; }
+  /* The large press: a plain word in a row 46 high, 20 from each
+     side, always on one row. */
+  a.word { display: grid; place-items: center; width: calc(100% - 40px); height: 46px; color: #EFE7D9;
+           font-size: min(25px, 6.9vw); font-weight: 400; line-height: 30px; letter-spacing: 0.02em;
+           white-space: nowrap; -webkit-tap-highlight-color: transparent; }
   a.word:hover, a.word:active { color: #FAB36D; }
-  .note { margin: 14px 0 0; max-width: 300px; font-style: italic; font-weight: 400; font-size: 17px;
-          line-height: 24px; color: #C8B39C; text-wrap: balance; }
-  /* The quieter door: a small word in spaced capitals, in a row 44 high. */
-  a.get { display: flex; align-items: center; height: 44px; margin-top: 4px; color: #D9B696; font-size: 11.5px;
-          font-weight: 500; line-height: 14px; letter-spacing: 0.34em; padding-left: 0.34em;
-          text-transform: uppercase; }
-  a.get:hover, a.get:active { color: #EFE7D9; }
-  a.word:focus-visible, a.get:focus-visible, .name a:focus-visible { outline: 1px solid #FAB36D; outline-offset: 2px; border-radius: 2px; }
+  /* Its second half: slanted is what is said, upright what is pressed. */
+  .then { margin: 0 10px; height: 30px; font-style: italic; font-weight: 400; font-size: min(22px, 6.1vw);
+          line-height: 30px; white-space: nowrap; color: #C8B39C; }
+  /* On the second visit the line is not shown; its row stays, so the
+     small word keeps its place. */
+  .then.gone { visibility: hidden; }
+  /* The small word: spaced capitals in a row 44 high. */
+  a.small { display: flex; align-items: center; height: 44px; margin-top: 20px; padding: 0 16px 0 calc(16px + 0.34em);
+            color: #D9B696; font-size: 11.5px; font-weight: 500; line-height: 14px; letter-spacing: 0.34em;
+            text-transform: uppercase; white-space: nowrap; -webkit-tap-highlight-color: transparent; }
+  a.small:hover, a.small:active { color: #EFE7D9; }
+  a.word:focus-visible, a.small:focus-visible, .name a:focus-visible { outline: 1px solid #FAB36D; outline-offset: 2px; border-radius: 2px; }
+
+  /* The broken link: the large line 12 lower than the small capitals
+     stand, the second sentence 10 under it. */
+  #broken h1 { margin-top: 12px; }
+  .note { margin: 10px 0 0; max-width: calc(100% - 24px); font-style: italic; font-weight: 400; font-size: 17px;
+          line-height: 24px; color: #C8B39C; }
 
   [hidden] { display: none !important; }
 </style>
 </head>
 <body>
 <div class="page">
-<div class="frame">
+<div class="frame" id="frame">
 
   <div class="candle" aria-hidden="true"></div>
 
+  <div class="top"></div>
   <div class="name"><a href="https://arcana.lightly.io/">Practicing Magic</a></div>
+  <div class="over"></div>
 
-  <!-- The invitation: shown when the link is whole. -->
+  <!-- The ring. Whole link: seven lights and one dotted empty place at
+       the foot. Broken link: no lights, dotted all round. -->
+  <svg class="ring" viewBox="-124 -124 248 248" aria-hidden="true">
+    <defs>
+      <radialGradient id="glow">
+        <stop offset="0" stop-color="#EEDBC1" stop-opacity="0.62"></stop>
+        <stop offset="0.45" stop-color="#EEDBC1" stop-opacity="0.2"></stop>
+        <stop offset="1" stop-color="#EEDBC1" stop-opacity="0"></stop>
+      </radialGradient>
+    </defs>
+    <g class="whole">
+      <circle r="104" fill="none" stroke="#EEDBC1" stroke-opacity="0.10" stroke-width="1"></circle>
+      <circle cx="0" cy="104" r="10" fill="none" stroke="#EEDBC1" stroke-opacity="0.8" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="0.1 4.6"></circle>
+      <circle cx="-74" cy="73" r="19.5" fill="url(#glow)"></circle><circle cx="-74" cy="73" r="7" fill="#EEDBC1"></circle>
+      <circle cx="-104" cy="0" r="11" fill="url(#glow)" opacity="0.75"></circle><circle cx="-104" cy="0" r="5.5" fill="#EEDBC1" opacity="0.88"></circle>
+      <circle cx="-73" cy="-74" r="19.5" fill="url(#glow)"></circle><circle cx="-73" cy="-74" r="7" fill="#EEDBC1"></circle>
+      <circle cx="0" cy="-104" r="4" fill="#EEDBC1" opacity="0.6"></circle>
+      <circle cx="74" cy="-73" r="19.5" fill="url(#glow)"></circle><circle cx="74" cy="-73" r="7" fill="#EEDBC1"></circle>
+      <circle cx="104" cy="0" r="11" fill="url(#glow)" opacity="0.75"></circle><circle cx="104" cy="0" r="5.5" fill="#EEDBC1" opacity="0.88"></circle>
+      <circle cx="73" cy="74" r="19.5" fill="url(#glow)"></circle><circle cx="73" cy="74" r="7" fill="#EEDBC1"></circle>
+    </g>
+    <circle class="dotted" r="104" fill="none" stroke="#EEDBC1" stroke-opacity="0.26" stroke-dasharray="1 7" stroke-width="1"></circle>
+  </svg>
+
+  <div class="under"></div>
+
+  <!-- The invitation: shown when the link is whole. Which of the two
+       presses is the large one is set by the script. -->
   <div class="state" id="invite" hidden>
-    <div class="room"></div>
     <div class="kicker" data-t="kicker"></div>
     <h1 data-t="lead"></h1>
-    <div class="room under"></div>
-    <!-- The order is his (2026-12-01): the app's own door, the line
-         for a phone without Arcana, then the door to get it UNDER
-         that line. -->
-    <a class="word" id="open" href="#" data-t="open"></a>
-    <p class="note" data-t="note"></p>
-    <a class="get" href="https://practicingmagic.app/?s=circle" rel="noopener noreferrer" data-t="get"></a>
+    <div class="rest"></div>
+    <a class="word" id="large" href="#" rel="noopener noreferrer"></a>
+    <p class="then" id="then" data-t="then"></p>
+    <a class="small" id="small" href="#" rel="noopener noreferrer"></a>
   </div>
 
-  <!-- A link with a part missing. -->
+  <!-- A link with a part missing. No press: the one way on is to ask
+       the friend for the link again. -->
   <div class="state" id="broken" hidden>
-    <div class="room"></div>
-    <p class="line" data-t="broken"></p>
-    <div class="room under"></div>
-    <a class="get" href="https://practicingmagic.app/?s=circle" rel="noopener noreferrer" data-t="get"></a>
+    <h1 data-t="broken"></h1>
+    <p class="note" data-t="ask"></p>
   </div>
+
+  <div class="foot"></div>
 
 </div>
 </div>
@@ -141,47 +225,81 @@
       title: 'You are invited | Practicing Magic',
       // HIS WORDS (2026-12-01): "A FRIEND INVITES YOU. Join their magic
       // circle in Arcana." The other three languages follow it.
-      // "Magic circle" became "hearth" on 2026-12-11, on his yes: the
-      // app calls the place the Hearth, and the message a person sends
-      // says "Join my hearth in Practicing Magic". The words for
-      // hearth are the app's own in each language.
+      // "Magic circle" became "hearth" on 2026-12-11, and "hearth"
+      // became "circle" on 2026-12-31: the app calls the room the
+      // Circle, and the message a person sends says "Join my circle in
+      // Practicing Magic". The words for it are the app's own in each
+      // language: cirkel, círculo, círculo.
       kicker: 'A friend invites you',
-      lead: 'Join their hearth in Practicing Magic.',
+      lead: 'Join their circle in Practicing Magic.',
       open: 'Open in Practicing Magic',
       get: 'Get Practicing Magic',
-      note: 'No Practicing Magic yet? Get it, set it up, then open this link again.',
-      broken: 'This link is incomplete. Ask your friend to send it again.'
+      // His yes, 2026-12-31 ("Yes, both"). The other three are written
+      // by hand from the sentence this page had before ("...then open
+      // this link again."), in the same voice.
+      then: 'Then open this link again.',
+      broken: 'This link is incomplete.',
+      ask: 'Ask your friend to send it again.'
     },
     sv: {
       title: 'Du är inbjuden | Practicing Magic',
       kicker: 'En vän bjuder in dig',
-      lead: 'Gå med i din väns härd i Practicing Magic.',
+      lead: 'Gå med i din väns cirkel i Practicing Magic.',
       open: 'Öppna i Practicing Magic',
       get: 'Hämta Practicing Magic',
-      note: 'Har du inte Practicing Magic? Hämta appen, kom igång, och öppna sedan länken igen.',
-      broken: 'Länken är inte hel. Be din vän skicka den igen.'
+      then: 'Öppna sedan länken igen.',
+      broken: 'Länken är inte hel.',
+      ask: 'Be din vän skicka den igen.'
     },
     es: {
       title: 'Tienes una invitación | Practicing Magic',
       kicker: 'Alguien te invita',
-      lead: 'Únete a su hogar en Practicing Magic.',
+      lead: 'Únete a su círculo en Practicing Magic.',
       open: 'Abrir en Practicing Magic',
       get: 'Descargar Practicing Magic',
-      note: '¿Aún no tienes Practicing Magic? Descárgala, configúrala y vuelve a abrir este enlace.',
-      broken: 'El enlace está incompleto. Pide que te lo envíen otra vez.'
+      then: 'Luego vuelve a abrir este enlace.',
+      broken: 'El enlace está incompleto.',
+      ask: 'Pide que te lo envíen otra vez.'
     },
     pt: {
       title: 'Você recebeu um convite | Practicing Magic',
       kicker: 'Alguém te convida',
-      lead: 'Entre na lareira dessa pessoa no Practicing Magic.',
+      lead: 'Entre no círculo dessa pessoa no Practicing Magic.',
       open: 'Abrir no Practicing Magic',
       get: 'Baixar o Practicing Magic',
-      note: 'Ainda não tem o Practicing Magic? Baixe, configure e abra este link de novo.',
-      broken: 'O link está incompleto. Peça para enviarem de novo.'
+      then: 'Depois abra este link de novo.',
+      broken: 'O link está incompleto.',
+      ask: 'Peça para enviarem de novo.'
     }
   };
 
+  // The front page sends a phone on to its own store, iPhone or Android.
+  var GET = 'https://practicingmagic.app/?s=circle';
+
+  // THE SECOND VISIT (frame w · b). An invitation does not survive the
+  // visit to the store, so a new person opens the link twice. Some
+  // message apps open it in their own browser even when the app is
+  // there, and the page cannot know that the app is on the phone. It
+  // can remember that "Get Practicing Magic" was pressed here: one
+  // mark in this browser's own storage. With the mark, "Open in
+  // Practicing Magic" is the large press, "Get Practicing Magic" the
+  // small word, and "Then open this link again." is not shown.
+  // Nothing is sent anywhere. A browser that refuses storage (private
+  // windows do) simply shows the first page each time.
+  var MARK = 'circle-get-pressed';
+  function pressedBefore() {
+    try { return window.localStorage.getItem(MARK) === '1'; } catch (e) { return false; }
+  }
+  function remember() {
+    try { window.localStorage.setItem(MARK, '1'); } catch (e) { /* no storage: nothing to keep */ }
+  }
+
   function show(id, on) { document.getElementById(id).hidden = !on; }
+  function setPress(el, what, text, href) {
+    el.textContent = text;
+    el.href = href;
+    el.setAttribute('data-press', what);
+  }
 
   function render() {
     var p = new URLSearchParams(location.hash.replace(/^#/, ''));
@@ -199,17 +317,42 @@
     var key = /^[A-Za-z0-9_-]{43}$/.test(p.get('k') || '') ? p.get('k') : null;
     var whole = !!(id && token);
 
+    document.getElementById('frame').setAttribute('data-state', whole ? 'invite' : 'broken');
     show('invite', whole);
     show('broken', !whole);
     if (!whole) return;
 
     // The app's own link, built only from the checked parts.
-    document.getElementById('open').href =
-      'arcana://circle?i=' + id + '&t=' + token + (key ? '&k=' + key : '');
+    var app = 'arcana://circle?i=' + id + '&t=' + token + (key ? '&k=' + key : '');
+
+    var again = pressedBefore();
+    var large = document.getElementById('large');
+    var small = document.getElementById('small');
+    if (again) {
+      setPress(large, 'open', words.open, app);
+      setPress(small, 'get', words.get, GET);
+    } else {
+      setPress(large, 'get', words.get, GET);
+      setPress(small, 'open', words.open, app);
+    }
+    document.getElementById('then').classList.toggle('gone', again);
   }
+
+  // The mark is set at the press. The page is not redrawn under the
+  // finger: it turns the two round the next time it is shown.
+  ['large', 'small'].forEach(function (id) {
+    document.getElementById(id).addEventListener('click', function () {
+      if (this.getAttribute('data-press') === 'get') remember();
+    });
+  });
 
   render();
   window.addEventListener('hashchange', render);
+  // Coming back to a page that was kept open, or back from the store.
+  window.addEventListener('pageshow', function (e) { if (e.persisted) render(); });
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'visible') render();
+  });
 })();
 </script>
 </body>
