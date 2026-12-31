@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-31",
+  "quality": "Overflow",
+  "source": "wizard",
+  "category": "Receive",
+  "copy": {
+    "en": {
+      "for": "For overflow",
+      "act": "Fill a plastic cup to the brim under the tap. Let the water spill over the rim for a moment before turning the tap off.",
+      "why": "The brim is the cup’s true measure: below it there is room to receive, and at it nothing more can be held. What spills is not taken from the cup’s fullness. The cup stays full while its water runs beyond it. In a spell of overflow, that distinction matters: the surplus passes the boundary without emptying its source.",
+      "sky": "Jupiter lends increase, while the waning crescent favours letting the excess go. Libra keeps the two in balance, and Capricorn gives the brim its firm limit.",
+      "share": "Blackberries spilling downhill"
+    },
+    "es": {
+      "for": "Para la abundancia",
+      "act": "En el fregadero, llena un vaso de plástico con agua del grifo y deja que rebose un instante antes de cerrar el grifo.",
+      "why": "El borde del vaso distingue lo lleno de lo que rebosa. Mientras el agua no lo alcanza, cada gota completa la medida; una vez colmada, la siguiente inaugura un curso que el vaso ya no puede contener. El hechizo toma su virtud de ese tránsito: no se rompe el recipiente ni se ensancha su boca, pero la corriente prosigue más allá.",
+      "sky": "Júpiter da amplitud al caudal. La luna menguante en Libra deja correr el sobrante sin romper el equilibrio, y Capricornio mantiene firme el límite que el agua supera.",
+      "share": "Río sobre sus riberas"
+    },
+    "sv": {
+      "for": "För överflöd",
+      "act": "Rita med pekfingret fyra små cirklar på din handflata och sedan en femte, så stor att den omsluter de fyra andra.",
+      "why": "De fyra små cirklarna får var och en sin egen kant. De är redan hela när du börjar dra den femte. Den stora cirkeln lånar inget från dem och suddar inte ut deras gränser. Den lägger i stället ett rum omkring dem, med plats kvar mellan de små cirklarna och den nya kanten. Det är så tecknet skiljer överflöd från att bara ha fullt.",
+      "sky": "Jupiter ger kraft åt den större kretsen. Månen avtar i Vågen och ger efter åt kanterna, medan Stenbockens tid håller formen stadig.",
+      "share": "Dignande äppelgrenar"
+    },
+    "pt": {
+      "for": "Para a abundância",
+      "act": "Bata duas vezes de leve na mesa com a palma da mão. Faça três dessas duplas, deixando cada intervalo entre elas mais curto que o anterior.",
+      "why": "A batida dupla firma uma medida: o segundo toque confirma a porção aberta pelo primeiro. Quando a dupla volta antes do tempo, a medida continua inteira, mas já começa a sobrar batida para o espaço que costumava contê-la. É pelo encurtamento dos intervalos, e não pela força da mão, que o encanto faz o ritmo transbordar.",
+      "sky": "Júpiter dá peso ao excedente. A Lua minguante em Libra favorece tirar dos intervalos sem romper o par, e Capricórnio dá firmeza à medida que o ritmo ultrapassa.",
+      "share": "Cachoeira sobre rochedos"
+    }
+  }
+}

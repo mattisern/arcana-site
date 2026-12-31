@@ -1,0 +1,177 @@
+{
+  "version": 2,
+  "date": "2026-12-31",
+  "snapshotAt": "2026-12-31T12:00:00.000Z",
+  "generatedAt": "2026-12-30T00:06:02.892Z",
+  "model": "openai/gpt-6.2-sol",
+  "facts": {
+    "date": "2026-12-31",
+    "snapshotAt": "2026-12-31T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waning Crescent",
+      "angle": 278.4
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Capricorn",
+        "degree": 9.8,
+        "longitude": 279.8,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Libra",
+        "degree": 18.3,
+        "longitude": 198.3,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Capricorn",
+        "degree": 9.1,
+        "longitude": 279.1,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Scorpio",
+        "degree": 23,
+        "longitude": 233,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 9.8,
+        "longitude": 159.8,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 26.5,
+        "longitude": 146.5,
+        "retrograde": true
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 8.3,
+        "longitude": 8.3,
+        "retrograde": false
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 2.3,
+        "longitude": 62.3,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.7,
+        "longitude": 1.7,
+        "retrograde": false
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 4.3,
+        "longitude": 304.3,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Sun",
+        "second": "Mars",
+        "kind": "trine",
+        "orb": 0
+      },
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 0.6
+      },
+      {
+        "first": "Sun",
+        "second": "Mercury",
+        "kind": "conjunction",
+        "orb": 0.7
+      },
+      {
+        "first": "Mercury",
+        "second": "Mars",
+        "kind": "trine",
+        "orb": 0.7
+      },
+      {
+        "first": "Mercury",
+        "second": "Saturn",
+        "kind": "square",
+        "orb": 0.8
+      },
+      {
+        "first": "Sun",
+        "second": "Saturn",
+        "kind": "square",
+        "orb": 1.5
+      },
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 2
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2.6
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Leave the big repair for later",
+      "moon": "The waning crescent Moon is in Libra. You don’t have to turn every disappointment into a lesson. Some things are easier to put behind you once you’ve admitted they didn’t go as you’d hoped. In Libra, the question is what felt fair between you and someone close.",
+      "situation": "The Sun in Capricorn is at odds with Saturn in Aries and works easily with Mars in Virgo.",
+      "meaning": "Leave the repair that needs a full teardown for another day. If you’re looking at a drawer that sticks, see to the runner you can reach without taking the whole thing apart.",
+      "practice": "Why: The Sun in Capricorn is at odds with Saturn in Aries, which brings delays, but works easily with Mars in Virgo, which favours precise work."
+    },
+    "es": {
+      "headline": "Deja para después la reparación grande",
+      "moon": "La Luna menguante está en Libra. No tienes que sacar una lección de cada decepción. Algunas cosas se dejan atrás con más facilidad cuando reconoces que no salieron como esperabas. En Libra, la pregunta es qué te pareció justo entre tú y alguien cercano.",
+      "situation": "El Sol en Capricornio choca con Saturno en Aries y se entiende bien con Marte en Virgo.",
+      "meaning": "Deja para otro día la reparación que exige desmontarlo todo. Si tienes delante un cajón que se atasca, ocúpate de la guía a la que llegas sin tener que desarmar el cajón entero.",
+      "practice": "Por qué: El Sol en Capricornio choca con Saturno en Aries, que trae demoras, pero se entiende bien con Marte en Virgo, que favorece el trabajo preciso."
+    },
+    "sv": {
+      "headline": "Vänta med den stora reparationen",
+      "moon": "Den avtagande månskäran står i Vågen. Du behöver inte dra lärdom av varje besvikelse. Vissa saker är lättare att lägga bakom sig när du väl har medgett att de inte blev som du hoppades. I Vågen handlar det om vad som kändes rättvist mellan dig och någon närstående.",
+      "situation": "Solen i Stenbocken ligger i clinch med Saturnus i Väduren och samarbetar lätt med Mars i Jungfrun.",
+      "meaning": "Spara reparationen som kräver att du plockar isär allt till en annan dag. Om du har en låda som kärvar, se över skenan du kommer åt utan att behöva ta isär hela lådan.",
+      "practice": "Varför: Solen i Stenbocken ligger i clinch med Saturnus i Väduren, som fördröjer, men samarbetar lätt med Mars i Jungfrun, som gynnar noggrant arbete."
+    },
+    "pt": {
+      "headline": "Deixe o conserto maior para depois",
+      "moon": "A Lua minguante está em Libra. Você não precisa tirar uma lição de cada decepção. Algumas coisas ficam mais fáceis de deixar para trás quando você admite que não saíram como esperava. Em Libra, a questão é o que pareceu justo entre você e alguém próximo.",
+      "situation": "O Sol em Capricórnio entra em atrito com Saturno em Áries e se entende bem com Marte em Virgem.",
+      "meaning": "Deixe para outro dia o conserto que exige desmontar tudo. Se você está com uma gaveta emperrada, cuide do trilho que dá para alcançar sem desmontar a gaveta inteira.",
+      "practice": "Por quê: O Sol em Capricórnio entra em atrito com Saturno em Áries, que traz atrasos, mas se entende com Marte em Virgem, que favorece o trabalho preciso."
+    }
+  }
+}

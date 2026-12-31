@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/pt/ceu/"/>
   <link rel="self" href="https://practicingmagic.app/pt/ceu/feed.xml"/>
   <id>https://practicingmagic.app/pt/ceu/</id>
-  <updated>2026-12-30T00:00:00Z</updated>
+  <updated>2026-12-31T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Deixe o conserto maior para depois</title>
+    <link href="https://practicingmagic.app/pt/ceu/2026-12-31/"/>
+    <id>https://practicingmagic.app/pt/ceu/2026-12-31/</id>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary>A Lua minguante está em Libra. Você não precisa tirar uma lição de cada decepção. Algumas coisas ficam mais fáceis de deixar para trás quando você admite que não saíram como esperava. Em Libra, a questão é o que pareceu justo entre você e alguém próximo. Deixe para outro dia o conserto que exige desmontar tudo. Se você está com uma gaveta emperrada, cuide do trilho que dá para alcançar sem desmontar a gaveta inteira.</summary>
+  </entry>
   <entry>
     <title>Adie a conversa séria</title>
     <link href="https://practicingmagic.app/pt/ceu/2026-12-30/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/pt/ceu/2026-12-12/</id>
     <updated>2026-12-12T00:00:00Z</updated>
     <summary>Temos uma Lua crescente no último dia em Capricórnio antes de passar para Aquário. Capricórnio gosta de trabalho constante: é bom para começar tarefas e fazer consertos, sem pressa. Diga o que você pode fazer e evite prometer mais do que isso. Se você estiver se oferecendo para ajudar, vale dizer até onde pode ir, mesmo que a oferta pareça menos generosa do que você gostaria.</summary>
-  </entry>
-  <entry>
-    <title>Dê explicações simples e práticas</title>
-    <link href="https://practicingmagic.app/pt/ceu/2026-12-11/"/>
-    <id>https://practicingmagic.app/pt/ceu/2026-12-11/</id>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <summary>Temos uma Lua crescente em Capricórnio. Capricórnio é prático e gosta de um ritmo constante: essa Lua favorece começar consertos e criar rotinas, sem pressa por resultados. Fique nos detalhes práticos na hora de explicar algo, sem tentar cobrir todos os casos. Se você estiver mostrando a alguém como uma coisa funciona, comece pela parte que a pessoa vai usar, em vez de contar tudo de uma vez.</summary>
   </entry>
 </feed>

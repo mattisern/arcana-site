@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/sv/himlen/"/>
   <link rel="self" href="https://practicingmagic.app/sv/himlen/feed.xml"/>
   <id>https://practicingmagic.app/sv/himlen/</id>
-  <updated>2026-12-30T00:00:00Z</updated>
+  <updated>2026-12-31T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Vänta med den stora reparationen</title>
+    <link href="https://practicingmagic.app/sv/himlen/2026-12-31/"/>
+    <id>https://practicingmagic.app/sv/himlen/2026-12-31/</id>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary>Den avtagande månskäran står i Vågen. Du behöver inte dra lärdom av varje besvikelse. Vissa saker är lättare att lägga bakom sig när du väl har medgett att de inte blev som du hoppades. I Vågen handlar det om vad som kändes rättvist mellan dig och någon närstående. Spara reparationen som kräver att du plockar isär allt till en annan dag. Om du har en låda som kärvar, se över skenan du kommer åt utan att behöva ta isär hela lådan.</summary>
+  </entry>
   <entry>
     <title>Skjut upp det stora samtalet</title>
     <link href="https://practicingmagic.app/sv/himlen/2026-12-30/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/sv/himlen/2026-12-12/</id>
     <updated>2026-12-12T00:00:00Z</updated>
     <summary>Vi har en växande måne på sin sista dag i Stenbocken innan den går in i Vattumannen. Stenbocken gillar stadigt arbete: börja med sysslor och laga saker utan att hasta. Säg vad du kan göra och lova helst inte mer än så. Om du erbjuder dig att hjälpa till är det bra att säga hur mycket du kan ta på dig, även om det låter mindre generöst än du skulle vilja.</summary>
-  </entry>
-  <entry>
-    <title>Förklara enkelt och praktiskt</title>
-    <link href="https://practicingmagic.app/sv/himlen/2026-12-11/"/>
-    <id>https://practicingmagic.app/sv/himlen/2026-12-11/</id>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <summary>Vi har en växande måne i Stenbocken. Stenbocken är praktisk och gillar jämn takt, så månen passar bättre för att börja laga saker och bygga upp rutiner än för snabba resultat. Håll dig till det praktiska när du förklarar något, utan att försöka täcka in allt. Om du visar någon hur något fungerar, börja med den del som personen faktiskt kommer att använda i stället för att dra hela historien.</summary>
   </entry>
 </feed>
