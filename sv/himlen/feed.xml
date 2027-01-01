@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/sv/himlen/"/>
   <link rel="self" href="https://practicingmagic.app/sv/himlen/feed.xml"/>
   <id>https://practicingmagic.app/sv/himlen/</id>
-  <updated>2026-12-31T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Se var siffrorna skiljer sig</title>
+    <link href="https://practicingmagic.app/sv/himlen/2027-01-01/"/>
+    <id>https://practicingmagic.app/sv/himlen/2027-01-01/</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>Den avtagande månskäran står i Skorpionen. Stanna kvar i hur det faktiskt blev, utan att försöka hitta på ett bättre slut i huvudet. I Skorpionen handlar det om känslorna du har hållit för dig själv och vilka av dem du fortfarande vill hålla fast vid. Kontrollera siffrorna du redan har utan att försöka fylla i det som saknas. Om du räknar hur många som kom till en tillställning, titta på var de två räkningarna skiljer sig i stället för att gissa bara för att få en slutsiffra.</summary>
+  </entry>
   <entry>
     <title>Vänta med den stora reparationen</title>
     <link href="https://practicingmagic.app/sv/himlen/2026-12-31/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/sv/himlen/2026-12-13/</id>
     <updated>2026-12-13T00:00:00Z</updated>
     <summary>Vi har en växande måne som just kommit in i Vattumannen. Vattumannen är stadig och eftertänksam, så månen här passar bättre för att planera och bygga upp rutiner än för att improvisera. Prata igenom det praktiska i något du ordnar tillsammans med någon, utan att försöka få allt bestämt på en gång. Om du planerar något tillsammans med en annan person kan det räcka att reda ut vad var och en kan göra.</summary>
-  </entry>
-  <entry>
-    <title>Säg vad du kan göra</title>
-    <link href="https://practicingmagic.app/sv/himlen/2026-12-12/"/>
-    <id>https://practicingmagic.app/sv/himlen/2026-12-12/</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>Vi har en växande måne på sin sista dag i Stenbocken innan den går in i Vattumannen. Stenbocken gillar stadigt arbete: börja med sysslor och laga saker utan att hasta. Säg vad du kan göra och lova helst inte mer än så. Om du erbjuder dig att hjälpa till är det bra att säga hur mycket du kan ta på dig, även om det låter mindre generöst än du skulle vilja.</summary>
   </entry>
 </feed>

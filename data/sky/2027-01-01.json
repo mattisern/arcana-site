@@ -1,0 +1,183 @@
+{
+  "version": 2,
+  "date": "2027-01-01",
+  "snapshotAt": "2027-01-01T12:00:00.000Z",
+  "generatedAt": "2026-12-31T00:06:02.664Z",
+  "model": "openai/gpt-6.2-sol",
+  "facts": {
+    "date": "2027-01-01",
+    "snapshotAt": "2027-01-01T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waning Crescent",
+      "angle": 290.1
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Capricorn",
+        "degree": 10.8,
+        "longitude": 280.8,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Scorpio",
+        "degree": 0.9,
+        "longitude": 210.9,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Capricorn",
+        "degree": 10.7,
+        "longitude": 280.7,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Scorpio",
+        "degree": 24,
+        "longitude": 234,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 9.9,
+        "longitude": 159.9,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 26.4,
+        "longitude": 146.4,
+        "retrograde": true
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 8.3,
+        "longitude": 8.3,
+        "retrograde": false
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 2.3,
+        "longitude": 62.3,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.7,
+        "longitude": 1.7,
+        "retrograde": false
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 4.4,
+        "longitude": 304.4,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Sun",
+        "second": "Mercury",
+        "kind": "conjunction",
+        "orb": 0.1
+      },
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 0.6
+      },
+      {
+        "first": "Mercury",
+        "second": "Mars",
+        "kind": "trine",
+        "orb": 0.8
+      },
+      {
+        "first": "Sun",
+        "second": "Mars",
+        "kind": "trine",
+        "orb": 0.9
+      },
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 2.1
+      },
+      {
+        "first": "Mercury",
+        "second": "Saturn",
+        "kind": "square",
+        "orb": 2.4
+      },
+      {
+        "first": "Venus",
+        "second": "Jupiter",
+        "kind": "square",
+        "orb": 2.4
+      },
+      {
+        "first": "Sun",
+        "second": "Saturn",
+        "kind": "square",
+        "orb": 2.5
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2.7
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Find where the sums differ",
+      "moon": "The waning crescent Moon is in Scorpio. Sit with how things turned out without trying to find a better ending in your head. In Scorpio, it’s about the feelings you’ve kept to yourself and which of them you still want to hold on to.",
+      "situation": "Mercury in Capricorn works easily with Mars in Virgo but is at odds with Saturn in Aries.",
+      "meaning": "Check the figures you already have without trying to settle what’s still missing. If you’re working out how many people came to a gathering, see where the two counts differ rather than taking a guess just to have a final number.",
+      "practice": "Why: Mercury in Capricorn works easily with Mars in Virgo, which helps with checking details. Mercury is at odds with Saturn in Aries, which makes settling the total harder."
+    },
+    "es": {
+      "headline": "Mira dónde no cuadran las cuentas",
+      "moon": "La Luna menguante está en Escorpio. Acepta cómo acabaron las cosas sin buscarles un final mejor en tu cabeza. En Escorpio, se trata de los sentimientos que te has guardado y de cuáles todavía quieres conservar.",
+      "situation": "Mercurio en Capricornio se entiende bien con Marte en Virgo, pero choca con Saturno en Aries.",
+      "meaning": "Revisa las cifras que ya tienes sin intentar dar por resuelto lo que aún falta. Si estás contando cuánta gente vino a una reunión, mira dónde difieren los dos recuentos en vez de tirar de suposiciones solo para tener una cifra definitiva.",
+      "practice": "Por qué: Mercurio en Capricornio se entiende con Marte en Virgo, lo que ayuda a revisar los detalles. Su choque con Saturno en Aries complica cerrar la cuenta."
+    },
+    "sv": {
+      "headline": "Se var siffrorna skiljer sig",
+      "moon": "Den avtagande månskäran står i Skorpionen. Stanna kvar i hur det faktiskt blev, utan att försöka hitta på ett bättre slut i huvudet. I Skorpionen handlar det om känslorna du har hållit för dig själv och vilka av dem du fortfarande vill hålla fast vid.",
+      "situation": "Merkurius i Stenbocken kommer bra överens med Mars i Jungfrun men går inte ihop med Saturnus i Väduren.",
+      "meaning": "Kontrollera siffrorna du redan har utan att försöka fylla i det som saknas. Om du räknar hur många som kom till en tillställning, titta på var de två räkningarna skiljer sig i stället för att gissa bara för att få en slutsiffra.",
+      "practice": "Varför: Merkurius i Stenbocken fungerar bra med Mars i Jungfrun, vilket underlättar detaljkollen. Saturnus i Väduren går däremot på tvärs med Merkurius, så slutsiffran blir svårare att fastställa."
+    },
+    "pt": {
+      "headline": "Veja onde as contas divergem",
+      "moon": "A Lua minguante está em Escorpião. Fique com o que você sente sobre como as coisas terminaram, sem tentar inventar um final melhor na cabeça. Em Escorpião, isso tem a ver com os sentimentos que você guardou para si e quais ainda quer guardar.",
+      "situation": "Mercúrio em Capricórnio se dá bem com Marte em Virgem, mas entra em atrito com Saturno em Áries.",
+      "meaning": "Confira os números que você já tem sem tentar resolver o que ainda falta. Se você está contando quantas pessoas foram a um encontro, veja onde as duas contagens divergem em vez de chutar só para chegar a um número final.",
+      "practice": "Por quê: Mercúrio em Capricórnio se entende com Marte em Virgem, o que ajuda a conferir detalhes. O atrito com Saturno em Áries dificulta fechar a conta."
+    }
+  }
+}

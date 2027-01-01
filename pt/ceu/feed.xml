@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/pt/ceu/"/>
   <link rel="self" href="https://practicingmagic.app/pt/ceu/feed.xml"/>
   <id>https://practicingmagic.app/pt/ceu/</id>
-  <updated>2026-12-31T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Veja onde as contas divergem</title>
+    <link href="https://practicingmagic.app/pt/ceu/2027-01-01/"/>
+    <id>https://practicingmagic.app/pt/ceu/2027-01-01/</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>A Lua minguante está em Escorpião. Fique com o que você sente sobre como as coisas terminaram, sem tentar inventar um final melhor na cabeça. Em Escorpião, isso tem a ver com os sentimentos que você guardou para si e quais ainda quer guardar. Confira os números que você já tem sem tentar resolver o que ainda falta. Se você está contando quantas pessoas foram a um encontro, veja onde as duas contagens divergem em vez de chutar só para chegar a um número final.</summary>
+  </entry>
   <entry>
     <title>Deixe o conserto maior para depois</title>
     <link href="https://practicingmagic.app/pt/ceu/2026-12-31/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/pt/ceu/2026-12-13/</id>
     <updated>2026-12-13T00:00:00Z</updated>
     <summary>Temos uma Lua crescente recém-chegada a Aquário. Aquário é constante e ponderado, então essa Lua favorece mais fazer planos e criar rotinas do que improvisar. Converse sobre os detalhes práticos do que você está organizando com alguém, sem tentar resolver tudo de uma vez. Se você estiver fazendo planos com outra pessoa, talvez baste esclarecer o que cada um pode fazer.</summary>
-  </entry>
-  <entry>
-    <title>Diga o que você pode fazer</title>
-    <link href="https://practicingmagic.app/pt/ceu/2026-12-12/"/>
-    <id>https://practicingmagic.app/pt/ceu/2026-12-12/</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>Temos uma Lua crescente no último dia em Capricórnio antes de passar para Aquário. Capricórnio gosta de trabalho constante: é bom para começar tarefas e fazer consertos, sem pressa. Diga o que você pode fazer e evite prometer mais do que isso. Se você estiver se oferecendo para ajudar, vale dizer até onde pode ir, mesmo que a oferta pareça menos generosa do que você gostaria.</summary>
   </entry>
 </feed>

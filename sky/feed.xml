@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/sky/"/>
   <link rel="self" href="https://practicingmagic.app/sky/feed.xml"/>
   <id>https://practicingmagic.app/sky/</id>
-  <updated>2026-12-31T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Find where the sums differ</title>
+    <link href="https://practicingmagic.app/sky/2027-01-01/"/>
+    <id>https://practicingmagic.app/sky/2027-01-01/</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>The waning crescent Moon is in Scorpio. Sit with how things turned out without trying to find a better ending in your head. In Scorpio, it’s about the feelings you’ve kept to yourself and which of them you still want to hold on to. Check the figures you already have without trying to settle what’s still missing. If you’re working out how many people came to a gathering, see where the two counts differ rather than taking a guess just to have a final number.</summary>
+  </entry>
   <entry>
     <title>Leave the big repair for later</title>
     <link href="https://practicingmagic.app/sky/2026-12-31/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/sky/2026-12-13/</id>
     <updated>2026-12-13T00:00:00Z</updated>
     <summary>We have a growing Moon just arrived in Aquarius. Aquarius is steady and deliberate, so a growing Moon here suits making plans and building routines better than improvising. Talk through the practical details of something you’re arranging with someone, without trying to settle the whole thing at once. If you’re making plans together, it may be enough to get clear on what each of you can do.</summary>
-  </entry>
-  <entry>
-    <title>Say what you can do</title>
-    <link href="https://practicingmagic.app/sky/2026-12-12/"/>
-    <id>https://practicingmagic.app/sky/2026-12-12/</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>We have a growing Moon on its last day in Capricorn before Aquarius. Capricorn likes steady work, so it suits starting chores and making repairs, not rushing them. Say what you can do, and go easy on promising more than that. If you’re offering to help, it’s worth being clear about how much you can take on, even if it sounds less generous than you’d like.</summary>
   </entry>
 </feed>

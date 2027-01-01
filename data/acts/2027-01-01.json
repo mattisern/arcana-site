@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "quality": "Beauty",
+  "source": "wizard",
+  "category": "Clarify",
+  "copy": {
+    "en": {
+      "for": "For beauty",
+      "act": "Fold a soft cloth once, then turn the top corner back just far enough to show a narrow border of the underside. Leave it that way until dusk.",
+      "why": "A fold gives cloth a face it shows and a face it keeps. Turn back just one corner and the hidden face lends its colour or texture to the visible one without taking its place. That small border is the charm: beauty is given an edge by which it can be seen, and a depth that need not all be shown.",
+      "sky": "Venus lends grace to the meeting of surfaces. The waning crescent in Scorpio favours a narrow revelation, while Capricorn’s season gives the fold a firm line.",
+      "share": "Moonlit magnolia"
+    },
+    "es": {
+      "for": "Para la belleza",
+      "act": "Traza con la yema del índice cinco pétalos en la palma de la otra mano, volviendo al mismo centro al terminar cada pétalo.",
+      "why": "Una flor trazada sobre la piel no necesita tinta: el roce basta para inscribir su figura. Los cinco pétalos pueden salir desiguales, pero todos nacen y acaban en un mismo punto. Ese centro les da parentesco sin quitarles su forma propia. Así se invoca la belleza: no corrigiendo cada curva, sino dando a curvas distintas un lugar donde encontrarse.",
+      "sky": "Venus rige el día y favorece la figura de la flor. La luna menguante en Escorpio invita a guardarla en la palma, sin mostrarla, y Capricornio le presta la sobriedad de un solo trazo.",
+      "share": "Magnolia bajo rocío"
+    },
+    "sv": {
+      "for": "För skönhet",
+      "act": "Fukta ett finger med vatten och sätt två droppar tätt intill varandra på diskbänken. För dem samman med fingertoppen och låt den större droppen torka där den ligger.",
+      "why": "Varje droppe håller sin rundning så länge den ligger för sig. När de båda möts försvinner kanten mellan dem, men vattnet från båda finns kvar i den nya formen. Det är så droppen bär skönhetens tecken: två delar får en gemensam kontur utan att någon av dem behöver försvinna. Låt vattnet torka av sig självt, så att formen får lösas upp utan att strykas ut.",
+      "sky": "Venus ger mötet sin prägel av behag. Skorpionens avtagande månskära låter skiljelinjen ge vika, medan Stenbockens årstid ger den nya formen stadga.",
+      "share": "Pärlemorskimrande snäcka"
+    },
+    "pt": {
+      "for": "Para a beleza",
+      "act": "Dobre para dentro uma ponta da toalha de rosto, até esconder a costura. Deixe a dobra à vista até o anoitecer.",
+      "why": "A dobra é um encanto de acabamento. O pano não perde nada quando a costura se recolhe: o remate continua a sustentar a peça, mas já não disputa lugar com a forma que aparece. A dobra guarda essa diferença enquanto permanece feita. Assim se dá corpo à beleza sem acrescentar enfeite: o que sustenta fica resguardado, e o contorno ganha uma linha inteira.",
+      "sky": "Vênus rege o dia e dá à dobra o seu fim de beleza. A Lua balsâmica em Escorpião favorece o recolhimento; Capricórnio dá firmeza ao remate.",
+      "share": "Orquídea sob orvalho"
+    }
+  }
+}

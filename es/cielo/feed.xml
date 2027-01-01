@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/es/cielo/"/>
   <link rel="self" href="https://practicingmagic.app/es/cielo/feed.xml"/>
   <id>https://practicingmagic.app/es/cielo/</id>
-  <updated>2026-12-31T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Mira dónde no cuadran las cuentas</title>
+    <link href="https://practicingmagic.app/es/cielo/2027-01-01/"/>
+    <id>https://practicingmagic.app/es/cielo/2027-01-01/</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>La Luna menguante está en Escorpio. Acepta cómo acabaron las cosas sin buscarles un final mejor en tu cabeza. En Escorpio, se trata de los sentimientos que te has guardado y de cuáles todavía quieres conservar. Revisa las cifras que ya tienes sin intentar dar por resuelto lo que aún falta. Si estás contando cuánta gente vino a una reunión, mira dónde difieren los dos recuentos en vez de tirar de suposiciones solo para tener una cifra definitiva.</summary>
+  </entry>
   <entry>
     <title>Deja para después la reparación grande</title>
     <link href="https://practicingmagic.app/es/cielo/2026-12-31/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/es/cielo/2026-12-13/</id>
     <updated>2026-12-13T00:00:00Z</updated>
     <summary>Tenemos una Luna creciente recién llegada a Acuario. Acuario es constante y reflexivo, así que esta Luna favorece hacer planes y establecer rutinas más que improvisar. Habla de los detalles prácticos de lo que estés organizando con alguien, sin intentar resolverlo todo de una vez. Si estás haciendo planes con otra persona, quizá baste con aclarar qué puede hacer cada quien.</summary>
-  </entry>
-  <entry>
-    <title>Di lo que puedes hacer</title>
-    <link href="https://practicingmagic.app/es/cielo/2026-12-12/"/>
-    <id>https://practicingmagic.app/es/cielo/2026-12-12/</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>Tenemos una Luna creciente en su último día en Capricornio antes de pasar a Acuario. Capricornio favorece el trabajo constante: va bien para empezar tareas y hacer arreglos sin prisas. Di lo que puedes hacer y procura no prometer más de la cuenta. Si te ofreces a ayudar, vale la pena aclarar de cuánto puedes encargarte, aunque tu oferta suene menos generosa de lo que te gustaría.</summary>
   </entry>
 </feed>
