@@ -1,0 +1,183 @@
+{
+  "version": 2,
+  "date": "2027-01-02",
+  "snapshotAt": "2027-01-02T12:00:00.000Z",
+  "generatedAt": "2027-01-01T00:06:02.719Z",
+  "model": "openai/gpt-6.2-sol",
+  "facts": {
+    "date": "2027-01-02",
+    "snapshotAt": "2027-01-02T12:00:00.000Z",
+    "moonPhase": {
+      "name": "Waning Crescent",
+      "angle": 301.4
+    },
+    "positions": [
+      {
+        "body": "Sun",
+        "glyph": "☉",
+        "sign": "Capricorn",
+        "degree": 11.8,
+        "longitude": 281.8,
+        "retrograde": false
+      },
+      {
+        "body": "Moon",
+        "glyph": "☾",
+        "sign": "Scorpio",
+        "degree": 13.3,
+        "longitude": 223.3,
+        "retrograde": false
+      },
+      {
+        "body": "Mercury",
+        "glyph": "☿",
+        "sign": "Capricorn",
+        "degree": 12.3,
+        "longitude": 282.3,
+        "retrograde": false
+      },
+      {
+        "body": "Venus",
+        "glyph": "♀",
+        "sign": "Scorpio",
+        "degree": 25,
+        "longitude": 235,
+        "retrograde": false
+      },
+      {
+        "body": "Mars",
+        "glyph": "♂",
+        "sign": "Virgo",
+        "degree": 10,
+        "longitude": 160,
+        "retrograde": false
+      },
+      {
+        "body": "Jupiter",
+        "glyph": "♃",
+        "sign": "Leo",
+        "degree": 26.3,
+        "longitude": 146.3,
+        "retrograde": true
+      },
+      {
+        "body": "Saturn",
+        "glyph": "♄",
+        "sign": "Aries",
+        "degree": 8.4,
+        "longitude": 8.4,
+        "retrograde": false
+      },
+      {
+        "body": "Uranus",
+        "glyph": "♅",
+        "sign": "Gemini",
+        "degree": 2.3,
+        "longitude": 62.3,
+        "retrograde": true
+      },
+      {
+        "body": "Neptune",
+        "glyph": "♆",
+        "sign": "Aries",
+        "degree": 1.7,
+        "longitude": 1.7,
+        "retrograde": false
+      },
+      {
+        "body": "Pluto",
+        "glyph": "♇",
+        "sign": "Aquarius",
+        "degree": 4.4,
+        "longitude": 304.4,
+        "retrograde": false
+      }
+    ],
+    "aspects": [
+      {
+        "first": "Sun",
+        "second": "Mercury",
+        "kind": "conjunction",
+        "orb": 0.5
+      },
+      {
+        "first": "Uranus",
+        "second": "Neptune",
+        "kind": "sextile",
+        "orb": 0.6
+      },
+      {
+        "first": "Moon",
+        "second": "Mercury",
+        "kind": "sextile",
+        "orb": 1
+      },
+      {
+        "first": "Venus",
+        "second": "Jupiter",
+        "kind": "square",
+        "orb": 1.3
+      },
+      {
+        "first": "Sun",
+        "second": "Moon",
+        "kind": "sextile",
+        "orb": 1.5
+      },
+      {
+        "first": "Sun",
+        "second": "Mars",
+        "kind": "trine",
+        "orb": 1.8
+      },
+      {
+        "first": "Uranus",
+        "second": "Pluto",
+        "kind": "trine",
+        "orb": 2.1
+      },
+      {
+        "first": "Mercury",
+        "second": "Mars",
+        "kind": "trine",
+        "orb": 2.3
+      },
+      {
+        "first": "Neptune",
+        "second": "Pluto",
+        "kind": "sextile",
+        "orb": 2.7
+      }
+    ]
+  },
+  "copy": {
+    "en": {
+      "headline": "Ask rather than guess",
+      "moon": "The waning crescent Moon is in Scorpio. Not every feeling needs an answer before you put it to rest. Some are easier to leave behind once you stop asking yourself what they meant. In Scorpio, notice where mistrust has outlasted what stirred it.",
+      "situation": "The Moon in Scorpio works easily with Mercury in Capricorn, which is close to the Sun.",
+      "meaning": "Ask a straightforward question rather than guessing at what somebody meant. If you’re not sure whether an invitation includes you, ask who’s invited and take the answer as it comes, without trying to read anything more into it.",
+      "practice": "Why: The Moon in Scorpio works easily with Mercury in Capricorn. Mercury is close to the Sun, so a plain question serves better than a clever guess."
+    },
+    "es": {
+      "headline": "Pregunta en vez de adivinar",
+      "moon": "La Luna menguante está en Escorpio. No hace falta encontrarle una explicación a todo lo que sientes para dejarlo atrás. Algunas emociones pesan menos cuando dejas de preguntarte qué significaban. En Escorpio, fíjate en qué desconfianza sigue ahí cuando ya pasó lo que la despertó.",
+      "situation": "La Luna en Escorpio se entiende bien con Mercurio en Capricornio, que está cerca del Sol.",
+      "meaning": "Haz una pregunta directa en vez de adivinar qué quiso decir alguien. Si no tienes claro si una invitación te incluye, pregunta quién está invitado y toma la respuesta tal como venga, sin buscarle un sentido oculto.",
+      "practice": "Por qué: La Luna en Escorpio se entiende bien con Mercurio en Capricornio. Mercurio está cerca del Sol: vale más preguntar sin rodeos que intentar adivinar."
+    },
+    "sv": {
+      "headline": "Fråga i stället för att gissa",
+      "moon": "Den avtagande månskäran står i Skorpionen. Du behöver inte förstå varenda känsla för att kunna lämna den bakom dig. En del känslor är lättare att släppa när du slutar undra vad de betydde. I Skorpionen märker du vilken misstro som dröjer kvar fast orsaken är borta.",
+      "situation": "Månen i Skorpionen samspelar lätt med Merkurius i Stenbocken, som står nära solen.",
+      "meaning": "Ställ en rak fråga i stället för att gissa vad någon menade. Om du är osäker på om en inbjudan gäller dig, fråga vilka som är bjudna och ta svaret som det kommer, utan att läsa in något mer i det.",
+      "practice": "Varför: Månen i Skorpionen samspelar lätt med Merkurius i Stenbocken. Merkurius står nära solen, så en rak fråga hjälper mer än en fyndig gissning."
+    },
+    "pt": {
+      "headline": "Pergunte em vez de adivinhar",
+      "moon": "A Lua minguante está em Escorpião. Você não precisa entender tudo o que sente para deixar isso para trás. Alguns sentimentos pesam menos quando você para de se perguntar o que significavam. Em Escorpião, repare na desconfiança que ficou mesmo depois que passou o que a despertou.",
+      "situation": "A Lua em Escorpião se entende bem com Mercúrio em Capricórnio, que está perto do Sol.",
+      "meaning": "Faça uma pergunta direta em vez de tentar adivinhar o que alguém quis dizer. Se você não tem certeza de que um convite inclui você, pergunte quem foi convidado e aceite a resposta como vier, sem procurar um sentido escondido.",
+      "practice": "Por quê: A Lua em Escorpião se entende bem com Mercúrio em Capricórnio. Mercúrio está perto do Sol, então vale mais perguntar sem rodeios do que tentar adivinhar."
+    }
+  }
+}

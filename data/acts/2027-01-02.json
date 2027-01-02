@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-02",
+  "quality": "Strength",
+  "source": "wizard",
+  "category": "Endure",
+  "copy": {
+    "en": {
+      "for": "For strength",
+      "act": "Trace a square on your palm with a fingertip, retracing the first side once to seal it.",
+      "why": "A square gives strength a shape that can bear weight from any direction. Each corner braces the next side, and the last joins the first so that no side stands alone. Going over the first line again seals the figure at its seam. The palm carries the mark without ink, right where the hand takes a load.",
+      "sky": "Saturn’s day and Capricorn lend the figure their steadiness under weight. The waning crescent in Scorpio favours a seal that holds its strength close.",
+      "share": "Granite beneath glaciers"
+    },
+    "es": {
+      "for": "Para la fuerza",
+      "act": "Entrelaza los dedos y tira suavemente hacia los lados sin soltarlos. Afloja la tensión y repite dos veces, sin deshacer el enlace.",
+      "why": "Un dedo solo recibe todo el tirón; entrelazado con los demás, lo reparte. El enlace hace de sello para la fuerza porque no se limita a representarla: la pone a obrar en varios puntos a la vez. Al aflojar sin separar los dedos, conservas el sello entre un tirón y otro. Así distingues la fuerza que sostiene de la tensión que se agota.",
+      "sky": "Saturno y Capricornio dan peso a lo que resiste sin endurecerse. La luna menguante en Escorpio favorece que se retire la tensión sin deshacerse la unión.",
+      "share": "Raíces hendiendo granito"
+    },
+    "sv": {
+      "for": "För styrka",
+      "act": "Pressa handflatorna lätt mot varandra och håll trycket jämnt medan du räknar tyst till åtta. Släpp sedan långsamt.",
+      "why": "När handflatorna möts får kraften ett motstånd som är lika stort på båda sidor. Ingen hand behöver ge vika för den andra. Det jämna trycket ger styrkan dess tecken: att kunna hålla utan att ta i mer än det behövs. Räkningen ger tecknet ett mått, och när du släpper långsamt får kraften behålla sin stadga hela vägen ut ur greppet.",
+      "sky": "Saturnus och Stenbockens tid ger stadgan tyngd. Den avtagande månskäran i Skorpionen gynnar det långsamma släppet: det överflödiga får falla bort utan att styrkan skingras.",
+      "share": "Ek i storm"
+    },
+    "pt": {
+      "for": "Para a força",
+      "act": "Em casa, estique uma meia entre as mãos só até o tecido ficar firme. Afrouxe a tensão aos poucos, sem soltar as pontas.",
+      "why": "O tecido elástico dá corpo a uma força que não depende de rigidez. Ao ser esticado, ele recebe a tensão por toda a trama, não apenas no lugar onde é segurado. Quando a tensão diminui sem que as pontas sejam soltas, a trama reúne de novo o que se espalhou. É esse retorno inteiro que o encanto toma como sinal de força.",
+      "sky": "Saturno dá firmeza ao retorno, e Capricórnio lhe dá medida. A Lua em Escorpião, no fim da minguante, favorece recolher a força sem dispersá-la.",
+      "share": "Carvalho sob vendaval"
+    }
+  }
+}

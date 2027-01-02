@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/es/cielo/"/>
   <link rel="self" href="https://practicingmagic.app/es/cielo/feed.xml"/>
   <id>https://practicingmagic.app/es/cielo/</id>
-  <updated>2027-01-01T00:00:00Z</updated>
+  <updated>2027-01-02T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Pregunta en vez de adivinar</title>
+    <link href="https://practicingmagic.app/es/cielo/2027-01-02/"/>
+    <id>https://practicingmagic.app/es/cielo/2027-01-02/</id>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>La Luna menguante está en Escorpio. No hace falta encontrarle una explicación a todo lo que sientes para dejarlo atrás. Algunas emociones pesan menos cuando dejas de preguntarte qué significaban. En Escorpio, fíjate en qué desconfianza sigue ahí cuando ya pasó lo que la despertó. Haz una pregunta directa en vez de adivinar qué quiso decir alguien. Si no tienes claro si una invitación te incluye, pregunta quién está invitado y toma la respuesta tal como venga, sin buscarle un sentido oculto.</summary>
+  </entry>
   <entry>
     <title>Mira dónde no cuadran las cuentas</title>
     <link href="https://practicingmagic.app/es/cielo/2027-01-01/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/es/cielo/2026-12-14/</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <summary>Tenemos luna creciente en su último día en Acuario, antes de pasar a Piscis. Acuario es constante: favorece afianzar rutinas o aprender habilidades, no cambiar de rumbo por capricho. Demuéstrale a alguien que te importa echándole una mano con algo que le cuesta. Si no sabes cómo darle las gracias a quien se ha portado bien contigo, quizá tu ayuda diga más que ponerte a buscar las palabras exactas.</summary>
-  </entry>
-  <entry>
-    <title>Habla de los detalles prácticos</title>
-    <link href="https://practicingmagic.app/es/cielo/2026-12-13/"/>
-    <id>https://practicingmagic.app/es/cielo/2026-12-13/</id>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <summary>Tenemos una Luna creciente recién llegada a Acuario. Acuario es constante y reflexivo, así que esta Luna favorece hacer planes y establecer rutinas más que improvisar. Habla de los detalles prácticos de lo que estés organizando con alguien, sin intentar resolverlo todo de una vez. Si estás haciendo planes con otra persona, quizá baste con aclarar qué puede hacer cada quien.</summary>
   </entry>
 </feed>

@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/pt/ceu/"/>
   <link rel="self" href="https://practicingmagic.app/pt/ceu/feed.xml"/>
   <id>https://practicingmagic.app/pt/ceu/</id>
-  <updated>2027-01-01T00:00:00Z</updated>
+  <updated>2027-01-02T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Pergunte em vez de adivinhar</title>
+    <link href="https://practicingmagic.app/pt/ceu/2027-01-02/"/>
+    <id>https://practicingmagic.app/pt/ceu/2027-01-02/</id>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>A Lua minguante está em Escorpião. Você não precisa entender tudo o que sente para deixar isso para trás. Alguns sentimentos pesam menos quando você para de se perguntar o que significavam. Em Escorpião, repare na desconfiança que ficou mesmo depois que passou o que a despertou. Faça uma pergunta direta em vez de tentar adivinhar o que alguém quis dizer. Se você não tem certeza de que um convite inclui você, pergunte quem foi convidado e aceite a resposta como vier, sem procurar um sentido escondido.</summary>
+  </entry>
   <entry>
     <title>Veja onde as contas divergem</title>
     <link href="https://practicingmagic.app/pt/ceu/2027-01-01/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/pt/ceu/2026-12-14/</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <summary>Temos lua crescente no último dia em Aquário, antes de passar para Peixes. Aquário é constante: favorece firmar uma rotina ou aprender algo, não mudar de rumo por impulso. Mostre que você se importa dando uma mão a alguém que esteja precisando. Se você está pensando em como agradecer a alguém que foi gentil com você, oferecer ajuda pode dizer mais do que tentar achar as palavras certas.</summary>
-  </entry>
-  <entry>
-    <title>Converse sobre os detalhes práticos</title>
-    <link href="https://practicingmagic.app/pt/ceu/2026-12-13/"/>
-    <id>https://practicingmagic.app/pt/ceu/2026-12-13/</id>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <summary>Temos uma Lua crescente recém-chegada a Aquário. Aquário é constante e ponderado, então essa Lua favorece mais fazer planos e criar rotinas do que improvisar. Converse sobre os detalhes práticos do que você está organizando com alguém, sem tentar resolver tudo de uma vez. Se você estiver fazendo planos com outra pessoa, talvez baste esclarecer o que cada um pode fazer.</summary>
   </entry>
 </feed>

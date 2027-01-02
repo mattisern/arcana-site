@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/sv/himlen/"/>
   <link rel="self" href="https://practicingmagic.app/sv/himlen/feed.xml"/>
   <id>https://practicingmagic.app/sv/himlen/</id>
-  <updated>2027-01-01T00:00:00Z</updated>
+  <updated>2027-01-02T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Fråga i stället för att gissa</title>
+    <link href="https://practicingmagic.app/sv/himlen/2027-01-02/"/>
+    <id>https://practicingmagic.app/sv/himlen/2027-01-02/</id>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>Den avtagande månskäran står i Skorpionen. Du behöver inte förstå varenda känsla för att kunna lämna den bakom dig. En del känslor är lättare att släppa när du slutar undra vad de betydde. I Skorpionen märker du vilken misstro som dröjer kvar fast orsaken är borta. Ställ en rak fråga i stället för att gissa vad någon menade. Om du är osäker på om en inbjudan gäller dig, fråga vilka som är bjudna och ta svaret som det kommer, utan att läsa in något mer i det.</summary>
+  </entry>
   <entry>
     <title>Se var siffrorna skiljer sig</title>
     <link href="https://practicingmagic.app/sv/himlen/2027-01-01/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/sv/himlen/2026-12-14/</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <summary>Vi har en växande måne sista dagen i Vattumannen innan Fiskarna tar vid. Stadiga Vattumannen passar för att bygga upp en vana eller lära sig något, mindre för plötsliga kursbyten. Visa att du bryr dig genom att hjälpa någon med något de behöver en hand med. Om du undrar hur du ska tacka någon som varit snäll mot dig, kan det säga mer att hjälpa till än att leta efter precis rätt ord.</summary>
-  </entry>
-  <entry>
-    <title>Prata igenom det praktiska</title>
-    <link href="https://practicingmagic.app/sv/himlen/2026-12-13/"/>
-    <id>https://practicingmagic.app/sv/himlen/2026-12-13/</id>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <summary>Vi har en växande måne som just kommit in i Vattumannen. Vattumannen är stadig och eftertänksam, så månen här passar bättre för att planera och bygga upp rutiner än för att improvisera. Prata igenom det praktiska i något du ordnar tillsammans med någon, utan att försöka få allt bestämt på en gång. Om du planerar något tillsammans med en annan person kan det räcka att reda ut vad var och en kan göra.</summary>
   </entry>
 </feed>

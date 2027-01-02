@@ -4,8 +4,15 @@
   <link href="https://practicingmagic.app/sky/"/>
   <link rel="self" href="https://practicingmagic.app/sky/feed.xml"/>
   <id>https://practicingmagic.app/sky/</id>
-  <updated>2027-01-01T00:00:00Z</updated>
+  <updated>2027-01-02T00:00:00Z</updated>
   <author><name>Practicing Magic</name></author>
+  <entry>
+    <title>Ask rather than guess</title>
+    <link href="https://practicingmagic.app/sky/2027-01-02/"/>
+    <id>https://practicingmagic.app/sky/2027-01-02/</id>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <summary>The waning crescent Moon is in Scorpio. Not every feeling needs an answer before you put it to rest. Some are easier to leave behind once you stop asking yourself what they meant. In Scorpio, notice where mistrust has outlasted what stirred it. Ask a straightforward question rather than guessing at what somebody meant. If you’re not sure whether an invitation includes you, ask who’s invited and take the answer as it comes, without trying to read anything more into it.</summary>
+  </entry>
   <entry>
     <title>Find where the sums differ</title>
     <link href="https://practicingmagic.app/sky/2027-01-01/"/>
@@ -138,12 +145,5 @@
     <id>https://practicingmagic.app/sky/2026-12-14/</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <summary>We have a growing Moon on its last day in Aquarius before Pisces. Steady Aquarius suits building up a routine or learning a skill, less so switching tack on a whim. Show someone you care by helping with something they could use a hand with. If you’re wondering how to thank someone who’s been good to you, offering a hand may say it better than trying to find just the right words.</summary>
-  </entry>
-  <entry>
-    <title>Talk through the practical details</title>
-    <link href="https://practicingmagic.app/sky/2026-12-13/"/>
-    <id>https://practicingmagic.app/sky/2026-12-13/</id>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <summary>We have a growing Moon just arrived in Aquarius. Aquarius is steady and deliberate, so a growing Moon here suits making plans and building routines better than improvising. Talk through the practical details of something you’re arranging with someone, without trying to settle the whole thing at once. If you’re making plans together, it may be enough to get clear on what each of you can do.</summary>
   </entry>
 </feed>
